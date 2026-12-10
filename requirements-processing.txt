@@ -1,0 +1,9 @@
+# Pengolahan data (menjalankan ulang scripts/ dan run_all.py). Termasuk pustaka dashboard.
+-r requirements.txt
+xarray>=2024.3
+netCDF4>=1.6
+scipy>=1.13
+rioxarray>=0.15
+gsw>=3.6
+utide>=0.3
+pyTMD==3.1.0

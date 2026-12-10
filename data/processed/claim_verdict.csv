@@ -1,0 +1,8 @@
+butir,nilai,keterangan
+putusan,Sebagian benar,"aturan: kenaikan musiman >1,5x di zona tanpa pengadukan pasut (bagian upwelling) DAN klorofil tertinggi di zona teraduk pasut dengan rho(log h/U3, log chl) < -0,3 (bagian pasut) -> sebagian benar"
+bukti1_kenaikan_musiman,"rasio Jun-Agu/Des-Feb: tepi paparan 3.1x, zona berlapis 1.9x, zona teraduk pasut 1.0x",claim_region_table.csv; layer chl_ratio_timur_barat
+bukti2_tingkat_klorofil_vs_pasut,"klorofil Jun-Agu zona teraduk pasut 1.31 vs zona berlapis 0.74 vs tepi paparan 0.51 mg m-3; rho(log h/U3, log chl Jun-Agu) = -0.41",claim_spatial_corr.csv; layer log_hu3_eq + chl_log_timur
+bukti3_ekman_dan_suhu,tau Jun-Agu 0.081-0.111 N m-2 (hampir 2x Des-Feb); SST turun ~2.7 degC merata di semua zona; phi tepi paparan 1244->981 J m-3,"ekman_seasonal_summary.csv, sst_timeseries.csv, pea_timeseries.csv"
+sumbangan_kenaikan,Zona teraduk pasut 7% (luas 37%); Zona front pasut 60% (luas 32%); Zona berlapis (paparan) 31% (luas 23%); Tepi paparan/laut dalam (>200 m) 9% (luas 7%) dari kenaikan absolut klorofil Jun-Agu minus Des-Feb (berbobot luas; sel pantai tanpa kelas zona membuat total tidak tepat 100%),claim_increase_share.csv
+antartahun_tepi_paparan,"rho anomali klorofil vs SST = -0.90, vs tau = 0.62; zona teraduk pasut vs tau = 0.13 (10 tahun)",claim_interannual_corr.csv
+korelasi_rasio,"rho(log h/U3, log rasio) = 0.51; rho(w_E, log rasio) = 0.03",claim_spatial_corr.csv

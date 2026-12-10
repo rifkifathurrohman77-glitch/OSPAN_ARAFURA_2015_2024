@@ -1,0 +1,20 @@
+# Data mentah besar (GitHub menolak file > 100 MB; unduh ulang sesuai README/DATA_CATALOG)
+data/raw/Klorofil 2015-2025.nc
+data/raw/SST 2015-2025.nc
+data/raw/Sea Level Anomaly 2015-2025.nc
+data/raw/ocean physich Monthly 2015-2025.nc
+data/raw/Kecepatan Angin *.nc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+_transfer/
+_folder_kosong_boleh_dihapus/

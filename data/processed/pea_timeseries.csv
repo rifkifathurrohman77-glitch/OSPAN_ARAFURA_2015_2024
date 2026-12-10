@@ -1,0 +1,1801 @@
+date,region,variable,value,unit
+2015-01-01,Domain Arafura,phi,164.23348865405393,J m-3
+2015-02-01,Domain Arafura,phi,150.17660002418975,J m-3
+2015-03-01,Domain Arafura,phi,151.0738457138758,J m-3
+2015-04-01,Domain Arafura,phi,179.38160249052044,J m-3
+2015-05-01,Domain Arafura,phi,186.0426387743634,J m-3
+2015-06-01,Domain Arafura,phi,182.54743095263285,J m-3
+2015-07-01,Domain Arafura,phi,158.651033971307,J m-3
+2015-08-01,Domain Arafura,phi,141.45393529873513,J m-3
+2015-09-01,Domain Arafura,phi,147.75174840105052,J m-3
+2015-10-01,Domain Arafura,phi,147.68534175858707,J m-3
+2015-11-01,Domain Arafura,phi,167.8448654866267,J m-3
+2015-12-01,Domain Arafura,phi,170.52482160620013,J m-3
+2016-01-01,Domain Arafura,phi,159.5018967236359,J m-3
+2016-02-01,Domain Arafura,phi,161.7878868427989,J m-3
+2016-03-01,Domain Arafura,phi,171.52960524302148,J m-3
+2016-04-01,Domain Arafura,phi,186.0025293978843,J m-3
+2016-05-01,Domain Arafura,phi,199.58366956798932,J m-3
+2016-06-01,Domain Arafura,phi,187.12696280860843,J m-3
+2016-07-01,Domain Arafura,phi,159.0073426960744,J m-3
+2016-08-01,Domain Arafura,phi,141.23987173440537,J m-3
+2016-09-01,Domain Arafura,phi,152.22176910210325,J m-3
+2016-10-01,Domain Arafura,phi,166.4677588867849,J m-3
+2016-11-01,Domain Arafura,phi,175.4482215660584,J m-3
+2016-12-01,Domain Arafura,phi,180.21510157709386,J m-3
+2017-01-01,Domain Arafura,phi,154.24227315622744,J m-3
+2017-02-01,Domain Arafura,phi,150.23743741472944,J m-3
+2017-03-01,Domain Arafura,phi,160.9725566112771,J m-3
+2017-04-01,Domain Arafura,phi,167.38005811955057,J m-3
+2017-05-01,Domain Arafura,phi,181.4895636295274,J m-3
+2017-06-01,Domain Arafura,phi,176.47505622121156,J m-3
+2017-07-01,Domain Arafura,phi,160.26080741369645,J m-3
+2017-08-01,Domain Arafura,phi,149.06565069530225,J m-3
+2017-09-01,Domain Arafura,phi,145.7150733594988,J m-3
+2017-10-01,Domain Arafura,phi,162.6027447311804,J m-3
+2017-11-01,Domain Arafura,phi,174.6227326813613,J m-3
+2017-12-01,Domain Arafura,phi,185.22487406742215,J m-3
+2018-01-01,Domain Arafura,phi,180.6655250612188,J m-3
+2018-02-01,Domain Arafura,phi,158.70955389332244,J m-3
+2018-03-01,Domain Arafura,phi,159.73621215318138,J m-3
+2018-04-01,Domain Arafura,phi,178.53414028940585,J m-3
+2018-05-01,Domain Arafura,phi,188.3071833071762,J m-3
+2018-06-01,Domain Arafura,phi,171.40609834103574,J m-3
+2018-07-01,Domain Arafura,phi,151.90345030002578,J m-3
+2018-08-01,Domain Arafura,phi,143.29334591965113,J m-3
+2018-09-01,Domain Arafura,phi,140.78968070067316,J m-3
+2018-10-01,Domain Arafura,phi,146.8548482683155,J m-3
+2018-11-01,Domain Arafura,phi,166.10870934688478,J m-3
+2018-12-01,Domain Arafura,phi,167.569774785516,J m-3
+2019-01-01,Domain Arafura,phi,151.66578578283878,J m-3
+2019-02-01,Domain Arafura,phi,145.27309989101076,J m-3
+2019-03-01,Domain Arafura,phi,159.72817470598804,J m-3
+2019-04-01,Domain Arafura,phi,174.4323389726403,J m-3
+2019-05-01,Domain Arafura,phi,195.45816004197545,J m-3
+2019-06-01,Domain Arafura,phi,181.81262653225815,J m-3
+2019-07-01,Domain Arafura,phi,150.6216183399094,J m-3
+2019-08-01,Domain Arafura,phi,137.89730914610737,J m-3
+2019-09-01,Domain Arafura,phi,134.8348190942678,J m-3
+2019-10-01,Domain Arafura,phi,148.6597990048823,J m-3
+2019-11-01,Domain Arafura,phi,162.78624665816193,J m-3
+2019-12-01,Domain Arafura,phi,174.18077934101865,J m-3
+2020-01-01,Domain Arafura,phi,171.19204785670834,J m-3
+2020-02-01,Domain Arafura,phi,158.5584020462402,J m-3
+2020-03-01,Domain Arafura,phi,161.83536572047402,J m-3
+2020-04-01,Domain Arafura,phi,178.63958645455534,J m-3
+2020-05-01,Domain Arafura,phi,185.02162720087503,J m-3
+2020-06-01,Domain Arafura,phi,173.15162123784378,J m-3
+2020-07-01,Domain Arafura,phi,149.48015093164614,J m-3
+2020-08-01,Domain Arafura,phi,141.5716063539536,J m-3
+2020-09-01,Domain Arafura,phi,137.910029698496,J m-3
+2020-10-01,Domain Arafura,phi,148.50296873635924,J m-3
+2020-11-01,Domain Arafura,phi,163.37652890456462,J m-3
+2020-12-01,Domain Arafura,phi,163.0021463944314,J m-3
+2021-01-01,Domain Arafura,phi,146.6105640668263,J m-3
+2021-02-01,Domain Arafura,phi,129.50013778699073,J m-3
+2021-03-01,Domain Arafura,phi,146.50145604396042,J m-3
+2021-04-01,Domain Arafura,phi,165.2319717828295,J m-3
+2021-05-01,Domain Arafura,phi,172.5632758887037,J m-3
+2021-06-01,Domain Arafura,phi,166.52756352558168,J m-3
+2021-07-01,Domain Arafura,phi,154.5615934284079,J m-3
+2021-08-01,Domain Arafura,phi,140.27472227335764,J m-3
+2021-09-01,Domain Arafura,phi,138.90002264277823,J m-3
+2021-10-01,Domain Arafura,phi,153.77956899691492,J m-3
+2021-11-01,Domain Arafura,phi,157.777287395549,J m-3
+2021-12-01,Domain Arafura,phi,152.67339589890827,J m-3
+2022-01-01,Domain Arafura,phi,138.44334952232703,J m-3
+2022-02-01,Domain Arafura,phi,144.3133290344015,J m-3
+2022-03-01,Domain Arafura,phi,150.89284022419446,J m-3
+2022-04-01,Domain Arafura,phi,163.76742892068526,J m-3
+2022-05-01,Domain Arafura,phi,173.92208690633927,J m-3
+2022-06-01,Domain Arafura,phi,169.31163507071867,J m-3
+2022-07-01,Domain Arafura,phi,147.8346863956049,J m-3
+2022-08-01,Domain Arafura,phi,135.65496515514567,J m-3
+2022-09-01,Domain Arafura,phi,136.5059803382001,J m-3
+2022-10-01,Domain Arafura,phi,153.1961064196346,J m-3
+2022-11-01,Domain Arafura,phi,156.88699216654524,J m-3
+2022-12-01,Domain Arafura,phi,145.08452403623247,J m-3
+2023-01-01,Domain Arafura,phi,121.82275718660522,J m-3
+2023-02-01,Domain Arafura,phi,120.2414785664348,J m-3
+2023-03-01,Domain Arafura,phi,130.8505151925304,J m-3
+2023-04-01,Domain Arafura,phi,155.09584834264135,J m-3
+2023-05-01,Domain Arafura,phi,172.1624953620418,J m-3
+2023-06-01,Domain Arafura,phi,172.77860889324472,J m-3
+2023-07-01,Domain Arafura,phi,159.17430566520844,J m-3
+2023-08-01,Domain Arafura,phi,145.4891116413291,J m-3
+2023-09-01,Domain Arafura,phi,140.92983721760294,J m-3
+2023-10-01,Domain Arafura,phi,144.83054306602682,J m-3
+2023-11-01,Domain Arafura,phi,156.81979712113846,J m-3
+2023-12-01,Domain Arafura,phi,164.65070750425275,J m-3
+2024-01-01,Domain Arafura,phi,154.38593761950307,J m-3
+2024-02-01,Domain Arafura,phi,141.1744152075894,J m-3
+2024-03-01,Domain Arafura,phi,154.5561299479711,J m-3
+2024-04-01,Domain Arafura,phi,172.66418940806935,J m-3
+2024-05-01,Domain Arafura,phi,182.1888644684238,J m-3
+2024-06-01,Domain Arafura,phi,176.06136829078235,J m-3
+2024-07-01,Domain Arafura,phi,157.19764141653295,J m-3
+2024-08-01,Domain Arafura,phi,143.28280060291925,J m-3
+2024-09-01,Domain Arafura,phi,145.59584559812694,J m-3
+2024-10-01,Domain Arafura,phi,157.4869441134576,J m-3
+2024-11-01,Domain Arafura,phi,167.16175628139763,J m-3
+2024-12-01,Domain Arafura,phi,163.42384505074162,J m-3
+2015-01-01,Zona teraduk pasut,phi,19.373243433896917,J m-3
+2015-02-01,Zona teraduk pasut,phi,12.425407718338882,J m-3
+2015-03-01,Zona teraduk pasut,phi,11.921201705403163,J m-3
+2015-04-01,Zona teraduk pasut,phi,24.09103589094053,J m-3
+2015-05-01,Zona teraduk pasut,phi,26.316703609752103,J m-3
+2015-06-01,Zona teraduk pasut,phi,30.220385711344385,J m-3
+2015-07-01,Zona teraduk pasut,phi,25.12203789355741,J m-3
+2015-08-01,Zona teraduk pasut,phi,25.75518797236541,J m-3
+2015-09-01,Zona teraduk pasut,phi,31.435334887640998,J m-3
+2015-10-01,Zona teraduk pasut,phi,30.202076681189816,J m-3
+2015-11-01,Zona teraduk pasut,phi,38.46148534246254,J m-3
+2015-12-01,Zona teraduk pasut,phi,31.930836211732046,J m-3
+2016-01-01,Zona teraduk pasut,phi,19.374387106431698,J m-3
+2016-02-01,Zona teraduk pasut,phi,14.831358180072494,J m-3
+2016-03-01,Zona teraduk pasut,phi,16.50484991974729,J m-3
+2016-04-01,Zona teraduk pasut,phi,22.740402141951996,J m-3
+2016-05-01,Zona teraduk pasut,phi,28.62461215189041,J m-3
+2016-06-01,Zona teraduk pasut,phi,29.066222114733325,J m-3
+2016-07-01,Zona teraduk pasut,phi,21.80473442827791,J m-3
+2016-08-01,Zona teraduk pasut,phi,20.672459838662405,J m-3
+2016-09-01,Zona teraduk pasut,phi,28.473893548708535,J m-3
+2016-10-01,Zona teraduk pasut,phi,31.392883215268302,J m-3
+2016-11-01,Zona teraduk pasut,phi,32.73308288628047,J m-3
+2016-12-01,Zona teraduk pasut,phi,28.095536953132992,J m-3
+2017-01-01,Zona teraduk pasut,phi,15.847935736550577,J m-3
+2017-02-01,Zona teraduk pasut,phi,13.875843247766168,J m-3
+2017-03-01,Zona teraduk pasut,phi,14.349065146771402,J m-3
+2017-04-01,Zona teraduk pasut,phi,19.627557086921698,J m-3
+2017-05-01,Zona teraduk pasut,phi,24.88620897519902,J m-3
+2017-06-01,Zona teraduk pasut,phi,25.75249950394039,J m-3
+2017-07-01,Zona teraduk pasut,phi,21.544075856068144,J m-3
+2017-08-01,Zona teraduk pasut,phi,19.447088461360497,J m-3
+2017-09-01,Zona teraduk pasut,phi,20.87001703012765,J m-3
+2017-10-01,Zona teraduk pasut,phi,28.734377378793198,J m-3
+2017-11-01,Zona teraduk pasut,phi,31.126154604253667,J m-3
+2017-12-01,Zona teraduk pasut,phi,30.30074960811114,J m-3
+2018-01-01,Zona teraduk pasut,phi,25.193432527873576,J m-3
+2018-02-01,Zona teraduk pasut,phi,14.457671634925166,J m-3
+2018-03-01,Zona teraduk pasut,phi,12.542544155572347,J m-3
+2018-04-01,Zona teraduk pasut,phi,19.006565249124314,J m-3
+2018-05-01,Zona teraduk pasut,phi,24.892737910519966,J m-3
+2018-06-01,Zona teraduk pasut,phi,24.554759176283913,J m-3
+2018-07-01,Zona teraduk pasut,phi,21.197480507047878,J m-3
+2018-08-01,Zona teraduk pasut,phi,20.12159224256413,J m-3
+2018-09-01,Zona teraduk pasut,phi,20.50875938512309,J m-3
+2018-10-01,Zona teraduk pasut,phi,24.49517882226934,J m-3
+2018-11-01,Zona teraduk pasut,phi,29.660350826967537,J m-3
+2018-12-01,Zona teraduk pasut,phi,19.837109495429694,J m-3
+2019-01-01,Zona teraduk pasut,phi,11.444689687568678,J m-3
+2019-02-01,Zona teraduk pasut,phi,9.898166454535925,J m-3
+2019-03-01,Zona teraduk pasut,phi,13.37358030107996,J m-3
+2019-04-01,Zona teraduk pasut,phi,20.38152592807918,J m-3
+2019-05-01,Zona teraduk pasut,phi,27.554351058090084,J m-3
+2019-06-01,Zona teraduk pasut,phi,28.68461732716776,J m-3
+2019-07-01,Zona teraduk pasut,phi,22.095780979746948,J m-3
+2019-08-01,Zona teraduk pasut,phi,20.719211456265544,J m-3
+2019-09-01,Zona teraduk pasut,phi,21.744016781697187,J m-3
+2019-10-01,Zona teraduk pasut,phi,29.024989788735,J m-3
+2019-11-01,Zona teraduk pasut,phi,30.822623292655987,J m-3
+2019-12-01,Zona teraduk pasut,phi,31.242920684254365,J m-3
+2020-01-01,Zona teraduk pasut,phi,19.970157092430835,J m-3
+2020-02-01,Zona teraduk pasut,phi,13.679905177616062,J m-3
+2020-03-01,Zona teraduk pasut,phi,16.028159669433332,J m-3
+2020-04-01,Zona teraduk pasut,phi,19.79132183077329,J m-3
+2020-05-01,Zona teraduk pasut,phi,25.823492082974607,J m-3
+2020-06-01,Zona teraduk pasut,phi,28.33718335901046,J m-3
+2020-07-01,Zona teraduk pasut,phi,22.322627409141386,J m-3
+2020-08-01,Zona teraduk pasut,phi,22.21842836541681,J m-3
+2020-09-01,Zona teraduk pasut,phi,22.547192808943517,J m-3
+2020-10-01,Zona teraduk pasut,phi,25.4838930407737,J m-3
+2020-11-01,Zona teraduk pasut,phi,27.707783309505963,J m-3
+2020-12-01,Zona teraduk pasut,phi,23.151138086989892,J m-3
+2021-01-01,Zona teraduk pasut,phi,13.904414023071208,J m-3
+2021-02-01,Zona teraduk pasut,phi,10.76950084697379,J m-3
+2021-03-01,Zona teraduk pasut,phi,18.183386887343662,J m-3
+2021-04-01,Zona teraduk pasut,phi,23.192364795350166,J m-3
+2021-05-01,Zona teraduk pasut,phi,25.80876359109624,J m-3
+2021-06-01,Zona teraduk pasut,phi,25.341863747997177,J m-3
+2021-07-01,Zona teraduk pasut,phi,22.077799884444854,J m-3
+2021-08-01,Zona teraduk pasut,phi,17.177156759549906,J m-3
+2021-09-01,Zona teraduk pasut,phi,18.056636854307648,J m-3
+2021-10-01,Zona teraduk pasut,phi,25.413474298438665,J m-3
+2021-11-01,Zona teraduk pasut,phi,26.063218403804303,J m-3
+2021-12-01,Zona teraduk pasut,phi,20.146382475765364,J m-3
+2022-01-01,Zona teraduk pasut,phi,11.304712276821059,J m-3
+2022-02-01,Zona teraduk pasut,phi,13.267679962170716,J m-3
+2022-03-01,Zona teraduk pasut,phi,14.139820078717241,J m-3
+2022-04-01,Zona teraduk pasut,phi,21.97749974447008,J m-3
+2022-05-01,Zona teraduk pasut,phi,26.431831435431693,J m-3
+2022-06-01,Zona teraduk pasut,phi,24.76727373439218,J m-3
+2022-07-01,Zona teraduk pasut,phi,18.756544296780255,J m-3
+2022-08-01,Zona teraduk pasut,phi,18.509105670947008,J m-3
+2022-09-01,Zona teraduk pasut,phi,23.307520779050723,J m-3
+2022-10-01,Zona teraduk pasut,phi,28.63193715639801,J m-3
+2022-11-01,Zona teraduk pasut,phi,26.53798747766325,J m-3
+2022-12-01,Zona teraduk pasut,phi,15.089377662929834,J m-3
+2023-01-01,Zona teraduk pasut,phi,10.513340551178919,J m-3
+2023-02-01,Zona teraduk pasut,phi,9.376363316072647,J m-3
+2023-03-01,Zona teraduk pasut,phi,15.850583032576404,J m-3
+2023-04-01,Zona teraduk pasut,phi,21.29627642774671,J m-3
+2023-05-01,Zona teraduk pasut,phi,24.07146109829928,J m-3
+2023-06-01,Zona teraduk pasut,phi,24.485298646194078,J m-3
+2023-07-01,Zona teraduk pasut,phi,20.322886789071873,J m-3
+2023-08-01,Zona teraduk pasut,phi,18.063041252207796,J m-3
+2023-09-01,Zona teraduk pasut,phi,19.89991155592306,J m-3
+2023-10-01,Zona teraduk pasut,phi,23.831043884500748,J m-3
+2023-11-01,Zona teraduk pasut,phi,27.976991318403154,J m-3
+2023-12-01,Zona teraduk pasut,phi,22.86871536480502,J m-3
+2024-01-01,Zona teraduk pasut,phi,15.053837710189097,J m-3
+2024-02-01,Zona teraduk pasut,phi,11.796408387394719,J m-3
+2024-03-01,Zona teraduk pasut,phi,14.292135410796826,J m-3
+2024-04-01,Zona teraduk pasut,phi,21.111907205420994,J m-3
+2024-05-01,Zona teraduk pasut,phi,24.31648537353946,J m-3
+2024-06-01,Zona teraduk pasut,phi,26.284400509191418,J m-3
+2024-07-01,Zona teraduk pasut,phi,21.474566858239,J m-3
+2024-08-01,Zona teraduk pasut,phi,19.26790851118898,J m-3
+2024-09-01,Zona teraduk pasut,phi,22.236875867352907,J m-3
+2024-10-01,Zona teraduk pasut,phi,26.362870213869655,J m-3
+2024-11-01,Zona teraduk pasut,phi,26.631061957644093,J m-3
+2024-12-01,Zona teraduk pasut,phi,20.084865341618617,J m-3
+2015-01-01,Zona front pasut,phi,40.38306018484033,J m-3
+2015-02-01,Zona front pasut,phi,20.93747809780581,J m-3
+2015-03-01,Zona front pasut,phi,19.294339264477355,J m-3
+2015-04-01,Zona front pasut,phi,42.96517473390469,J m-3
+2015-05-01,Zona front pasut,phi,52.18663580643134,J m-3
+2015-06-01,Zona front pasut,phi,61.712841393468665,J m-3
+2015-07-01,Zona front pasut,phi,52.35394091902416,J m-3
+2015-08-01,Zona front pasut,phi,49.776294665405146,J m-3
+2015-09-01,Zona front pasut,phi,54.34135885879164,J m-3
+2015-10-01,Zona front pasut,phi,50.47113106355495,J m-3
+2015-11-01,Zona front pasut,phi,68.08367271641747,J m-3
+2015-12-01,Zona front pasut,phi,60.02977172839252,J m-3
+2016-01-01,Zona front pasut,phi,35.81495393456804,J m-3
+2016-02-01,Zona front pasut,phi,28.109463795485194,J m-3
+2016-03-01,Zona front pasut,phi,30.836678735139056,J m-3
+2016-04-01,Zona front pasut,phi,43.33798444598778,J m-3
+2016-05-01,Zona front pasut,phi,61.333530347798714,J m-3
+2016-06-01,Zona front pasut,phi,59.123698416028724,J m-3
+2016-07-01,Zona front pasut,phi,44.55714032776083,J m-3
+2016-08-01,Zona front pasut,phi,38.209653587841395,J m-3
+2016-09-01,Zona front pasut,phi,49.6687968462551,J m-3
+2016-10-01,Zona front pasut,phi,56.73479084047364,J m-3
+2016-11-01,Zona front pasut,phi,61.308193884986636,J m-3
+2016-12-01,Zona front pasut,phi,59.84652148798032,J m-3
+2017-01-01,Zona front pasut,phi,28.4149139375471,J m-3
+2017-02-01,Zona front pasut,phi,22.693599189122022,J m-3
+2017-03-01,Zona front pasut,phi,23.81260239040572,J m-3
+2017-04-01,Zona front pasut,phi,33.49617435517168,J m-3
+2017-05-01,Zona front pasut,phi,50.91660112040668,J m-3
+2017-06-01,Zona front pasut,phi,49.64046931616408,J m-3
+2017-07-01,Zona front pasut,phi,40.84837753722785,J m-3
+2017-08-01,Zona front pasut,phi,36.367909417246715,J m-3
+2017-09-01,Zona front pasut,phi,38.735690702210874,J m-3
+2017-10-01,Zona front pasut,phi,53.09420557185052,J m-3
+2017-11-01,Zona front pasut,phi,61.99736961738987,J m-3
+2017-12-01,Zona front pasut,phi,68.10425354979932,J m-3
+2018-01-01,Zona front pasut,phi,55.3097970664244,J m-3
+2018-02-01,Zona front pasut,phi,26.256462313751697,J m-3
+2018-03-01,Zona front pasut,phi,21.500836190732517,J m-3
+2018-04-01,Zona front pasut,phi,36.37315827540011,J m-3
+2018-05-01,Zona front pasut,phi,51.015678717754454,J m-3
+2018-06-01,Zona front pasut,phi,48.391423822248534,J m-3
+2018-07-01,Zona front pasut,phi,40.21980364661721,J m-3
+2018-08-01,Zona front pasut,phi,35.35963831689308,J m-3
+2018-09-01,Zona front pasut,phi,33.68715896905842,J m-3
+2018-10-01,Zona front pasut,phi,41.95414557914198,J m-3
+2018-11-01,Zona front pasut,phi,57.48127060174745,J m-3
+2018-12-01,Zona front pasut,phi,47.33168153555865,J m-3
+2019-01-01,Zona front pasut,phi,21.377129697461026,J m-3
+2019-02-01,Zona front pasut,phi,16.19535118180279,J m-3
+2019-03-01,Zona front pasut,phi,24.94164706146841,J m-3
+2019-04-01,Zona front pasut,phi,36.11197498484432,J m-3
+2019-05-01,Zona front pasut,phi,59.061110940343724,J m-3
+2019-06-01,Zona front pasut,phi,61.89412090518138,J m-3
+2019-07-01,Zona front pasut,phi,46.07795453804761,J m-3
+2019-08-01,Zona front pasut,phi,40.678419612979695,J m-3
+2019-09-01,Zona front pasut,phi,38.51279981190641,J m-3
+2019-10-01,Zona front pasut,phi,45.53164233536679,J m-3
+2019-11-01,Zona front pasut,phi,51.60076696175922,J m-3
+2019-12-01,Zona front pasut,phi,58.269054689713684,J m-3
+2020-01-01,Zona front pasut,phi,41.72958563055635,J m-3
+2020-02-01,Zona front pasut,phi,23.37965722720734,J m-3
+2020-03-01,Zona front pasut,phi,24.251477449851766,J m-3
+2020-04-01,Zona front pasut,phi,41.527646167981,J m-3
+2020-05-01,Zona front pasut,phi,51.121543601900555,J m-3
+2020-06-01,Zona front pasut,phi,52.01788931384234,J m-3
+2020-07-01,Zona front pasut,phi,40.81004556082768,J m-3
+2020-08-01,Zona front pasut,phi,36.798353267554866,J m-3
+2020-09-01,Zona front pasut,phi,35.02200204049297,J m-3
+2020-10-01,Zona front pasut,phi,42.27663129263302,J m-3
+2020-11-01,Zona front pasut,phi,53.62608317727239,J m-3
+2020-12-01,Zona front pasut,phi,49.44077688989571,J m-3
+2021-01-01,Zona front pasut,phi,27.10851384932806,J m-3
+2021-02-01,Zona front pasut,phi,17.309923563990615,J m-3
+2021-03-01,Zona front pasut,phi,26.92536862696213,J m-3
+2021-04-01,Zona front pasut,phi,42.79321584666545,J m-3
+2021-05-01,Zona front pasut,phi,49.71438704629788,J m-3
+2021-06-01,Zona front pasut,phi,48.866672479507734,J m-3
+2021-07-01,Zona front pasut,phi,41.51216912847142,J m-3
+2021-08-01,Zona front pasut,phi,32.48466283668988,J m-3
+2021-09-01,Zona front pasut,phi,32.83340822261853,J m-3
+2021-10-01,Zona front pasut,phi,44.57424873605183,J m-3
+2021-11-01,Zona front pasut,phi,47.95426424841998,J m-3
+2021-12-01,Zona front pasut,phi,40.57523723455281,J m-3
+2022-01-01,Zona front pasut,phi,18.487690776210556,J m-3
+2022-02-01,Zona front pasut,phi,20.732586901515283,J m-3
+2022-03-01,Zona front pasut,phi,23.241593658760657,J m-3
+2022-04-01,Zona front pasut,phi,32.786391435058725,J m-3
+2022-05-01,Zona front pasut,phi,48.81619189538994,J m-3
+2022-06-01,Zona front pasut,phi,53.226525509244894,J m-3
+2022-07-01,Zona front pasut,phi,42.4715559703551,J m-3
+2022-08-01,Zona front pasut,phi,34.7918437261716,J m-3
+2022-09-01,Zona front pasut,phi,39.17649879760997,J m-3
+2022-10-01,Zona front pasut,phi,52.95123813293419,J m-3
+2022-11-01,Zona front pasut,phi,55.94408750242225,J m-3
+2022-12-01,Zona front pasut,phi,37.22334924985873,J m-3
+2023-01-01,Zona front pasut,phi,18.549413442437913,J m-3
+2023-02-01,Zona front pasut,phi,16.29665427309367,J m-3
+2023-03-01,Zona front pasut,phi,25.43695889662642,J m-3
+2023-04-01,Zona front pasut,phi,37.778212792745215,J m-3
+2023-05-01,Zona front pasut,phi,47.07315030621489,J m-3
+2023-06-01,Zona front pasut,phi,49.86965530255661,J m-3
+2023-07-01,Zona front pasut,phi,42.387732415119345,J m-3
+2023-08-01,Zona front pasut,phi,38.0882128417438,J m-3
+2023-09-01,Zona front pasut,phi,35.84697729208802,J m-3
+2023-10-01,Zona front pasut,phi,37.4124536918864,J m-3
+2023-11-01,Zona front pasut,phi,44.0245408979651,J m-3
+2023-12-01,Zona front pasut,phi,42.722021381021094,J m-3
+2024-01-01,Zona front pasut,phi,27.5875615506946,J m-3
+2024-02-01,Zona front pasut,phi,19.620120247991437,J m-3
+2024-03-01,Zona front pasut,phi,24.494469712196796,J m-3
+2024-04-01,Zona front pasut,phi,33.09626523063999,J m-3
+2024-05-01,Zona front pasut,phi,44.456264692937026,J m-3
+2024-06-01,Zona front pasut,phi,53.01174161732395,J m-3
+2024-07-01,Zona front pasut,phi,42.626206182597514,J m-3
+2024-08-01,Zona front pasut,phi,34.27807246110887,J m-3
+2024-09-01,Zona front pasut,phi,35.29718095422022,J m-3
+2024-10-01,Zona front pasut,phi,42.45964167263172,J m-3
+2024-11-01,Zona front pasut,phi,49.41535077107126,J m-3
+2024-12-01,Zona front pasut,phi,42.02338837755813,J m-3
+2015-01-01,Zona berlapis (paparan),phi,229.60516129985243,J m-3
+2015-02-01,Zona berlapis (paparan),phi,195.26971418878915,J m-3
+2015-03-01,Zona berlapis (paparan),phi,204.72528232302926,J m-3
+2015-04-01,Zona berlapis (paparan),phi,286.4742625566761,J m-3
+2015-05-01,Zona berlapis (paparan),phi,338.8110643060955,J m-3
+2015-06-01,Zona berlapis (paparan),phi,347.64754172208853,J m-3
+2015-07-01,Zona berlapis (paparan),phi,295.096978143865,J m-3
+2015-08-01,Zona berlapis (paparan),phi,254.0962149408013,J m-3
+2015-09-01,Zona berlapis (paparan),phi,258.08559666533085,J m-3
+2015-10-01,Zona berlapis (paparan),phi,253.82416776146906,J m-3
+2015-11-01,Zona berlapis (paparan),phi,275.82431827739344,J m-3
+2015-12-01,Zona berlapis (paparan),phi,272.37740307926236,J m-3
+2016-01-01,Zona berlapis (paparan),phi,231.42024903080608,J m-3
+2016-02-01,Zona berlapis (paparan),phi,245.97886603122762,J m-3
+2016-03-01,Zona berlapis (paparan),phi,269.684312093391,J m-3
+2016-04-01,Zona berlapis (paparan),phi,311.49701722785034,J m-3
+2016-05-01,Zona berlapis (paparan),phi,363.14605679452177,J m-3
+2016-06-01,Zona berlapis (paparan),phi,341.0481243217602,J m-3
+2016-07-01,Zona berlapis (paparan),phi,280.21342333632845,J m-3
+2016-08-01,Zona berlapis (paparan),phi,233.9752399074777,J m-3
+2016-09-01,Zona berlapis (paparan),phi,243.35968322904236,J m-3
+2016-10-01,Zona berlapis (paparan),phi,260.7200458951589,J m-3
+2016-11-01,Zona berlapis (paparan),phi,261.1445101902698,J m-3
+2016-12-01,Zona berlapis (paparan),phi,259.0028576837656,J m-3
+2017-01-01,Zona berlapis (paparan),phi,196.25993322542647,J m-3
+2017-02-01,Zona berlapis (paparan),phi,183.79406470970014,J m-3
+2017-03-01,Zona berlapis (paparan),phi,223.12443263823974,J m-3
+2017-04-01,Zona berlapis (paparan),phi,237.66191608675499,J m-3
+2017-05-01,Zona berlapis (paparan),phi,305.54992879442347,J m-3
+2017-06-01,Zona berlapis (paparan),phi,316.0294902377425,J m-3
+2017-07-01,Zona berlapis (paparan),phi,281.3979432563374,J m-3
+2017-08-01,Zona berlapis (paparan),phi,256.6031435575708,J m-3
+2017-09-01,Zona berlapis (paparan),phi,238.27395081843403,J m-3
+2017-10-01,Zona berlapis (paparan),phi,238.66470155077303,J m-3
+2017-11-01,Zona berlapis (paparan),phi,248.05334949222916,J m-3
+2017-12-01,Zona berlapis (paparan),phi,261.55110515756013,J m-3
+2018-01-01,Zona berlapis (paparan),phi,249.1807030364336,J m-3
+2018-02-01,Zona berlapis (paparan),phi,195.74893541903398,J m-3
+2018-03-01,Zona berlapis (paparan),phi,208.3166588184938,J m-3
+2018-04-01,Zona berlapis (paparan),phi,270.50537581287773,J m-3
+2018-05-01,Zona berlapis (paparan),phi,334.2720833283231,J m-3
+2018-06-01,Zona berlapis (paparan),phi,316.1978159551196,J m-3
+2018-07-01,Zona berlapis (paparan),phi,269.88117393081257,J m-3
+2018-08-01,Zona berlapis (paparan),phi,236.13367814496144,J m-3
+2018-09-01,Zona berlapis (paparan),phi,222.6448071452223,J m-3
+2018-10-01,Zona berlapis (paparan),phi,223.60817339707404,J m-3
+2018-11-01,Zona berlapis (paparan),phi,249.37164555425895,J m-3
+2018-12-01,Zona berlapis (paparan),phi,247.7145357021417,J m-3
+2019-01-01,Zona berlapis (paparan),phi,203.37403447782827,J m-3
+2019-02-01,Zona berlapis (paparan),phi,173.3753808993694,J m-3
+2019-03-01,Zona berlapis (paparan),phi,216.63894809906012,J m-3
+2019-04-01,Zona berlapis (paparan),phi,259.76979187228534,J m-3
+2019-05-01,Zona berlapis (paparan),phi,355.04801803173206,J m-3
+2019-06-01,Zona berlapis (paparan),phi,350.59300512528506,J m-3
+2019-07-01,Zona berlapis (paparan),phi,280.4065020487167,J m-3
+2019-08-01,Zona berlapis (paparan),phi,246.1743742902168,J m-3
+2019-09-01,Zona berlapis (paparan),phi,234.82410511371208,J m-3
+2019-10-01,Zona berlapis (paparan),phi,236.6026424679823,J m-3
+2019-11-01,Zona berlapis (paparan),phi,247.0607389613281,J m-3
+2019-12-01,Zona berlapis (paparan),phi,260.69554074356125,J m-3
+2020-01-01,Zona berlapis (paparan),phi,241.95534561363897,J m-3
+2020-02-01,Zona berlapis (paparan),phi,206.06551891741844,J m-3
+2020-03-01,Zona berlapis (paparan),phi,221.62804352453585,J m-3
+2020-04-01,Zona berlapis (paparan),phi,280.6553134492022,J m-3
+2020-05-01,Zona berlapis (paparan),phi,335.3730278173675,J m-3
+2020-06-01,Zona berlapis (paparan),phi,317.0588195678669,J m-3
+2020-07-01,Zona berlapis (paparan),phi,269.49838803872547,J m-3
+2020-08-01,Zona berlapis (paparan),phi,237.05918804528218,J m-3
+2020-09-01,Zona berlapis (paparan),phi,217.64486904635854,J m-3
+2020-10-01,Zona berlapis (paparan),phi,220.1534441085402,J m-3
+2020-11-01,Zona berlapis (paparan),phi,241.85263995441457,J m-3
+2020-12-01,Zona berlapis (paparan),phi,230.80337572720592,J m-3
+2021-01-01,Zona berlapis (paparan),phi,183.29728629244002,J m-3
+2021-02-01,Zona berlapis (paparan),phi,134.4956894842231,J m-3
+2021-03-01,Zona berlapis (paparan),phi,166.81335053167763,J m-3
+2021-04-01,Zona berlapis (paparan),phi,229.77013951492802,J m-3
+2021-05-01,Zona berlapis (paparan),phi,278.0110555656102,J m-3
+2021-06-01,Zona berlapis (paparan),phi,286.53955352362584,J m-3
+2021-07-01,Zona berlapis (paparan),phi,264.74473158046567,J m-3
+2021-08-01,Zona berlapis (paparan),phi,235.6668343381263,J m-3
+2021-09-01,Zona berlapis (paparan),phi,225.30373764245368,J m-3
+2021-10-01,Zona berlapis (paparan),phi,231.2775164492455,J m-3
+2021-11-01,Zona berlapis (paparan),phi,223.6274665628158,J m-3
+2021-12-01,Zona berlapis (paparan),phi,204.05387239671822,J m-3
+2022-01-01,Zona berlapis (paparan),phi,150.30036106849644,J m-3
+2022-02-01,Zona berlapis (paparan),phi,161.9277421268245,J m-3
+2022-03-01,Zona berlapis (paparan),phi,186.4487063589853,J m-3
+2022-04-01,Zona berlapis (paparan),phi,235.04438020171466,J m-3
+2022-05-01,Zona berlapis (paparan),phi,267.0452337085648,J m-3
+2022-06-01,Zona berlapis (paparan),phi,271.9053179778235,J m-3
+2022-07-01,Zona berlapis (paparan),phi,239.81031542592478,J m-3
+2022-08-01,Zona berlapis (paparan),phi,213.5017574832904,J m-3
+2022-09-01,Zona berlapis (paparan),phi,208.75455102676946,J m-3
+2022-10-01,Zona berlapis (paparan),phi,236.87926280776202,J m-3
+2022-11-01,Zona berlapis (paparan),phi,240.76064000854845,J m-3
+2022-12-01,Zona berlapis (paparan),phi,220.62435774558892,J m-3
+2023-01-01,Zona berlapis (paparan),phi,143.8981099057176,J m-3
+2023-02-01,Zona berlapis (paparan),phi,128.86538445826122,J m-3
+2023-03-01,Zona berlapis (paparan),phi,139.09232885511105,J m-3
+2023-04-01,Zona berlapis (paparan),phi,199.65746011877758,J m-3
+2023-05-01,Zona berlapis (paparan),phi,275.2890715908302,J m-3
+2023-06-01,Zona berlapis (paparan),phi,307.43903131340676,J m-3
+2023-07-01,Zona berlapis (paparan),phi,288.3555328055263,J m-3
+2023-08-01,Zona berlapis (paparan),phi,268.7565754543681,J m-3
+2023-09-01,Zona berlapis (paparan),phi,253.43191492768253,J m-3
+2023-10-01,Zona berlapis (paparan),phi,242.68107375936916,J m-3
+2023-11-01,Zona berlapis (paparan),phi,252.91269577434923,J m-3
+2023-12-01,Zona berlapis (paparan),phi,255.52691396109984,J m-3
+2024-01-01,Zona berlapis (paparan),phi,204.99492510081393,J m-3
+2024-02-01,Zona berlapis (paparan),phi,158.09043385539454,J m-3
+2024-03-01,Zona berlapis (paparan),phi,196.32183093445107,J m-3
+2024-04-01,Zona berlapis (paparan),phi,255.0997199003996,J m-3
+2024-05-01,Zona berlapis (paparan),phi,323.1594007253706,J m-3
+2024-06-01,Zona berlapis (paparan),phi,328.11262940976144,J m-3
+2024-07-01,Zona berlapis (paparan),phi,284.71112675426326,J m-3
+2024-08-01,Zona berlapis (paparan),phi,245.5071805877982,J m-3
+2024-09-01,Zona berlapis (paparan),phi,227.51682135674446,J m-3
+2024-10-01,Zona berlapis (paparan),phi,233.83614437762571,J m-3
+2024-11-01,Zona berlapis (paparan),phi,240.17027559574626,J m-3
+2024-12-01,Zona berlapis (paparan),phi,224.99728833743208,J m-3
+2015-01-01,Tepi paparan/laut dalam (>200 m),phi,1262.5777660551134,J m-3
+2015-02-01,Tepi paparan/laut dalam (>200 m),phi,1297.050327905952,J m-3
+2015-03-01,Tepi paparan/laut dalam (>200 m),phi,1289.4803824177072,J m-3
+2015-04-01,Tepi paparan/laut dalam (>200 m),phi,1257.9770574389927,J m-3
+2015-05-01,Tepi paparan/laut dalam (>200 m),phi,1136.075431833995,J m-3
+2015-06-01,Tepi paparan/laut dalam (>200 m),phi,1000.1088551358505,J m-3
+2015-07-01,Tepi paparan/laut dalam (>200 m),phi,902.6454203263987,J m-3
+2015-08-01,Tepi paparan/laut dalam (>200 m),phi,802.1583784364822,J m-3
+2015-09-01,Tepi paparan/laut dalam (>200 m),phi,827.0332034036057,J m-3
+2015-10-01,Tepi paparan/laut dalam (>200 m),phi,862.4780797549604,J m-3
+2015-11-01,Tepi paparan/laut dalam (>200 m),phi,950.5951829615674,J m-3
+2015-12-01,Tepi paparan/laut dalam (>200 m),phi,1066.1955955502904,J m-3
+2016-01-01,Tepi paparan/laut dalam (>200 m),phi,1211.7889309982427,J m-3
+2016-02-01,Tepi paparan/laut dalam (>200 m),phi,1255.210110106738,J m-3
+2016-03-01,Tepi paparan/laut dalam (>200 m),phi,1294.616612056717,J m-3
+2016-04-01,Tepi paparan/laut dalam (>200 m),phi,1276.040894850155,J m-3
+2016-05-01,Tepi paparan/laut dalam (>200 m),phi,1193.8327164434347,J m-3
+2016-06-01,Tepi paparan/laut dalam (>200 m),phi,1099.9939661540116,J m-3
+2016-07-01,Tepi paparan/laut dalam (>200 m),phi,1004.3898821705988,J m-3
+2016-08-01,Tepi paparan/laut dalam (>200 m),phi,937.8359456589192,J m-3
+2016-09-01,Tepi paparan/laut dalam (>200 m),phi,968.8301127808181,J m-3
+2016-10-01,Tepi paparan/laut dalam (>200 m),phi,1064.0635932825903,J m-3
+2016-11-01,Tepi paparan/laut dalam (>200 m),phi,1158.6704245579672,J m-3
+2016-12-01,Tepi paparan/laut dalam (>200 m),phi,1260.386236122622,J m-3
+2017-01-01,Tepi paparan/laut dalam (>200 m),phi,1299.0603840860354,J m-3
+2017-02-01,Tepi paparan/laut dalam (>200 m),phi,1317.9344440339223,J m-3
+2017-03-01,Tepi paparan/laut dalam (>200 m),phi,1335.8101480089585,J m-3
+2017-04-01,Tepi paparan/laut dalam (>200 m),phi,1309.02699403619,J m-3
+2017-05-01,Tepi paparan/laut dalam (>200 m),phi,1189.6056724755142,J m-3
+2017-06-01,Tepi paparan/laut dalam (>200 m),phi,1090.1467672026952,J m-3
+2017-07-01,Tepi paparan/laut dalam (>200 m),phi,1035.2252485773126,J m-3
+2017-08-01,Tepi paparan/laut dalam (>200 m),phi,988.9242032408812,J m-3
+2017-09-01,Tepi paparan/laut dalam (>200 m),phi,982.391015430408,J m-3
+2017-10-01,Tepi paparan/laut dalam (>200 m),phi,1109.0711826417994,J m-3
+2017-11-01,Tepi paparan/laut dalam (>200 m),phi,1193.0898973816084,J m-3
+2017-12-01,Tepi paparan/laut dalam (>200 m),phi,1273.9378861872447,J m-3
+2018-01-01,Tepi paparan/laut dalam (>200 m),phi,1331.943254419094,J m-3
+2018-02-01,Tepi paparan/laut dalam (>200 m),phi,1378.5151224166596,J m-3
+2018-03-01,Tepi paparan/laut dalam (>200 m),phi,1384.2729376629093,J m-3
+2018-04-01,Tepi paparan/laut dalam (>200 m),phi,1350.9044838354994,J m-3
+2018-05-01,Tepi paparan/laut dalam (>200 m),phi,1193.8018349541485,J m-3
+2018-06-01,Tepi paparan/laut dalam (>200 m),phi,1032.3149609150578,J m-3
+2018-07-01,Tepi paparan/laut dalam (>200 m),phi,961.6025709410295,J m-3
+2018-08-01,Tepi paparan/laut dalam (>200 m),phi,975.0600052853498,J m-3
+2018-09-01,Tepi paparan/laut dalam (>200 m),phi,987.4969951716934,J m-3
+2018-10-01,Tepi paparan/laut dalam (>200 m),phi,1010.6708042485586,J m-3
+2018-11-01,Tepi paparan/laut dalam (>200 m),phi,1099.7372955749217,J m-3
+2018-12-01,Tepi paparan/laut dalam (>200 m),phi,1219.2577858643258,J m-3
+2019-01-01,Tepi paparan/laut dalam (>200 m),phi,1295.5230564488947,J m-3
+2019-02-01,Tepi paparan/laut dalam (>200 m),phi,1331.4269290245188,J m-3
+2019-03-01,Tepi paparan/laut dalam (>200 m),phi,1339.2102364738996,J m-3
+2019-04-01,Tepi paparan/laut dalam (>200 m),phi,1321.8236906738587,J m-3
+2019-05-01,Tepi paparan/laut dalam (>200 m),phi,1178.0324233551441,J m-3
+2019-06-01,Tepi paparan/laut dalam (>200 m),phi,987.8717364258583,J m-3
+2019-07-01,Tepi paparan/laut dalam (>200 m),phi,881.3772351193243,J m-3
+2019-08-01,Tepi paparan/laut dalam (>200 m),phi,843.3294446483986,J m-3
+2019-09-01,Tepi paparan/laut dalam (>200 m),phi,840.5193086552721,J m-3
+2019-10-01,Tepi paparan/laut dalam (>200 m),phi,956.1020158471076,J m-3
+2019-11-01,Tepi paparan/laut dalam (>200 m),phi,1081.3532187906817,J m-3
+2019-12-01,Tepi paparan/laut dalam (>200 m),phi,1163.5560107010483,J m-3
+2020-01-01,Tepi paparan/laut dalam (>200 m),phi,1310.456823348715,J m-3
+2020-02-01,Tepi paparan/laut dalam (>200 m),phi,1361.0029978665211,J m-3
+2020-03-01,Tepi paparan/laut dalam (>200 m),phi,1341.5129537716384,J m-3
+2020-04-01,Tepi paparan/laut dalam (>200 m),phi,1293.6630137814723,J m-3
+2020-05-01,Tepi paparan/laut dalam (>200 m),phi,1139.4846581420172,J m-3
+2020-06-01,Tepi paparan/laut dalam (>200 m),phi,1017.8161196464545,J m-3
+2020-07-01,Tepi paparan/laut dalam (>200 m),phi,920.8861398107342,J m-3
+2020-08-01,Tepi paparan/laut dalam (>200 m),phi,930.9488168834087,J m-3
+2020-09-01,Tepi paparan/laut dalam (>200 m),phi,946.7535738582012,J m-3
+2020-10-01,Tepi paparan/laut dalam (>200 m),phi,1036.920717702179,J m-3
+2020-11-01,Tepi paparan/laut dalam (>200 m),phi,1112.289882443769,J m-3
+2020-12-01,Tepi paparan/laut dalam (>200 m),phi,1183.1778547334332,J m-3
+2021-01-01,Tepi paparan/laut dalam (>200 m),phi,1250.8791433240408,J m-3
+2021-02-01,Tepi paparan/laut dalam (>200 m),phi,1226.6026902891065,J m-3
+2021-03-01,Tepi paparan/laut dalam (>200 m),phi,1278.7529239103094,J m-3
+2021-04-01,Tepi paparan/laut dalam (>200 m),phi,1245.4476383102044,J m-3
+2021-05-01,Tepi paparan/laut dalam (>200 m),phi,1153.062190781503,J m-3
+2021-06-01,Tepi paparan/laut dalam (>200 m),phi,1050.8456473456629,J m-3
+2021-07-01,Tepi paparan/laut dalam (>200 m),phi,1003.2235905092998,J m-3
+2021-08-01,Tepi paparan/laut dalam (>200 m),phi,962.1495987526332,J m-3
+2021-09-01,Tepi paparan/laut dalam (>200 m),phi,968.9361085267933,J m-3
+2021-10-01,Tepi paparan/laut dalam (>200 m),phi,1065.1480840747008,J m-3
+2021-11-01,Tepi paparan/laut dalam (>200 m),phi,1125.657696988914,J m-3
+2021-12-01,Tepi paparan/laut dalam (>200 m),phi,1178.72299423849,J m-3
+2022-01-01,Tepi paparan/laut dalam (>200 m),phi,1291.7889796155637,J m-3
+2022-02-01,Tepi paparan/laut dalam (>200 m),phi,1316.1221842030545,J m-3
+2022-03-01,Tepi paparan/laut dalam (>200 m),phi,1314.7369548802787,J m-3
+2022-04-01,Tepi paparan/laut dalam (>200 m),phi,1258.6429581505938,J m-3
+2022-05-01,Tepi paparan/laut dalam (>200 m),phi,1205.8309579973889,J m-3
+2022-06-01,Tepi paparan/laut dalam (>200 m),phi,1117.4903949061686,J m-3
+2022-07-01,Tepi paparan/laut dalam (>200 m),phi,1001.0221449427546,J m-3
+2022-08-01,Tepi paparan/laut dalam (>200 m),phi,950.8944074497813,J m-3
+2022-09-01,Tepi paparan/laut dalam (>200 m),phi,933.3269051125345,J m-3
+2022-10-01,Tepi paparan/laut dalam (>200 m),phi,987.138819903852,J m-3
+2022-11-01,Tepi paparan/laut dalam (>200 m),phi,1023.3853436047698,J m-3
+2022-12-01,Tepi paparan/laut dalam (>200 m),phi,1064.6353082442529,J m-3
+2023-01-01,Tepi paparan/laut dalam (>200 m),phi,1088.543458193962,J m-3
+2023-02-01,Tepi paparan/laut dalam (>200 m),phi,1129.0016266514024,J m-3
+2023-03-01,Tepi paparan/laut dalam (>200 m),phi,1169.0985933012828,J m-3
+2023-04-01,Tepi paparan/laut dalam (>200 m),phi,1231.706371040008,J m-3
+2023-05-01,Tepi paparan/laut dalam (>200 m),phi,1176.132841823262,J m-3
+2023-06-01,Tepi paparan/laut dalam (>200 m),phi,1072.1536136977759,J m-3
+2023-07-01,Tepi paparan/laut dalam (>200 m),phi,999.1295089180002,J m-3
+2023-08-01,Tepi paparan/laut dalam (>200 m),phi,902.6261502166283,J m-3
+2023-09-01,Tepi paparan/laut dalam (>200 m),phi,887.9742593558103,J m-3
+2023-10-01,Tepi paparan/laut dalam (>200 m),phi,947.1475562236336,J m-3
+2023-11-01,Tepi paparan/laut dalam (>200 m),phi,1029.155422332204,J m-3
+2023-12-01,Tepi paparan/laut dalam (>200 m),phi,1160.0223082448263,J m-3
+2024-01-01,Tepi paparan/laut dalam (>200 m),phi,1282.0724431662923,J m-3
+2024-02-01,Tepi paparan/laut dalam (>200 m),phi,1297.7992686404434,J m-3
+2024-03-01,Tepi paparan/laut dalam (>200 m),phi,1328.3986889667524,J m-3
+2024-04-01,Tepi paparan/laut dalam (>200 m),phi,1321.5276333903569,J m-3
+2024-05-01,Tepi paparan/laut dalam (>200 m),phi,1175.1321614329909,J m-3
+2024-06-01,Tepi paparan/laut dalam (>200 m),phi,1029.8999820498632,J m-3
+2024-07-01,Tepi paparan/laut dalam (>200 m),phi,976.059352873281,J m-3
+2024-08-01,Tepi paparan/laut dalam (>200 m),phi,954.5086861328882,J m-3
+2024-09-01,Tepi paparan/laut dalam (>200 m),phi,1021.7377986518871,J m-3
+2024-10-01,Tepi paparan/laut dalam (>200 m),phi,1112.3667072596095,J m-3
+2024-11-01,Tepi paparan/laut dalam (>200 m),phi,1193.2304552527573,J m-3
+2024-12-01,Tepi paparan/laut dalam (>200 m),phi,1254.99766565811,J m-3
+2015-01-01,Domain Arafura,dT_surface_bottom,2.4510449541975112,degC
+2015-02-01,Domain Arafura,dT_surface_bottom,1.8778996291495347,degC
+2015-03-01,Domain Arafura,dT_surface_bottom,1.889980300477689,degC
+2015-04-01,Domain Arafura,dT_surface_bottom,2.4436810017624397,degC
+2015-05-01,Domain Arafura,dT_surface_bottom,2.80517666654289,degC
+2015-06-01,Domain Arafura,dT_surface_bottom,3.2164824419320324,degC
+2015-07-01,Domain Arafura,dT_surface_bottom,3.0723516625882903,degC
+2015-08-01,Domain Arafura,dT_surface_bottom,3.1607658285182247,degC
+2015-09-01,Domain Arafura,dT_surface_bottom,3.6056671683942563,degC
+2015-10-01,Domain Arafura,dT_surface_bottom,3.6039656705417173,degC
+2015-11-01,Domain Arafura,dT_surface_bottom,4.554540699847441,degC
+2015-12-01,Domain Arafura,dT_surface_bottom,3.944054397500456,degC
+2016-01-01,Domain Arafura,dT_surface_bottom,2.8709315525251182,degC
+2016-02-01,Domain Arafura,dT_surface_bottom,2.648908488661835,degC
+2016-03-01,Domain Arafura,dT_surface_bottom,2.7714964840243663,degC
+2016-04-01,Domain Arafura,dT_surface_bottom,2.7926437583156765,degC
+2016-05-01,Domain Arafura,dT_surface_bottom,3.295136308882119,degC
+2016-06-01,Domain Arafura,dT_surface_bottom,3.154622480851467,degC
+2016-07-01,Domain Arafura,dT_surface_bottom,2.5735362017342576,degC
+2016-08-01,Domain Arafura,dT_surface_bottom,2.3942304658564035,degC
+2016-09-01,Domain Arafura,dT_surface_bottom,2.9539475882666073,degC
+2016-10-01,Domain Arafura,dT_surface_bottom,3.0182941508537686,degC
+2016-11-01,Domain Arafura,dT_surface_bottom,3.13398129337816,degC
+2016-12-01,Domain Arafura,dT_surface_bottom,2.7474281001755156,degC
+2017-01-01,Domain Arafura,dT_surface_bottom,1.8869619136020153,degC
+2017-02-01,Domain Arafura,dT_surface_bottom,1.7199047966169296,degC
+2017-03-01,Domain Arafura,dT_surface_bottom,1.9443568433354137,degC
+2017-04-01,Domain Arafura,dT_surface_bottom,1.801177712188421,degC
+2017-05-01,Domain Arafura,dT_surface_bottom,2.1516223918395982,degC
+2017-06-01,Domain Arafura,dT_surface_bottom,2.375413921456719,degC
+2017-07-01,Domain Arafura,dT_surface_bottom,2.1544357730609276,degC
+2017-08-01,Domain Arafura,dT_surface_bottom,2.1930656818754675,degC
+2017-09-01,Domain Arafura,dT_surface_bottom,2.4829271353546165,degC
+2017-10-01,Domain Arafura,dT_surface_bottom,3.017752439031897,degC
+2017-11-01,Domain Arafura,dT_surface_bottom,3.072476711589666,degC
+2017-12-01,Domain Arafura,dT_surface_bottom,3.0871988653447873,degC
+2018-01-01,Domain Arafura,dT_surface_bottom,2.507617636584654,degC
+2018-02-01,Domain Arafura,dT_surface_bottom,1.8413218322714024,degC
+2018-03-01,Domain Arafura,dT_surface_bottom,1.758399758775893,degC
+2018-04-01,Domain Arafura,dT_surface_bottom,2.176978545942802,degC
+2018-05-01,Domain Arafura,dT_surface_bottom,2.5552175278894786,degC
+2018-06-01,Domain Arafura,dT_surface_bottom,2.6155728909712956,degC
+2018-07-01,Domain Arafura,dT_surface_bottom,2.3329022704246474,degC
+2018-08-01,Domain Arafura,dT_surface_bottom,2.2929446397430824,degC
+2018-09-01,Domain Arafura,dT_surface_bottom,2.3680462991120392,degC
+2018-10-01,Domain Arafura,dT_surface_bottom,2.9293064537815043,degC
+2018-11-01,Domain Arafura,dT_surface_bottom,3.4760922369754126,degC
+2018-12-01,Domain Arafura,dT_surface_bottom,3.011495108277713,degC
+2019-01-01,Domain Arafura,dT_surface_bottom,2.017247397728996,degC
+2019-02-01,Domain Arafura,dT_surface_bottom,1.7588903372622917,degC
+2019-03-01,Domain Arafura,dT_surface_bottom,1.8622617039235672,degC
+2019-04-01,Domain Arafura,dT_surface_bottom,2.0648519072016995,degC
+2019-05-01,Domain Arafura,dT_surface_bottom,2.6000287566140803,degC
+2019-06-01,Domain Arafura,dT_surface_bottom,3.156097895139747,degC
+2019-07-01,Domain Arafura,dT_surface_bottom,2.7643414188263096,degC
+2019-08-01,Domain Arafura,dT_surface_bottom,2.76161003352354,degC
+2019-09-01,Domain Arafura,dT_surface_bottom,2.89345732649867,degC
+2019-10-01,Domain Arafura,dT_surface_bottom,3.339584135856768,degC
+2019-11-01,Domain Arafura,dT_surface_bottom,3.6347317052662484,degC
+2019-12-01,Domain Arafura,dT_surface_bottom,3.965718476821286,degC
+2020-01-01,Domain Arafura,dT_surface_bottom,2.939245193460971,degC
+2020-02-01,Domain Arafura,dT_surface_bottom,2.2456291059447278,degC
+2020-03-01,Domain Arafura,dT_surface_bottom,2.2092401216815953,degC
+2020-04-01,Domain Arafura,dT_surface_bottom,2.340520868603316,degC
+2020-05-01,Domain Arafura,dT_surface_bottom,2.7822557084842208,degC
+2020-06-01,Domain Arafura,dT_surface_bottom,2.863363847134448,degC
+2020-07-01,Domain Arafura,dT_surface_bottom,2.4932733337775663,degC
+2020-08-01,Domain Arafura,dT_surface_bottom,2.542702898650468,degC
+2020-09-01,Domain Arafura,dT_surface_bottom,2.474698471544737,degC
+2020-10-01,Domain Arafura,dT_surface_bottom,2.7499295795385863,degC
+2020-11-01,Domain Arafura,dT_surface_bottom,3.1247336140079325,degC
+2020-12-01,Domain Arafura,dT_surface_bottom,2.617897360089205,degC
+2021-01-01,Domain Arafura,dT_surface_bottom,1.7744840097484,degC
+2021-02-01,Domain Arafura,dT_surface_bottom,1.348314513894698,degC
+2021-03-01,Domain Arafura,dT_surface_bottom,1.7558024600586426,degC
+2021-04-01,Domain Arafura,dT_surface_bottom,1.9166457949785252,degC
+2021-05-01,Domain Arafura,dT_surface_bottom,2.166077839114295,degC
+2021-06-01,Domain Arafura,dT_surface_bottom,2.4262842228225594,degC
+2021-07-01,Domain Arafura,dT_surface_bottom,2.197754112846594,degC
+2021-08-01,Domain Arafura,dT_surface_bottom,2.0109360955242326,degC
+2021-09-01,Domain Arafura,dT_surface_bottom,2.206111355480621,degC
+2021-10-01,Domain Arafura,dT_surface_bottom,2.994671813541258,degC
+2021-11-01,Domain Arafura,dT_surface_bottom,2.911332462443155,degC
+2021-12-01,Domain Arafura,dT_surface_bottom,2.3323049793293147,degC
+2022-01-01,Domain Arafura,dT_surface_bottom,1.5290551136807533,degC
+2022-02-01,Domain Arafura,dT_surface_bottom,1.618999784977136,degC
+2022-03-01,Domain Arafura,dT_surface_bottom,1.725787969431812,degC
+2022-04-01,Domain Arafura,dT_surface_bottom,2.002748454287659,degC
+2022-05-01,Domain Arafura,dT_surface_bottom,2.0070813048216722,degC
+2022-06-01,Domain Arafura,dT_surface_bottom,1.983796372035045,degC
+2022-07-01,Domain Arafura,dT_surface_bottom,1.6722893308625493,degC
+2022-08-01,Domain Arafura,dT_surface_bottom,1.7149197805123992,degC
+2022-09-01,Domain Arafura,dT_surface_bottom,2.144493033774894,degC
+2022-10-01,Domain Arafura,dT_surface_bottom,2.895863404254378,degC
+2022-11-01,Domain Arafura,dT_surface_bottom,2.9974095415464275,degC
+2022-12-01,Domain Arafura,dT_surface_bottom,2.1814285946819503,degC
+2023-01-01,Domain Arafura,dT_surface_bottom,1.3538302278917356,degC
+2023-02-01,Domain Arafura,dT_surface_bottom,1.2187421112118038,degC
+2023-03-01,Domain Arafura,dT_surface_bottom,1.5453260023052418,degC
+2023-04-01,Domain Arafura,dT_surface_bottom,1.7077960263280412,degC
+2023-05-01,Domain Arafura,dT_surface_bottom,1.7454729608229718,degC
+2023-06-01,Domain Arafura,dT_surface_bottom,2.231071052740559,degC
+2023-07-01,Domain Arafura,dT_surface_bottom,2.1230324969498118,degC
+2023-08-01,Domain Arafura,dT_surface_bottom,2.2290251830737,degC
+2023-09-01,Domain Arafura,dT_surface_bottom,2.4298672954011993,degC
+2023-10-01,Domain Arafura,dT_surface_bottom,2.798374500373699,degC
+2023-11-01,Domain Arafura,dT_surface_bottom,3.305870183559086,degC
+2023-12-01,Domain Arafura,dT_surface_bottom,3.1041574122134468,degC
+2024-01-01,Domain Arafura,dT_surface_bottom,2.214796663082961,degC
+2024-02-01,Domain Arafura,dT_surface_bottom,1.6845874339667437,degC
+2024-03-01,Domain Arafura,dT_surface_bottom,1.9819390667893921,degC
+2024-04-01,Domain Arafura,dT_surface_bottom,2.102369920086934,degC
+2024-05-01,Domain Arafura,dT_surface_bottom,2.399254105496682,degC
+2024-06-01,Domain Arafura,dT_surface_bottom,2.651106851975071,degC
+2024-07-01,Domain Arafura,dT_surface_bottom,2.2920292318226805,degC
+2024-08-01,Domain Arafura,dT_surface_bottom,2.2308070903814325,degC
+2024-09-01,Domain Arafura,dT_surface_bottom,2.4705807221244056,degC
+2024-10-01,Domain Arafura,dT_surface_bottom,2.8180182332001067,degC
+2024-11-01,Domain Arafura,dT_surface_bottom,2.9411057332485173,degC
+2024-12-01,Domain Arafura,dT_surface_bottom,2.3658514878095827,degC
+2015-01-01,Zona teraduk pasut,dT_surface_bottom,0.541626453917579,degC
+2015-02-01,Zona teraduk pasut,dT_surface_bottom,0.2583246346137416,degC
+2015-03-01,Zona teraduk pasut,dT_surface_bottom,0.20901134444020858,degC
+2015-04-01,Zona teraduk pasut,dT_surface_bottom,0.28709231149791653,degC
+2015-05-01,Zona teraduk pasut,dT_surface_bottom,0.44530394339865814,degC
+2015-06-01,Zona teraduk pasut,dT_surface_bottom,0.8520261197996724,degC
+2015-07-01,Zona teraduk pasut,dT_surface_bottom,0.9113371075983195,degC
+2015-08-01,Zona teraduk pasut,dT_surface_bottom,1.1917324916668792,degC
+2015-09-01,Zona teraduk pasut,dT_surface_bottom,1.6809646707887118,degC
+2015-10-01,Zona teraduk pasut,dT_surface_bottom,1.675758613484954,degC
+2015-11-01,Zona teraduk pasut,dT_surface_bottom,2.283275780005288,degC
+2015-12-01,Zona teraduk pasut,dT_surface_bottom,1.5655929496239587,degC
+2016-01-01,Zona teraduk pasut,dT_surface_bottom,0.6729556472909755,degC
+2016-02-01,Zona teraduk pasut,dT_surface_bottom,0.4410649911844387,degC
+2016-03-01,Zona teraduk pasut,dT_surface_bottom,0.37918650953352223,degC
+2016-04-01,Zona teraduk pasut,dT_surface_bottom,0.1449014650533478,degC
+2016-05-01,Zona teraduk pasut,dT_surface_bottom,0.5160648392972705,degC
+2016-06-01,Zona teraduk pasut,dT_surface_bottom,0.6819174008875555,degC
+2016-07-01,Zona teraduk pasut,dT_surface_bottom,0.5448376383877616,degC
+2016-08-01,Zona teraduk pasut,dT_surface_bottom,0.5893939228925648,degC
+2016-09-01,Zona teraduk pasut,dT_surface_bottom,1.1096843738691535,degC
+2016-10-01,Zona teraduk pasut,dT_surface_bottom,1.1348256473174678,degC
+2016-11-01,Zona teraduk pasut,dT_surface_bottom,1.2304301433148677,degC
+2016-12-01,Zona teraduk pasut,dT_surface_bottom,0.7968569870300702,degC
+2017-01-01,Zona teraduk pasut,dT_surface_bottom,0.3446141761138874,degC
+2017-02-01,Zona teraduk pasut,dT_surface_bottom,0.2281945615843496,degC
+2017-03-01,Zona teraduk pasut,dT_surface_bottom,0.1984432316542623,degC
+2017-04-01,Zona teraduk pasut,dT_surface_bottom,0.027132746870869317,degC
+2017-05-01,Zona teraduk pasut,dT_surface_bottom,0.22932671607098942,degC
+2017-06-01,Zona teraduk pasut,dT_surface_bottom,0.4106195759595648,degC
+2017-07-01,Zona teraduk pasut,dT_surface_bottom,0.38549414591493514,degC
+2017-08-01,Zona teraduk pasut,dT_surface_bottom,0.49853045874940805,degC
+2017-09-01,Zona teraduk pasut,dT_surface_bottom,0.7478426642822902,degC
+2017-10-01,Zona teraduk pasut,dT_surface_bottom,1.252015338703275,degC
+2017-11-01,Zona teraduk pasut,dT_surface_bottom,1.1739595510200298,degC
+2017-12-01,Zona teraduk pasut,dT_surface_bottom,0.9807968931574053,degC
+2018-01-01,Zona teraduk pasut,dT_surface_bottom,0.5510275154783645,degC
+2018-02-01,Zona teraduk pasut,dT_surface_bottom,0.29452966481546977,degC
+2018-03-01,Zona teraduk pasut,dT_surface_bottom,0.15679270217232355,degC
+2018-04-01,Zona teraduk pasut,dT_surface_bottom,0.20083820890672205,degC
+2018-05-01,Zona teraduk pasut,dT_surface_bottom,0.35431727032081684,degC
+2018-06-01,Zona teraduk pasut,dT_surface_bottom,0.5417266178216439,degC
+2018-07-01,Zona teraduk pasut,dT_surface_bottom,0.5171563893551686,degC
+2018-08-01,Zona teraduk pasut,dT_surface_bottom,0.6253765004512954,degC
+2018-09-01,Zona teraduk pasut,dT_surface_bottom,0.7125831681362425,degC
+2018-10-01,Zona teraduk pasut,dT_surface_bottom,1.1152371075020655,degC
+2018-11-01,Zona teraduk pasut,dT_surface_bottom,1.3753967917943988,degC
+2018-12-01,Zona teraduk pasut,dT_surface_bottom,0.7262865510434409,degC
+2019-01-01,Zona teraduk pasut,dT_surface_bottom,0.24036227875114724,degC
+2019-02-01,Zona teraduk pasut,dT_surface_bottom,0.17885173733356682,degC
+2019-03-01,Zona teraduk pasut,dT_surface_bottom,0.0484138142332493,degC
+2019-04-01,Zona teraduk pasut,dT_surface_bottom,0.08018105249811144,degC
+2019-05-01,Zona teraduk pasut,dT_surface_bottom,0.24922789317186136,degC
+2019-06-01,Zona teraduk pasut,dT_surface_bottom,0.7030251837809111,degC
+2019-07-01,Zona teraduk pasut,dT_surface_bottom,0.7234771157367109,degC
+2019-08-01,Zona teraduk pasut,dT_surface_bottom,0.8287820793839685,degC
+2019-09-01,Zona teraduk pasut,dT_surface_bottom,1.0297876209309345,degC
+2019-10-01,Zona teraduk pasut,dT_surface_bottom,1.5220071710712804,degC
+2019-11-01,Zona teraduk pasut,dT_surface_bottom,1.6009534182413636,degC
+2019-12-01,Zona teraduk pasut,dT_surface_bottom,1.698351635933522,degC
+2020-01-01,Zona teraduk pasut,dT_surface_bottom,0.7142446646695101,degC
+2020-02-01,Zona teraduk pasut,dT_surface_bottom,0.36930942256532345,degC
+2020-03-01,Zona teraduk pasut,dT_surface_bottom,0.22759080623864056,degC
+2020-04-01,Zona teraduk pasut,dT_surface_bottom,0.03883342444738032,degC
+2020-05-01,Zona teraduk pasut,dT_surface_bottom,0.398712893067325,degC
+2020-06-01,Zona teraduk pasut,dT_surface_bottom,0.6700913733782246,degC
+2020-07-01,Zona teraduk pasut,dT_surface_bottom,0.6058695909782931,degC
+2020-08-01,Zona teraduk pasut,dT_surface_bottom,0.7892157851178059,degC
+2020-09-01,Zona teraduk pasut,dT_surface_bottom,0.8067047168599729,degC
+2020-10-01,Zona teraduk pasut,dT_surface_bottom,1.0677069754071424,degC
+2020-11-01,Zona teraduk pasut,dT_surface_bottom,1.1967268039884347,degC
+2020-12-01,Zona teraduk pasut,dT_surface_bottom,0.7399094647961522,degC
+2021-01-01,Zona teraduk pasut,dT_surface_bottom,0.284033739418518,degC
+2021-02-01,Zona teraduk pasut,dT_surface_bottom,0.17721022928870844,degC
+2021-03-01,Zona teraduk pasut,dT_surface_bottom,0.28725191634482994,degC
+2021-04-01,Zona teraduk pasut,dT_surface_bottom,0.0788880110502172,degC
+2021-05-01,Zona teraduk pasut,dT_surface_bottom,0.23967997443497566,degC
+2021-06-01,Zona teraduk pasut,dT_surface_bottom,0.5356523402819336,degC
+2021-07-01,Zona teraduk pasut,dT_surface_bottom,0.5095173171325464,degC
+2021-08-01,Zona teraduk pasut,dT_surface_bottom,0.4330099514399702,degC
+2021-09-01,Zona teraduk pasut,dT_surface_bottom,0.535991424259535,degC
+2021-10-01,Zona teraduk pasut,dT_surface_bottom,1.17428004478895,degC
+2021-11-01,Zona teraduk pasut,dT_surface_bottom,1.0167923962776548,degC
+2021-12-01,Zona teraduk pasut,dT_surface_bottom,0.5047850506568994,degC
+2022-01-01,Zona teraduk pasut,dT_surface_bottom,0.1746505915777721,degC
+2022-02-01,Zona teraduk pasut,dT_surface_bottom,0.1763966101291499,degC
+2022-03-01,Zona teraduk pasut,dT_surface_bottom,0.12886132392374902,degC
+2022-04-01,Zona teraduk pasut,dT_surface_bottom,0.1642065571744947,degC
+2022-05-01,Zona teraduk pasut,dT_surface_bottom,0.10053013670339399,degC
+2022-06-01,Zona teraduk pasut,dT_surface_bottom,0.2752206641030109,degC
+2022-07-01,Zona teraduk pasut,dT_surface_bottom,0.19392232261127085,degC
+2022-08-01,Zona teraduk pasut,dT_surface_bottom,0.3423761813027685,degC
+2022-09-01,Zona teraduk pasut,dT_surface_bottom,0.7076136926531607,degC
+2022-10-01,Zona teraduk pasut,dT_surface_bottom,1.1469263402325995,degC
+2022-11-01,Zona teraduk pasut,dT_surface_bottom,1.0523793630520542,degC
+2022-12-01,Zona teraduk pasut,dT_surface_bottom,0.35766282579581454,degC
+2023-01-01,Zona teraduk pasut,dT_surface_bottom,0.1580392392961406,degC
+2023-02-01,Zona teraduk pasut,dT_surface_bottom,0.12855597448815795,degC
+2023-03-01,Zona teraduk pasut,dT_surface_bottom,0.3048348786812281,degC
+2023-04-01,Zona teraduk pasut,dT_surface_bottom,0.10749364636300149,degC
+2023-05-01,Zona teraduk pasut,dT_surface_bottom,-0.03809512269800867,degC
+2023-06-01,Zona teraduk pasut,dT_surface_bottom,0.43558110579534787,degC
+2023-07-01,Zona teraduk pasut,dT_surface_bottom,0.4152894107500106,degC
+2023-08-01,Zona teraduk pasut,dT_surface_bottom,0.5207588042538134,degC
+2023-09-01,Zona teraduk pasut,dT_surface_bottom,0.7603157965345205,degC
+2023-10-01,Zona teraduk pasut,dT_surface_bottom,1.1182827060131413,degC
+2023-11-01,Zona teraduk pasut,dT_surface_bottom,1.40428600282819,degC
+2023-12-01,Zona teraduk pasut,dT_surface_bottom,0.9166251231868047,degC
+2024-01-01,Zona teraduk pasut,dT_surface_bottom,0.3820090992836893,degC
+2024-02-01,Zona teraduk pasut,dT_surface_bottom,0.2686188080308217,degC
+2024-03-01,Zona teraduk pasut,dT_surface_bottom,0.2929616758113933,degC
+2024-04-01,Zona teraduk pasut,dT_surface_bottom,0.09990884821954893,degC
+2024-05-01,Zona teraduk pasut,dT_surface_bottom,0.24068741720679962,degC
+2024-06-01,Zona teraduk pasut,dT_surface_bottom,0.5680153944932373,degC
+2024-07-01,Zona teraduk pasut,dT_surface_bottom,0.48179304302280757,degC
+2024-08-01,Zona teraduk pasut,dT_surface_bottom,0.5943251630118312,degC
+2024-09-01,Zona teraduk pasut,dT_surface_bottom,0.8369657222136854,degC
+2024-10-01,Zona teraduk pasut,dT_surface_bottom,1.0916413344223626,degC
+2024-11-01,Zona teraduk pasut,dT_surface_bottom,1.0785616578166835,degC
+2024-12-01,Zona teraduk pasut,dT_surface_bottom,0.5546577786336794,degC
+2015-01-01,Zona front pasut,dT_surface_bottom,1.2167130729562532,degC
+2015-02-01,Zona front pasut,dT_surface_bottom,0.386999894075856,degC
+2015-03-01,Zona front pasut,dT_surface_bottom,0.3132144898365186,degC
+2015-04-01,Zona front pasut,dT_surface_bottom,0.5775321643167698,degC
+2015-05-01,Zona front pasut,dT_surface_bottom,0.9304700172849745,degC
+2015-06-01,Zona front pasut,dT_surface_bottom,1.733114326839626,degC
+2015-07-01,Zona front pasut,dT_surface_bottom,1.7896962352349828,degC
+2015-08-01,Zona front pasut,dT_surface_bottom,2.021145266228584,degC
+2015-09-01,Zona front pasut,dT_surface_bottom,2.452994861508589,degC
+2015-10-01,Zona front pasut,dT_surface_bottom,2.3490621456786025,degC
+2015-11-01,Zona front pasut,dT_surface_bottom,3.378397853270934,degC
+2015-12-01,Zona front pasut,dT_surface_bottom,2.664934127303037,degC
+2016-01-01,Zona front pasut,dT_surface_bottom,1.2859936973279946,degC
+2016-02-01,Zona front pasut,dT_surface_bottom,0.8169725804258641,degC
+2016-03-01,Zona front pasut,dT_surface_bottom,0.829430221105819,degC
+2016-04-01,Zona front pasut,dT_surface_bottom,0.6289193701978579,degC
+2016-05-01,Zona front pasut,dT_surface_bottom,1.220132213063435,degC
+2016-06-01,Zona front pasut,dT_surface_bottom,1.4973765063211872,degC
+2016-07-01,Zona front pasut,dT_surface_bottom,1.148459693072825,degC
+2016-08-01,Zona front pasut,dT_surface_bottom,1.075840868338187,degC
+2016-09-01,Zona front pasut,dT_surface_bottom,1.692292353039494,degC
+2016-10-01,Zona front pasut,dT_surface_bottom,1.781900894357661,degC
+2016-11-01,Zona front pasut,dT_surface_bottom,1.967908807532188,degC
+2016-12-01,Zona front pasut,dT_surface_bottom,1.5339701923279476,degC
+2017-01-01,Zona front pasut,dT_surface_bottom,0.5498746860292206,degC
+2017-02-01,Zona front pasut,dT_surface_bottom,0.3369264666766375,degC
+2017-03-01,Zona front pasut,dT_surface_bottom,0.3327021197207197,degC
+2017-04-01,Zona front pasut,dT_surface_bottom,0.13325933066418819,degC
+2017-05-01,Zona front pasut,dT_surface_bottom,0.3318970901634501,degC
+2017-06-01,Zona front pasut,dT_surface_bottom,0.8701945124951447,degC
+2017-07-01,Zona front pasut,dT_surface_bottom,0.7181044729733245,degC
+2017-08-01,Zona front pasut,dT_surface_bottom,0.802657100422003,degC
+2017-09-01,Zona front pasut,dT_surface_bottom,1.1692287506312629,degC
+2017-10-01,Zona front pasut,dT_surface_bottom,1.8722027335458193,degC
+2017-11-01,Zona front pasut,dT_surface_bottom,1.9811919275206975,degC
+2017-12-01,Zona front pasut,dT_surface_bottom,2.039312189329637,degC
+2018-01-01,Zona front pasut,dT_surface_bottom,1.306759300594254,degC
+2018-02-01,Zona front pasut,dT_surface_bottom,0.43501160991418286,degC
+2018-03-01,Zona front pasut,dT_surface_bottom,0.2415177911702304,degC
+2018-04-01,Zona front pasut,dT_surface_bottom,0.4143342300867797,degC
+2018-05-01,Zona front pasut,dT_surface_bottom,0.664012690104278,degC
+2018-06-01,Zona front pasut,dT_surface_bottom,1.1320981901483194,degC
+2018-07-01,Zona front pasut,dT_surface_bottom,1.0049521011971778,degC
+2018-08-01,Zona front pasut,dT_surface_bottom,0.999934623000058,degC
+2018-09-01,Zona front pasut,dT_surface_bottom,1.0198745229168715,degC
+2018-10-01,Zona front pasut,dT_surface_bottom,1.5642592919050893,degC
+2018-11-01,Zona front pasut,dT_surface_bottom,2.2072071893583107,degC
+2018-12-01,Zona front pasut,dT_surface_bottom,1.7246015814263704,degC
+2019-01-01,Zona front pasut,dT_surface_bottom,0.4390548244673598,degC
+2019-02-01,Zona front pasut,dT_surface_bottom,0.24518367347231163,degC
+2019-03-01,Zona front pasut,dT_surface_bottom,0.1673371276172169,degC
+2019-04-01,Zona front pasut,dT_surface_bottom,0.18991383558626754,degC
+2019-05-01,Zona front pasut,dT_surface_bottom,0.4946053744141014,degC
+2019-06-01,Zona front pasut,dT_surface_bottom,1.6580809323179724,degC
+2019-07-01,Zona front pasut,dT_surface_bottom,1.504113806992273,degC
+2019-08-01,Zona front pasut,dT_surface_bottom,1.5290866084474684,degC
+2019-09-01,Zona front pasut,dT_surface_bottom,1.6234732428272511,degC
+2019-10-01,Zona front pasut,dT_surface_bottom,1.9960612535227304,degC
+2019-11-01,Zona front pasut,dT_surface_bottom,2.2739265629145047,degC
+2019-12-01,Zona front pasut,dT_surface_bottom,2.670395226748942,degC
+2020-01-01,Zona front pasut,dT_surface_bottom,1.5021011634020718,degC
+2020-02-01,Zona front pasut,dT_surface_bottom,0.5621197792444529,degC
+2020-03-01,Zona front pasut,dT_surface_bottom,0.45021432264019784,degC
+2020-04-01,Zona front pasut,dT_surface_bottom,0.38557972956550035,degC
+2020-05-01,Zona front pasut,dT_surface_bottom,0.8171513093222258,degC
+2020-06-01,Zona front pasut,dT_surface_bottom,1.2848639470597571,degC
+2020-07-01,Zona front pasut,dT_surface_bottom,1.0874806304051636,degC
+2020-08-01,Zona front pasut,dT_surface_bottom,1.183260337849914,degC
+2020-09-01,Zona front pasut,dT_surface_bottom,1.0930043683296298,degC
+2020-10-01,Zona front pasut,dT_surface_bottom,1.464856859732951,degC
+2020-11-01,Zona front pasut,dT_surface_bottom,1.9774394888665006,degC
+2020-12-01,Zona front pasut,dT_surface_bottom,1.5107314376252179,degC
+2021-01-01,Zona front pasut,dT_surface_bottom,0.5178270038878172,degC
+2021-02-01,Zona front pasut,dT_surface_bottom,0.2107750802174149,degC
+2021-03-01,Zona front pasut,dT_surface_bottom,0.5410907742950691,degC
+2021-04-01,Zona front pasut,dT_surface_bottom,0.43246441243405226,degC
+2021-05-01,Zona front pasut,dT_surface_bottom,0.4309690148791331,degC
+2021-06-01,Zona front pasut,dT_surface_bottom,0.9804632841509913,degC
+2021-07-01,Zona front pasut,dT_surface_bottom,0.8442191686388738,degC
+2021-08-01,Zona front pasut,dT_surface_bottom,0.694735981544462,degC
+2021-09-01,Zona front pasut,dT_surface_bottom,0.8695059898715625,degC
+2021-10-01,Zona front pasut,dT_surface_bottom,1.7768522804897755,degC
+2021-11-01,Zona front pasut,dT_surface_bottom,1.7979108668476538,degC
+2021-12-01,Zona front pasut,dT_surface_bottom,1.240395705491076,degC
+2022-01-01,Zona front pasut,dT_surface_bottom,0.25472423877753614,degC
+2022-02-01,Zona front pasut,dT_surface_bottom,0.3002535467830037,degC
+2022-03-01,Zona front pasut,dT_surface_bottom,0.35010384765265284,degC
+2022-04-01,Zona front pasut,dT_surface_bottom,0.42635596291381905,degC
+2022-05-01,Zona front pasut,dT_surface_bottom,0.2881985053957202,degC
+2022-06-01,Zona front pasut,dT_surface_bottom,0.5541214610081293,degC
+2022-07-01,Zona front pasut,dT_surface_bottom,0.557927170350898,degC
+2022-08-01,Zona front pasut,dT_surface_bottom,0.6258757604164825,degC
+2022-09-01,Zona front pasut,dT_surface_bottom,1.074134109210152,degC
+2022-10-01,Zona front pasut,dT_surface_bottom,1.8794406488215423,degC
+2022-11-01,Zona front pasut,dT_surface_bottom,2.0667251923413077,degC
+2022-12-01,Zona front pasut,dT_surface_bottom,1.0586725203431575,degC
+2023-01-01,Zona front pasut,dT_surface_bottom,0.23560857641309246,degC
+2023-02-01,Zona front pasut,dT_surface_bottom,0.15088245275302054,degC
+2023-03-01,Zona front pasut,dT_surface_bottom,0.5177352222803162,degC
+2023-04-01,Zona front pasut,dT_surface_bottom,0.48406780949980305,degC
+2023-05-01,Zona front pasut,dT_surface_bottom,0.09664659009674977,degC
+2023-06-01,Zona front pasut,dT_surface_bottom,0.8072905518509569,degC
+2023-07-01,Zona front pasut,dT_surface_bottom,0.8019566266913752,degC
+2023-08-01,Zona front pasut,dT_surface_bottom,0.9952973319459558,degC
+2023-09-01,Zona front pasut,dT_surface_bottom,1.190390091257546,degC
+2023-10-01,Zona front pasut,dT_surface_bottom,1.5301191883551837,degC
+2023-11-01,Zona front pasut,dT_surface_bottom,1.9905066964540192,degC
+2023-12-01,Zona front pasut,dT_surface_bottom,1.7408299348667045,degC
+2024-01-01,Zona front pasut,dT_surface_bottom,0.8132647289627025,degC
+2024-02-01,Zona front pasut,dT_surface_bottom,0.3870778817301455,degC
+2024-03-01,Zona front pasut,dT_surface_bottom,0.5650056745126724,degC
+2024-04-01,Zona front pasut,dT_surface_bottom,0.43510347810020955,degC
+2024-05-01,Zona front pasut,dT_surface_bottom,0.49206860891878,degC
+2024-06-01,Zona front pasut,dT_surface_bottom,1.174767924564678,degC
+2024-07-01,Zona front pasut,dT_surface_bottom,0.9648453683779183,degC
+2024-08-01,Zona front pasut,dT_surface_bottom,0.9384066842079336,degC
+2024-09-01,Zona front pasut,dT_surface_bottom,1.1904405699903806,degC
+2024-10-01,Zona front pasut,dT_surface_bottom,1.5153340141305867,degC
+2024-11-01,Zona front pasut,dT_surface_bottom,1.67005814555033,degC
+2024-12-01,Zona front pasut,dT_surface_bottom,1.0970661635634265,degC
+2015-01-01,Zona berlapis (paparan),dT_surface_bottom,4.00259608624855,degC
+2015-02-01,Zona berlapis (paparan),dT_surface_bottom,3.125238287832233,degC
+2015-03-01,Zona berlapis (paparan),dT_surface_bottom,3.3559763764233876,degC
+2015-04-01,Zona berlapis (paparan),dT_surface_bottom,5.1256444609674,degC
+2015-05-01,Zona berlapis (paparan),dT_surface_bottom,6.18767485590026,degC
+2015-06-01,Zona berlapis (paparan),dT_surface_bottom,6.516176069531071,degC
+2015-07-01,Zona berlapis (paparan),dT_surface_bottom,6.019964215381329,degC
+2015-08-01,Zona berlapis (paparan),dT_surface_bottom,5.820430002083,degC
+2015-09-01,Zona berlapis (paparan),dT_surface_bottom,6.129173983780497,degC
+2015-10-01,Zona berlapis (paparan),dT_surface_bottom,6.148111091007935,degC
+2015-11-01,Zona berlapis (paparan),dT_surface_bottom,7.250764241230398,degC
+2015-12-01,Zona berlapis (paparan),dT_surface_bottom,6.487706629090626,degC
+2016-01-01,Zona berlapis (paparan),dT_surface_bottom,5.029554099700502,degC
+2016-02-01,Zona berlapis (paparan),dT_surface_bottom,5.137007391933152,degC
+2016-03-01,Zona berlapis (paparan),dT_surface_bottom,5.675203514681872,degC
+2016-04-01,Zona berlapis (paparan),dT_surface_bottom,6.384730022375511,degC
+2016-05-01,Zona berlapis (paparan),dT_surface_bottom,7.313770809389591,degC
+2016-06-01,Zona berlapis (paparan),dT_surface_bottom,6.439058910238429,degC
+2016-07-01,Zona berlapis (paparan),dT_surface_bottom,5.021033308863998,degC
+2016-08-01,Zona berlapis (paparan),dT_surface_bottom,4.52555024750343,degC
+2016-09-01,Zona berlapis (paparan),dT_surface_bottom,4.977321689101865,degC
+2016-10-01,Zona berlapis (paparan),dT_surface_bottom,4.954918463400839,degC
+2016-11-01,Zona berlapis (paparan),dT_surface_bottom,4.9039104211569065,degC
+2016-12-01,Zona berlapis (paparan),dT_surface_bottom,4.402373181107371,degC
+2017-01-01,Zona berlapis (paparan),dT_surface_bottom,2.9774467122009027,degC
+2017-02-01,Zona berlapis (paparan),dT_surface_bottom,2.6983818390185634,degC
+2017-03-01,Zona berlapis (paparan),dT_surface_bottom,3.592013725652852,degC
+2017-04-01,Zona berlapis (paparan),dT_surface_bottom,3.563475553786546,degC
+2017-05-01,Zona berlapis (paparan),dT_surface_bottom,4.62867230067037,degC
+2017-06-01,Zona berlapis (paparan),dT_surface_bottom,4.904344475222538,degC
+2017-07-01,Zona berlapis (paparan),dT_surface_bottom,4.274617144840694,degC
+2017-08-01,Zona berlapis (paparan),dT_surface_bottom,4.177211958406917,degC
+2017-09-01,Zona berlapis (paparan),dT_surface_bottom,4.496690237913524,degC
+2017-10-01,Zona berlapis (paparan),dT_surface_bottom,4.597493446142726,degC
+2017-11-01,Zona berlapis (paparan),dT_surface_bottom,4.468716277899375,degC
+2017-12-01,Zona berlapis (paparan),dT_surface_bottom,4.663229420870055,degC
+2018-01-01,Zona berlapis (paparan),dT_surface_bottom,3.926566124159035,degC
+2018-02-01,Zona berlapis (paparan),dT_surface_bottom,2.7025917611222936,degC
+2018-03-01,Zona berlapis (paparan),dT_surface_bottom,2.8741488963262682,degC
+2018-04-01,Zona berlapis (paparan),dT_surface_bottom,4.248296149759293,degC
+2018-05-01,Zona berlapis (paparan),dT_surface_bottom,5.576274670669755,degC
+2018-06-01,Zona berlapis (paparan),dT_surface_bottom,5.507352980901591,degC
+2018-07-01,Zona berlapis (paparan),dT_surface_bottom,4.743660494457137,degC
+2018-08-01,Zona berlapis (paparan),dT_surface_bottom,4.356340405739514,degC
+2018-09-01,Zona berlapis (paparan),dT_surface_bottom,4.284738238832732,degC
+2018-10-01,Zona berlapis (paparan),dT_surface_bottom,4.958927579712367,degC
+2018-11-01,Zona berlapis (paparan),dT_surface_bottom,5.568830344320218,degC
+2018-12-01,Zona berlapis (paparan),dT_surface_bottom,5.245300610380888,degC
+2019-01-01,Zona berlapis (paparan),dT_surface_bottom,3.6210259488586,degC
+2019-02-01,Zona berlapis (paparan),dT_surface_bottom,2.8366987340742327,degC
+2019-03-01,Zona berlapis (paparan),dT_surface_bottom,3.6140059225531878,degC
+2019-04-01,Zona berlapis (paparan),dT_surface_bottom,4.347384705686269,degC
+2019-05-01,Zona berlapis (paparan),dT_surface_bottom,6.177848383258801,degC
+2019-06-01,Zona berlapis (paparan),dT_surface_bottom,6.60717000949133,degC
+2019-07-01,Zona berlapis (paparan),dT_surface_bottom,5.507247897709815,degC
+2019-08-01,Zona berlapis (paparan),dT_surface_bottom,5.290466060617211,degC
+2019-09-01,Zona berlapis (paparan),dT_surface_bottom,5.353257593507395,degC
+2019-10-01,Zona berlapis (paparan),dT_surface_bottom,5.488875668467841,degC
+2019-11-01,Zona berlapis (paparan),dT_surface_bottom,5.82459155689596,degC
+2019-12-01,Zona berlapis (paparan),dT_surface_bottom,6.247177648866445,degC
+2020-01-01,Zona berlapis (paparan),dT_surface_bottom,4.969385299071212,degC
+2020-02-01,Zona berlapis (paparan),dT_surface_bottom,3.7556729893038403,degC
+2020-03-01,Zona berlapis (paparan),dT_surface_bottom,4.066241213454214,degC
+2020-04-01,Zona berlapis (paparan),dT_surface_bottom,5.244523517386335,degC
+2020-05-01,Zona berlapis (paparan),dT_surface_bottom,6.265302970149741,degC
+2020-06-01,Zona berlapis (paparan),dT_surface_bottom,5.905530021224261,degC
+2020-07-01,Zona berlapis (paparan),dT_surface_bottom,5.081854070611599,degC
+2020-08-01,Zona berlapis (paparan),dT_surface_bottom,4.795393795551942,degC
+2020-09-01,Zona berlapis (paparan),dT_surface_bottom,4.530773901599042,degC
+2020-10-01,Zona berlapis (paparan),dT_surface_bottom,4.535070241551214,degC
+2020-11-01,Zona berlapis (paparan),dT_surface_bottom,5.019133795501336,degC
+2020-12-01,Zona berlapis (paparan),dT_surface_bottom,4.200219281837433,degC
+2021-01-01,Zona berlapis (paparan),dT_surface_bottom,2.6484833800704988,degC
+2021-02-01,Zona berlapis (paparan),dT_surface_bottom,1.585944163686229,degC
+2021-03-01,Zona berlapis (paparan),dT_surface_bottom,2.4068850192624445,degC
+2021-04-01,Zona berlapis (paparan),dT_surface_bottom,3.5342520461099793,degC
+2021-05-01,Zona berlapis (paparan),dT_surface_bottom,4.474036510519769,degC
+2021-06-01,Zona berlapis (paparan),dT_surface_bottom,4.640293642546172,degC
+2021-07-01,Zona berlapis (paparan),dT_surface_bottom,4.0086029232760065,degC
+2021-08-01,Zona berlapis (paparan),dT_surface_bottom,3.657429086005263,degC
+2021-09-01,Zona berlapis (paparan),dT_surface_bottom,3.9142096987888446,degC
+2021-10-01,Zona berlapis (paparan),dT_surface_bottom,4.627705361348845,degC
+2021-11-01,Zona berlapis (paparan),dT_surface_bottom,4.3673646886098405,degC
+2021-12-01,Zona berlapis (paparan),dT_surface_bottom,3.6304628456650394,degC
+2022-01-01,Zona berlapis (paparan),dT_surface_bottom,2.0068810855870978,degC
+2022-02-01,Zona berlapis (paparan),dT_surface_bottom,2.304472202997673,degC
+2022-03-01,Zona berlapis (paparan),dT_surface_bottom,2.8345424253036597,degC
+2022-04-01,Zona berlapis (paparan),dT_surface_bottom,3.8852087725360653,degC
+2022-05-01,Zona berlapis (paparan),dT_surface_bottom,4.2221824234549015,degC
+2022-06-01,Zona berlapis (paparan),dT_surface_bottom,3.7306901723686794,degC
+2022-07-01,Zona berlapis (paparan),dT_surface_bottom,2.9900379580909515,degC
+2022-08-01,Zona berlapis (paparan),dT_surface_bottom,2.8607245966587476,degC
+2022-09-01,Zona berlapis (paparan),dT_surface_bottom,3.3152802050358106,degC
+2022-10-01,Zona berlapis (paparan),dT_surface_bottom,4.381869748816642,degC
+2022-11-01,Zona berlapis (paparan),dT_surface_bottom,4.601248355993261,degC
+2022-12-01,Zona berlapis (paparan),dT_surface_bottom,3.6590108055842516,degC
+2023-01-01,Zona berlapis (paparan),dT_surface_bottom,1.7108004677574373,degC
+2023-02-01,Zona berlapis (paparan),dT_surface_bottom,1.2324307825025234,degC
+2023-03-01,Zona berlapis (paparan),dT_surface_bottom,1.7735352771338977,degC
+2023-04-01,Zona berlapis (paparan),dT_surface_bottom,2.7151988622044025,degC
+2023-05-01,Zona berlapis (paparan),dT_surface_bottom,3.7094387276755123,degC
+2023-06-01,Zona berlapis (paparan),dT_surface_bottom,4.350800696035173,degC
+2023-07-01,Zona berlapis (paparan),dT_surface_bottom,4.0660231798023645,degC
+2023-08-01,Zona berlapis (paparan),dT_surface_bottom,4.325103085220781,degC
+2023-09-01,Zona berlapis (paparan),dT_surface_bottom,4.522009782089652,degC
+2023-10-01,Zona berlapis (paparan),dT_surface_bottom,4.810790055839428,degC
+2023-11-01,Zona berlapis (paparan),dT_surface_bottom,5.4764331391426895,degC
+2023-12-01,Zona berlapis (paparan),dT_surface_bottom,5.57267333827844,degC
+2024-01-01,Zona berlapis (paparan),dT_surface_bottom,3.8465000276061696,degC
+2024-02-01,Zona berlapis (paparan),dT_surface_bottom,2.405628470847918,degC
+2024-03-01,Zona berlapis (paparan),dT_surface_bottom,3.2835414773488125,degC
+2024-04-01,Zona berlapis (paparan),dT_surface_bottom,4.34025282637619,degC
+2024-05-01,Zona berlapis (paparan),dT_surface_bottom,5.556036709919982,degC
+2024-06-01,Zona berlapis (paparan),dT_surface_bottom,5.520229227091599,degC
+2024-07-01,Zona berlapis (paparan),dT_surface_bottom,4.495258471837806,degC
+2024-08-01,Zona berlapis (paparan),dT_surface_bottom,4.1046752467907135,degC
+2024-09-01,Zona berlapis (paparan),dT_surface_bottom,4.129565113681589,degC
+2024-10-01,Zona berlapis (paparan),dT_surface_bottom,4.4528040161024345,degC
+2024-11-01,Zona berlapis (paparan),dT_surface_bottom,4.4811207893191956,degC
+2024-12-01,Zona berlapis (paparan),dT_surface_bottom,3.8041155061836665,degC
+2015-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.076540321447375,degC
+2015-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.029089255539649,degC
+2015-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.054532058340994,degC
+2015-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.614000644193288,degC
+2015-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.911571699100234,degC
+2015-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.960873039784971,degC
+2015-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.977511684999996,degC
+2015-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.367217217359325,degC
+2015-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.11888536875662,degC
+2015-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.512780854338667,degC
+2015-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.472175374292341,degC
+2015-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.260654959055714,degC
+2016-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.659408482137493,degC
+2016-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.53329039294172,degC
+2016-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.832248006012682,degC
+2016-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,15.011465446172313,degC
+2016-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.518048333185945,degC
+2016-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.25706695456442,degC
+2016-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.909660008520332,degC
+2016-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.0754713037694,degC
+2016-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.969748822022263,degC
+2016-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.39476533419151,degC
+2016-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.82324682639904,degC
+2016-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.196051172083672,degC
+2017-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.445560274966825,degC
+2017-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.550970463469202,degC
+2017-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.051414029232678,degC
+2017-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.951782439695927,degC
+2017-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.516486802653644,degC
+2017-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.451745354389072,degC
+2017-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.165935214392348,degC
+2017-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.046853241761704,degC
+2017-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.150527419058347,degC
+2017-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.489929160560392,degC
+2017-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.54900917192448,degC
+2017-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.898979397963199,degC
+2018-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.645506559509109,degC
+2018-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.430886829771335,degC
+2018-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.330526199590834,degC
+2018-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.82924095572307,degC
+2018-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.019008333975204,degC
+2018-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.065047426914385,degC
+2018-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.239847106305271,degC
+2018-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.36577804960157,degC
+2018-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.076506786741268,degC
+2018-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.215887455403633,degC
+2018-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.657422545975768,degC
+2018-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.724581628156512,degC
+2019-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.275294515135851,degC
+2019-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.322507035774727,degC
+2019-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.378379584839934,degC
+2019-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.597781617219088,degC
+2019-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.063430563960445,degC
+2019-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.937311791256759,degC
+2019-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.556121724619445,degC
+2019-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.527391557185807,degC
+2019-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.689040229340002,degC
+2019-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.222385326081975,degC
+2019-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.60161605127144,degC
+2019-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.580835945040796,degC
+2020-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.631320021862846,degC
+2020-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.770043840113468,degC
+2020-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,14.56796065519527,degC
+2020-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.984899629720594,degC
+2020-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.109772153272456,degC
+2020-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.909722083746765,degC
+2020-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.578445093966234,degC
+2020-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.783124748325232,degC
+2020-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.969108693400322,degC
+2020-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.746555988868685,degC
+2020-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.477348622691451,degC
+2020-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.460009990695564,degC
+2021-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.386244542996174,degC
+2021-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.741007070548399,degC
+2021-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.793482780127686,degC
+2021-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.043065345585426,degC
+2021-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.721758527150024,degC
+2021-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.847334074937608,degC
+2021-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.398529871530862,degC
+2021-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.967170838328402,degC
+2021-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.54776794736176,degC
+2021-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.900249838600145,degC
+2021-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.28134340882906,degC
+2021-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.713485248913628,degC
+2022-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.725556113751937,degC
+2022-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.837486523851622,degC
+2022-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.692087158228755,degC
+2022-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.716290770865864,degC
+2022-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.661981547281826,degC
+2022-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.801258871490477,degC
+2022-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.228789674239433,degC
+2022-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.151818895951187,degC
+2022-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.79312149489555,degC
+2022-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.003625006613843,degC
+2022-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.383098126718457,degC
+2022-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.10606002235523,degC
+2023-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.419256743273575,degC
+2023-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.569084153480109,degC
+2023-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.883252886255201,degC
+2023-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.368597833376128,degC
+2023-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.235302374776959,degC
+2023-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.338977345111125,degC
+2023-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.872805086925883,degC
+2023-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.136506585992482,degC
+2023-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.198709052513495,degC
+2023-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.014944465596074,degC
+2023-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.411642949133112,degC
+2023-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.945861337366226,degC
+2024-01-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.915256150437857,degC
+2024-02-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.55379222133053,degC
+2024-03-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.03671763534794,degC
+2024-04-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.007488755507177,degC
+2024-05-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.293453616890314,degC
+2024-06-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.198481782421242,degC
+2024-07-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.804716222519389,degC
+2024-08-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,10.707158731524613,degC
+2024-09-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,11.56078642610049,degC
+2024-10-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.59291465313119,degC
+2024-11-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,13.565583753145432,degC
+2024-12-01,Tepi paparan/laut dalam (>200 m),dT_surface_bottom,12.988658839914283,degC
+2015-01-01,Domain Arafura,N2_max,0.00031990633436818934,s-2
+2015-02-01,Domain Arafura,N2_max,0.00026975067840780603,s-2
+2015-03-01,Domain Arafura,N2_max,0.000316847481956639,s-2
+2015-04-01,Domain Arafura,N2_max,0.0005571881825864476,s-2
+2015-05-01,Domain Arafura,N2_max,0.0005115532345467871,s-2
+2015-06-01,Domain Arafura,N2_max,0.0006613305979311754,s-2
+2015-07-01,Domain Arafura,N2_max,0.0006318352433057802,s-2
+2015-08-01,Domain Arafura,N2_max,0.0006049259123109041,s-2
+2015-09-01,Domain Arafura,N2_max,0.0007143722788104008,s-2
+2015-10-01,Domain Arafura,N2_max,0.000647569979845509,s-2
+2015-11-01,Domain Arafura,N2_max,0.0006962770717830525,s-2
+2015-12-01,Domain Arafura,N2_max,0.00047124638448212553,s-2
+2016-01-01,Domain Arafura,N2_max,0.0003402342566711377,s-2
+2016-02-01,Domain Arafura,N2_max,0.00031604588455298786,s-2
+2016-03-01,Domain Arafura,N2_max,0.00040303847331799036,s-2
+2016-04-01,Domain Arafura,N2_max,0.0005480145469363968,s-2
+2016-05-01,Domain Arafura,N2_max,0.0005076576946793347,s-2
+2016-06-01,Domain Arafura,N2_max,0.0005848666260081696,s-2
+2016-07-01,Domain Arafura,N2_max,0.0004835031365555717,s-2
+2016-08-01,Domain Arafura,N2_max,0.0004377584157655777,s-2
+2016-09-01,Domain Arafura,N2_max,0.0004623380580368531,s-2
+2016-10-01,Domain Arafura,N2_max,0.0005346837163285652,s-2
+2016-11-01,Domain Arafura,N2_max,0.0005362367137465272,s-2
+2016-12-01,Domain Arafura,N2_max,0.00044775050459647096,s-2
+2017-01-01,Domain Arafura,N2_max,0.00032108035592710757,s-2
+2017-02-01,Domain Arafura,N2_max,0.00027056594600677645,s-2
+2017-03-01,Domain Arafura,N2_max,0.00036471790846645687,s-2
+2017-04-01,Domain Arafura,N2_max,0.0004750304563966033,s-2
+2017-05-01,Domain Arafura,N2_max,0.0004311539946731423,s-2
+2017-06-01,Domain Arafura,N2_max,0.000528723092677617,s-2
+2017-07-01,Domain Arafura,N2_max,0.0004283293433805316,s-2
+2017-08-01,Domain Arafura,N2_max,0.00041430249016408555,s-2
+2017-09-01,Domain Arafura,N2_max,0.0003756949678896041,s-2
+2017-10-01,Domain Arafura,N2_max,0.0004651515556526509,s-2
+2017-11-01,Domain Arafura,N2_max,0.0005201549703297711,s-2
+2017-12-01,Domain Arafura,N2_max,0.0005134760389834199,s-2
+2018-01-01,Domain Arafura,N2_max,0.00040450990632554413,s-2
+2018-02-01,Domain Arafura,N2_max,0.0002984396362814153,s-2
+2018-03-01,Domain Arafura,N2_max,0.0002788110765718337,s-2
+2018-04-01,Domain Arafura,N2_max,0.00044521072369807095,s-2
+2018-05-01,Domain Arafura,N2_max,0.0004924518242452623,s-2
+2018-06-01,Domain Arafura,N2_max,0.0005295596193651508,s-2
+2018-07-01,Domain Arafura,N2_max,0.00045548233954246055,s-2
+2018-08-01,Domain Arafura,N2_max,0.0003907991619150391,s-2
+2018-09-01,Domain Arafura,N2_max,0.0003830627676790795,s-2
+2018-10-01,Domain Arafura,N2_max,0.000409965397447161,s-2
+2018-11-01,Domain Arafura,N2_max,0.000504348849898322,s-2
+2018-12-01,Domain Arafura,N2_max,0.00037770116582507175,s-2
+2019-01-01,Domain Arafura,N2_max,0.000246167077008125,s-2
+2019-02-01,Domain Arafura,N2_max,0.00025289838961708294,s-2
+2019-03-01,Domain Arafura,N2_max,0.00033771667566922473,s-2
+2019-04-01,Domain Arafura,N2_max,0.0005492327944977401,s-2
+2019-05-01,Domain Arafura,N2_max,0.0005223788633248427,s-2
+2019-06-01,Domain Arafura,N2_max,0.000636106827208105,s-2
+2019-07-01,Domain Arafura,N2_max,0.0005542704786460345,s-2
+2019-08-01,Domain Arafura,N2_max,0.00047616561922563547,s-2
+2019-09-01,Domain Arafura,N2_max,0.00044316350385289175,s-2
+2019-10-01,Domain Arafura,N2_max,0.0005053225045771683,s-2
+2019-11-01,Domain Arafura,N2_max,0.0005311343257565171,s-2
+2019-12-01,Domain Arafura,N2_max,0.0004991253955229649,s-2
+2020-01-01,Domain Arafura,N2_max,0.00035335681898296053,s-2
+2020-02-01,Domain Arafura,N2_max,0.00026769136865198385,s-2
+2020-03-01,Domain Arafura,N2_max,0.0004296320670945211,s-2
+2020-04-01,Domain Arafura,N2_max,0.0005093093627711732,s-2
+2020-05-01,Domain Arafura,N2_max,0.00046758658623806545,s-2
+2020-06-01,Domain Arafura,N2_max,0.0005887022072267301,s-2
+2020-07-01,Domain Arafura,N2_max,0.0004985434950998444,s-2
+2020-08-01,Domain Arafura,N2_max,0.0003904976414846878,s-2
+2020-09-01,Domain Arafura,N2_max,0.00036095825420883517,s-2
+2020-10-01,Domain Arafura,N2_max,0.0004037718397582195,s-2
+2020-11-01,Domain Arafura,N2_max,0.00044387157289913084,s-2
+2020-12-01,Domain Arafura,N2_max,0.0003936261799917921,s-2
+2021-01-01,Domain Arafura,N2_max,0.0002678177320015391,s-2
+2021-02-01,Domain Arafura,N2_max,0.00020005343917146672,s-2
+2021-03-01,Domain Arafura,N2_max,0.00048280376571802514,s-2
+2021-04-01,Domain Arafura,N2_max,0.00046496807094687664,s-2
+2021-05-01,Domain Arafura,N2_max,0.0004912987555279613,s-2
+2021-06-01,Domain Arafura,N2_max,0.00047855876382599764,s-2
+2021-07-01,Domain Arafura,N2_max,0.00045126651196280307,s-2
+2021-08-01,Domain Arafura,N2_max,0.0003335919769938795,s-2
+2021-09-01,Domain Arafura,N2_max,0.0003510243473506534,s-2
+2021-10-01,Domain Arafura,N2_max,0.0004416649382783859,s-2
+2021-11-01,Domain Arafura,N2_max,0.00042483461490030994,s-2
+2021-12-01,Domain Arafura,N2_max,0.0003412834666211178,s-2
+2022-01-01,Domain Arafura,N2_max,0.00019212831362189117,s-2
+2022-02-01,Domain Arafura,N2_max,0.0003238421835772246,s-2
+2022-03-01,Domain Arafura,N2_max,0.00036053858642892217,s-2
+2022-04-01,Domain Arafura,N2_max,0.0005162735184958307,s-2
+2022-05-01,Domain Arafura,N2_max,0.0004872902752809823,s-2
+2022-06-01,Domain Arafura,N2_max,0.0004691150425498668,s-2
+2022-07-01,Domain Arafura,N2_max,0.0003844237851270192,s-2
+2022-08-01,Domain Arafura,N2_max,0.0003325956525931897,s-2
+2022-09-01,Domain Arafura,N2_max,0.0003936556377829629,s-2
+2022-10-01,Domain Arafura,N2_max,0.0005141824845924602,s-2
+2022-11-01,Domain Arafura,N2_max,0.0004297810790299904,s-2
+2022-12-01,Domain Arafura,N2_max,0.00032353867254896645,s-2
+2023-01-01,Domain Arafura,N2_max,0.00020260584475858997,s-2
+2023-02-01,Domain Arafura,N2_max,0.00018414431849272462,s-2
+2023-03-01,Domain Arafura,N2_max,0.00042675509895540633,s-2
+2023-04-01,Domain Arafura,N2_max,0.00043943205877860147,s-2
+2023-05-01,Domain Arafura,N2_max,0.0004746899428110402,s-2
+2023-06-01,Domain Arafura,N2_max,0.0004888534744542761,s-2
+2023-07-01,Domain Arafura,N2_max,0.00045353416567301525,s-2
+2023-08-01,Domain Arafura,N2_max,0.0004450687463123798,s-2
+2023-09-01,Domain Arafura,N2_max,0.0004235821549425512,s-2
+2023-10-01,Domain Arafura,N2_max,0.00043057256866358215,s-2
+2023-11-01,Domain Arafura,N2_max,0.00046875645294251154,s-2
+2023-12-01,Domain Arafura,N2_max,0.00035751611499174567,s-2
+2024-01-01,Domain Arafura,N2_max,0.0002771291806941513,s-2
+2024-02-01,Domain Arafura,N2_max,0.0002576312059429513,s-2
+2024-03-01,Domain Arafura,N2_max,0.00044380124056706845,s-2
+2024-04-01,Domain Arafura,N2_max,0.0005254990976575061,s-2
+2024-05-01,Domain Arafura,N2_max,0.0004374587392870558,s-2
+2024-06-01,Domain Arafura,N2_max,0.0005592584490268975,s-2
+2024-07-01,Domain Arafura,N2_max,0.00044462454016607053,s-2
+2024-08-01,Domain Arafura,N2_max,0.0003797882979522482,s-2
+2024-09-01,Domain Arafura,N2_max,0.00037333378377127173,s-2
+2024-10-01,Domain Arafura,N2_max,0.0004466399621539185,s-2
+2024-11-01,Domain Arafura,N2_max,0.00042284330276990626,s-2
+2024-12-01,Domain Arafura,N2_max,0.00033285533977383646,s-2
+2015-01-01,Zona teraduk pasut,N2_max,0.00023799269044541712,s-2
+2015-02-01,Zona teraduk pasut,N2_max,0.00020912979751559272,s-2
+2015-03-01,Zona teraduk pasut,N2_max,0.0002774619150787602,s-2
+2015-04-01,Zona teraduk pasut,N2_max,0.0005911273113637991,s-2
+2015-05-01,Zona teraduk pasut,N2_max,0.00035601063161531585,s-2
+2015-06-01,Zona teraduk pasut,N2_max,0.00045750752678302883,s-2
+2015-07-01,Zona teraduk pasut,N2_max,0.0004344984487961575,s-2
+2015-08-01,Zona teraduk pasut,N2_max,0.0004537759624361241,s-2
+2015-09-01,Zona teraduk pasut,N2_max,0.0007014473871472684,s-2
+2015-10-01,Zona teraduk pasut,N2_max,0.0006582842090710357,s-2
+2015-11-01,Zona teraduk pasut,N2_max,0.0007640321817383187,s-2
+2015-12-01,Zona teraduk pasut,N2_max,0.0004672050957774207,s-2
+2016-01-01,Zona teraduk pasut,N2_max,0.0003009205916811992,s-2
+2016-02-01,Zona teraduk pasut,N2_max,0.00025451709224197524,s-2
+2016-03-01,Zona teraduk pasut,N2_max,0.0003870983468781844,s-2
+2016-04-01,Zona teraduk pasut,N2_max,0.0005893564691914462,s-2
+2016-05-01,Zona teraduk pasut,N2_max,0.00034249824841138565,s-2
+2016-06-01,Zona teraduk pasut,N2_max,0.00037914581468475683,s-2
+2016-07-01,Zona teraduk pasut,N2_max,0.0003015085417492201,s-2
+2016-08-01,Zona teraduk pasut,N2_max,0.0003124329084254195,s-2
+2016-09-01,Zona teraduk pasut,N2_max,0.00043780425616138065,s-2
+2016-10-01,Zona teraduk pasut,N2_max,0.0005513400652790863,s-2
+2016-11-01,Zona teraduk pasut,N2_max,0.0005533243689479862,s-2
+2016-12-01,Zona teraduk pasut,N2_max,0.000407356544067819,s-2
+2017-01-01,Zona teraduk pasut,N2_max,0.0002812375758098547,s-2
+2017-02-01,Zona teraduk pasut,N2_max,0.00021537011798306472,s-2
+2017-03-01,Zona teraduk pasut,N2_max,0.00036171858196541804,s-2
+2017-04-01,Zona teraduk pasut,N2_max,0.0005608393052138302,s-2
+2017-05-01,Zona teraduk pasut,N2_max,0.00035171999386149,s-2
+2017-06-01,Zona teraduk pasut,N2_max,0.00038667879388402764,s-2
+2017-07-01,Zona teraduk pasut,N2_max,0.0003068542895982353,s-2
+2017-08-01,Zona teraduk pasut,N2_max,0.00031334819759508566,s-2
+2017-09-01,Zona teraduk pasut,N2_max,0.000307698512930345,s-2
+2017-10-01,Zona teraduk pasut,N2_max,0.0004965849765500787,s-2
+2017-11-01,Zona teraduk pasut,N2_max,0.0005158202564414774,s-2
+2017-12-01,Zona teraduk pasut,N2_max,0.0004777230156662771,s-2
+2018-01-01,Zona teraduk pasut,N2_max,0.00034981629022808454,s-2
+2018-02-01,Zona teraduk pasut,N2_max,0.00024264600499543265,s-2
+2018-03-01,Zona teraduk pasut,N2_max,0.0002536444554972946,s-2
+2018-04-01,Zona teraduk pasut,N2_max,0.0004861238878224151,s-2
+2018-05-01,Zona teraduk pasut,N2_max,0.00035614150843317515,s-2
+2018-06-01,Zona teraduk pasut,N2_max,0.0003727387556516155,s-2
+2018-07-01,Zona teraduk pasut,N2_max,0.0003207167030090134,s-2
+2018-08-01,Zona teraduk pasut,N2_max,0.0003229183836992607,s-2
+2018-09-01,Zona teraduk pasut,N2_max,0.0003759008065865488,s-2
+2018-10-01,Zona teraduk pasut,N2_max,0.0004200387760873799,s-2
+2018-11-01,Zona teraduk pasut,N2_max,0.0005148470467775745,s-2
+2018-12-01,Zona teraduk pasut,N2_max,0.0002867250489211965,s-2
+2019-01-01,Zona teraduk pasut,N2_max,0.00017316995653570246,s-2
+2019-02-01,Zona teraduk pasut,N2_max,0.00020802094193634872,s-2
+2019-03-01,Zona teraduk pasut,N2_max,0.00032194317189034087,s-2
+2019-04-01,Zona teraduk pasut,N2_max,0.0006503854717292704,s-2
+2019-05-01,Zona teraduk pasut,N2_max,0.00041890586981679684,s-2
+2019-06-01,Zona teraduk pasut,N2_max,0.00043964141856802323,s-2
+2019-07-01,Zona teraduk pasut,N2_max,0.0003843851123901352,s-2
+2019-08-01,Zona teraduk pasut,N2_max,0.0003541508542229217,s-2
+2019-09-01,Zona teraduk pasut,N2_max,0.000356646516898546,s-2
+2019-10-01,Zona teraduk pasut,N2_max,0.0005304332044727462,s-2
+2019-11-01,Zona teraduk pasut,N2_max,0.0005973296846389416,s-2
+2019-12-01,Zona teraduk pasut,N2_max,0.0005426281553714225,s-2
+2020-01-01,Zona teraduk pasut,N2_max,0.00028172628472068284,s-2
+2020-02-01,Zona teraduk pasut,N2_max,0.00020150751456473635,s-2
+2020-03-01,Zona teraduk pasut,N2_max,0.0004924127886983403,s-2
+2020-04-01,Zona teraduk pasut,N2_max,0.0005700199606776001,s-2
+2020-05-01,Zona teraduk pasut,N2_max,0.0003174189874235481,s-2
+2020-06-01,Zona teraduk pasut,N2_max,0.0004409964250963817,s-2
+2020-07-01,Zona teraduk pasut,N2_max,0.0003759983850856383,s-2
+2020-08-01,Zona teraduk pasut,N2_max,0.00032286202017286667,s-2
+2020-09-01,Zona teraduk pasut,N2_max,0.00033749911670143693,s-2
+2020-10-01,Zona teraduk pasut,N2_max,0.0004197222694388752,s-2
+2020-11-01,Zona teraduk pasut,N2_max,0.00045900318661089973,s-2
+2020-12-01,Zona teraduk pasut,N2_max,0.0003677780330379447,s-2
+2021-01-01,Zona teraduk pasut,N2_max,0.00020573609915130385,s-2
+2021-02-01,Zona teraduk pasut,N2_max,0.0001850859078406524,s-2
+2021-03-01,Zona teraduk pasut,N2_max,0.0006558018674231864,s-2
+2021-04-01,Zona teraduk pasut,N2_max,0.0006069347798324912,s-2
+2021-05-01,Zona teraduk pasut,N2_max,0.0004581981413648595,s-2
+2021-06-01,Zona teraduk pasut,N2_max,0.0003710640852664365,s-2
+2021-07-01,Zona teraduk pasut,N2_max,0.00036756283404704355,s-2
+2021-08-01,Zona teraduk pasut,N2_max,0.000247135946776493,s-2
+2021-09-01,Zona teraduk pasut,N2_max,0.0002692363034467262,s-2
+2021-10-01,Zona teraduk pasut,N2_max,0.0004628173298795671,s-2
+2021-11-01,Zona teraduk pasut,N2_max,0.0004555373084773227,s-2
+2021-12-01,Zona teraduk pasut,N2_max,0.00035090607939883327,s-2
+2022-01-01,Zona teraduk pasut,N2_max,0.00017051055273001106,s-2
+2022-02-01,Zona teraduk pasut,N2_max,0.00034309874821402287,s-2
+2022-03-01,Zona teraduk pasut,N2_max,0.00039804297475089543,s-2
+2022-04-01,Zona teraduk pasut,N2_max,0.0006962909345686153,s-2
+2022-05-01,Zona teraduk pasut,N2_max,0.0005420659115429819,s-2
+2022-06-01,Zona teraduk pasut,N2_max,0.0003835956491703179,s-2
+2022-07-01,Zona teraduk pasut,N2_max,0.0002759574713165941,s-2
+2022-08-01,Zona teraduk pasut,N2_max,0.0002630977519341749,s-2
+2022-09-01,Zona teraduk pasut,N2_max,0.00041877537290255153,s-2
+2022-10-01,Zona teraduk pasut,N2_max,0.0005731438090347828,s-2
+2022-11-01,Zona teraduk pasut,N2_max,0.000421889816751609,s-2
+2022-12-01,Zona teraduk pasut,N2_max,0.0002849935540752008,s-2
+2023-01-01,Zona teraduk pasut,N2_max,0.00019418966676741745,s-2
+2023-02-01,Zona teraduk pasut,N2_max,0.00019244682223617615,s-2
+2023-03-01,Zona teraduk pasut,N2_max,0.0005552421475017116,s-2
+2023-04-01,Zona teraduk pasut,N2_max,0.0005905510548055952,s-2
+2023-05-01,Zona teraduk pasut,N2_max,0.0004743998560883093,s-2
+2023-06-01,Zona teraduk pasut,N2_max,0.00034394512499367444,s-2
+2023-07-01,Zona teraduk pasut,N2_max,0.00031416635624220804,s-2
+2023-08-01,Zona teraduk pasut,N2_max,0.00026069952968912164,s-2
+2023-09-01,Zona teraduk pasut,N2_max,0.00031311729451801557,s-2
+2023-10-01,Zona teraduk pasut,N2_max,0.00041524111428257896,s-2
+2023-11-01,Zona teraduk pasut,N2_max,0.00048051835592468223,s-2
+2023-12-01,Zona teraduk pasut,N2_max,0.0003363872491553132,s-2
+2024-01-01,Zona teraduk pasut,N2_max,0.00022421228770220467,s-2
+2024-02-01,Zona teraduk pasut,N2_max,0.0002175177704413174,s-2
+2024-03-01,Zona teraduk pasut,N2_max,0.00043388513616172096,s-2
+2024-04-01,Zona teraduk pasut,N2_max,0.0006462328638207825,s-2
+2024-05-01,Zona teraduk pasut,N2_max,0.00032158413541169784,s-2
+2024-06-01,Zona teraduk pasut,N2_max,0.0003792482673379795,s-2
+2024-07-01,Zona teraduk pasut,N2_max,0.00028768048234629627,s-2
+2024-08-01,Zona teraduk pasut,N2_max,0.00027716883994339565,s-2
+2024-09-01,Zona teraduk pasut,N2_max,0.0003297703554689099,s-2
+2024-10-01,Zona teraduk pasut,N2_max,0.0004885666577756159,s-2
+2024-11-01,Zona teraduk pasut,N2_max,0.00041979546763703667,s-2
+2024-12-01,Zona teraduk pasut,N2_max,0.00029639410584111296,s-2
+2015-01-01,Zona front pasut,N2_max,0.00034536463104275307,s-2
+2015-02-01,Zona front pasut,N2_max,0.00018711074408207456,s-2
+2015-03-01,Zona front pasut,N2_max,0.00018161552439077686,s-2
+2015-04-01,Zona front pasut,N2_max,0.00044719879907146817,s-2
+2015-05-01,Zona front pasut,N2_max,0.0004661067602250357,s-2
+2015-06-01,Zona front pasut,N2_max,0.0006701604763034927,s-2
+2015-07-01,Zona front pasut,N2_max,0.0006046111672475231,s-2
+2015-08-01,Zona front pasut,N2_max,0.0005726556928307382,s-2
+2015-09-01,Zona front pasut,N2_max,0.0006998268768842892,s-2
+2015-10-01,Zona front pasut,N2_max,0.0006054549804078039,s-2
+2015-11-01,Zona front pasut,N2_max,0.0006705566066146213,s-2
+2015-12-01,Zona front pasut,N2_max,0.0004897540622050626,s-2
+2016-01-01,Zona front pasut,N2_max,0.0003159990867659941,s-2
+2016-02-01,Zona front pasut,N2_max,0.0002645720127827433,s-2
+2016-03-01,Zona front pasut,N2_max,0.0003062742857543154,s-2
+2016-04-01,Zona front pasut,N2_max,0.00042850164668622375,s-2
+2016-05-01,Zona front pasut,N2_max,0.00046848533866195523,s-2
+2016-06-01,Zona front pasut,N2_max,0.0005931407885310541,s-2
+2016-07-01,Zona front pasut,N2_max,0.00044891035786653454,s-2
+2016-08-01,Zona front pasut,N2_max,0.0004066607160236447,s-2
+2016-09-01,Zona front pasut,N2_max,0.0004432787809088372,s-2
+2016-10-01,Zona front pasut,N2_max,0.0005380936768014799,s-2
+2016-11-01,Zona front pasut,N2_max,0.0005497841470278866,s-2
+2016-12-01,Zona front pasut,N2_max,0.0004857848098065411,s-2
+2017-01-01,Zona front pasut,N2_max,0.000303694269879924,s-2
+2017-02-01,Zona front pasut,N2_max,0.00018108728385904057,s-2
+2017-03-01,Zona front pasut,N2_max,0.00023155400057148622,s-2
+2017-04-01,Zona front pasut,N2_max,0.0003499260127231126,s-2
+2017-05-01,Zona front pasut,N2_max,0.0003947844289674249,s-2
+2017-06-01,Zona front pasut,N2_max,0.0005433921188837351,s-2
+2017-07-01,Zona front pasut,N2_max,0.00038461673854718354,s-2
+2017-08-01,Zona front pasut,N2_max,0.0003418903982797859,s-2
+2017-09-01,Zona front pasut,N2_max,0.00031685691701782205,s-2
+2017-10-01,Zona front pasut,N2_max,0.00046738246500411244,s-2
+2017-11-01,Zona front pasut,N2_max,0.000574437333165032,s-2
+2017-12-01,Zona front pasut,N2_max,0.0006023191881454865,s-2
+2018-01-01,Zona front pasut,N2_max,0.00046243831137891844,s-2
+2018-02-01,Zona front pasut,N2_max,0.00025750987318381817,s-2
+2018-03-01,Zona front pasut,N2_max,0.00018057941912003178,s-2
+2018-04-01,Zona front pasut,N2_max,0.0003403415566253137,s-2
+2018-05-01,Zona front pasut,N2_max,0.0004629297651850422,s-2
+2018-06-01,Zona front pasut,N2_max,0.0005262014396519012,s-2
+2018-07-01,Zona front pasut,N2_max,0.0004240580123756317,s-2
+2018-08-01,Zona front pasut,N2_max,0.0003481869849458737,s-2
+2018-09-01,Zona front pasut,N2_max,0.00033348927684484096,s-2
+2018-10-01,Zona front pasut,N2_max,0.0003722030462434203,s-2
+2018-11-01,Zona front pasut,N2_max,0.0005273742298135759,s-2
+2018-12-01,Zona front pasut,N2_max,0.0003978117780763625,s-2
+2019-01-01,Zona front pasut,N2_max,0.00016980359026053075,s-2
+2019-02-01,Zona front pasut,N2_max,0.0001379750305772841,s-2
+2019-03-01,Zona front pasut,N2_max,0.00019874264022917346,s-2
+2019-04-01,Zona front pasut,N2_max,0.00043660389623389865,s-2
+2019-05-01,Zona front pasut,N2_max,0.0004841501365029987,s-2
+2019-06-01,Zona front pasut,N2_max,0.0006539613330740984,s-2
+2019-07-01,Zona front pasut,N2_max,0.0005263262069634421,s-2
+2019-08-01,Zona front pasut,N2_max,0.0004247668025112748,s-2
+2019-09-01,Zona front pasut,N2_max,0.00036936475192528864,s-2
+2019-10-01,Zona front pasut,N2_max,0.0004569411903583416,s-2
+2019-11-01,Zona front pasut,N2_max,0.0005187129739153791,s-2
+2019-12-01,Zona front pasut,N2_max,0.0005058020325455342,s-2
+2020-01-01,Zona front pasut,N2_max,0.0003763088954899539,s-2
+2020-02-01,Zona front pasut,N2_max,0.00019043860438706413,s-2
+2020-03-01,Zona front pasut,N2_max,0.0002709529833594417,s-2
+2020-04-01,Zona front pasut,N2_max,0.0004010955241072404,s-2
+2020-05-01,Zona front pasut,N2_max,0.0004104523268752084,s-2
+2020-06-01,Zona front pasut,N2_max,0.0005700152244601429,s-2
+2020-07-01,Zona front pasut,N2_max,0.0004614528131344091,s-2
+2020-08-01,Zona front pasut,N2_max,0.00033134302816408765,s-2
+2020-09-01,Zona front pasut,N2_max,0.0002983740483989052,s-2
+2020-10-01,Zona front pasut,N2_max,0.00038354172659161136,s-2
+2020-11-01,Zona front pasut,N2_max,0.0004728219868545796,s-2
+2020-12-01,Zona front pasut,N2_max,0.0004205664292665768,s-2
+2021-01-01,Zona front pasut,N2_max,0.0002561998555708149,s-2
+2021-02-01,Zona front pasut,N2_max,0.00011447052268409824,s-2
+2021-03-01,Zona front pasut,N2_max,0.0003424302717206944,s-2
+2021-04-01,Zona front pasut,N2_max,0.00037130592226064974,s-2
+2021-05-01,Zona front pasut,N2_max,0.00043082443341883203,s-2
+2021-06-01,Zona front pasut,N2_max,0.0004470560221953006,s-2
+2021-07-01,Zona front pasut,N2_max,0.00043510947986767434,s-2
+2021-08-01,Zona front pasut,N2_max,0.0002784989520358375,s-2
+2021-09-01,Zona front pasut,N2_max,0.00029909322744601174,s-2
+2021-10-01,Zona front pasut,N2_max,0.0004148761728093671,s-2
+2021-11-01,Zona front pasut,N2_max,0.00042922439056195547,s-2
+2021-12-01,Zona front pasut,N2_max,0.00034755378612832087,s-2
+2022-01-01,Zona front pasut,N2_max,0.00012826123581327175,s-2
+2022-02-01,Zona front pasut,N2_max,0.00023315683758247464,s-2
+2022-03-01,Zona front pasut,N2_max,0.0002500681083882566,s-2
+2022-04-01,Zona front pasut,N2_max,0.0003595590123312362,s-2
+2022-05-01,Zona front pasut,N2_max,0.000401699809786433,s-2
+2022-06-01,Zona front pasut,N2_max,0.0004858659132070895,s-2
+2022-07-01,Zona front pasut,N2_max,0.000378526148459732,s-2
+2022-08-01,Zona front pasut,N2_max,0.0003165715571373941,s-2
+2022-09-01,Zona front pasut,N2_max,0.0003841117564326458,s-2
+2022-10-01,Zona front pasut,N2_max,0.0005437787884485811,s-2
+2022-11-01,Zona front pasut,N2_max,0.00045741683934650846,s-2
+2022-12-01,Zona front pasut,N2_max,0.0003114519034930766,s-2
+2023-01-01,Zona front pasut,N2_max,0.00014591698787755792,s-2
+2023-02-01,Zona front pasut,N2_max,0.00010490810731878012,s-2
+2023-03-01,Zona front pasut,N2_max,0.000329004219262323,s-2
+2023-04-01,Zona front pasut,N2_max,0.0003376556760895344,s-2
+2023-05-01,Zona front pasut,N2_max,0.0004267843004021349,s-2
+2023-06-01,Zona front pasut,N2_max,0.0004832815726575719,s-2
+2023-07-01,Zona front pasut,N2_max,0.0004143102227639726,s-2
+2023-08-01,Zona front pasut,N2_max,0.0003751921984600156,s-2
+2023-09-01,Zona front pasut,N2_max,0.00034504632611493633,s-2
+2023-10-01,Zona front pasut,N2_max,0.00035233601452543887,s-2
+2023-11-01,Zona front pasut,N2_max,0.0004168065192337232,s-2
+2023-12-01,Zona front pasut,N2_max,0.0003338472908878522,s-2
+2024-01-01,Zona front pasut,N2_max,0.00023178146223956362,s-2
+2024-02-01,Zona front pasut,N2_max,0.00016020552825476357,s-2
+2024-03-01,Zona front pasut,N2_max,0.0003233706243119096,s-2
+2024-04-01,Zona front pasut,N2_max,0.0003293983910117582,s-2
+2024-05-01,Zona front pasut,N2_max,0.0003498762307023508,s-2
+2024-06-01,Zona front pasut,N2_max,0.0005513236750907762,s-2
+2024-07-01,Zona front pasut,N2_max,0.00038888127704751415,s-2
+2024-08-01,Zona front pasut,N2_max,0.0003015916641945779,s-2
+2024-09-01,Zona front pasut,N2_max,0.0003257789984860851,s-2
+2024-10-01,Zona front pasut,N2_max,0.00041214499992482304,s-2
+2024-11-01,Zona front pasut,N2_max,0.00043722483581172826,s-2
+2024-12-01,Zona front pasut,N2_max,0.0003362898615509999,s-2
+2015-01-01,Zona berlapis (paparan),N2_max,0.0003320747777287233,s-2
+2015-02-01,Zona berlapis (paparan),N2_max,0.0003016725587435156,s-2
+2015-03-01,Zona berlapis (paparan),N2_max,0.00036434100173094277,s-2
+2015-04-01,Zona berlapis (paparan),N2_max,0.0005752829705394246,s-2
+2015-05-01,Zona berlapis (paparan),N2_max,0.0007753082840923999,s-2
+2015-06-01,Zona berlapis (paparan),N2_max,0.000961458643751401,s-2
+2015-07-01,Zona berlapis (paparan),N2_max,0.00095673526737594,s-2
+2015-08-01,Zona berlapis (paparan),N2_max,0.0008719312180037975,s-2
+2015-09-01,Zona berlapis (paparan),N2_max,0.0008209971110006229,s-2
+2015-10-01,Zona berlapis (paparan),N2_max,0.0007232793575001632,s-2
+2015-11-01,Zona berlapis (paparan),N2_max,0.0006434679337422503,s-2
+2015-12-01,Zona berlapis (paparan),N2_max,0.00046240674157738425,s-2
+2016-01-01,Zona berlapis (paparan),N2_max,0.00036183177216526035,s-2
+2016-02-01,Zona berlapis (paparan),N2_max,0.0003785238905018093,s-2
+2016-03-01,Zona berlapis (paparan),N2_max,0.0004242523158626253,s-2
+2016-04-01,Zona berlapis (paparan),N2_max,0.0005554030895578068,s-2
+2016-05-01,Zona berlapis (paparan),N2_max,0.0007868192381724809,s-2
+2016-06-01,Zona berlapis (paparan),N2_max,0.0008977447563356059,s-2
+2016-07-01,Zona berlapis (paparan),N2_max,0.0008049852634293497,s-2
+2016-08-01,Zona berlapis (paparan),N2_max,0.0006290214113266052,s-2
+2016-09-01,Zona berlapis (paparan),N2_max,0.0005352302006978361,s-2
+2016-10-01,Zona berlapis (paparan),N2_max,0.0005153363761305857,s-2
+2016-11-01,Zona berlapis (paparan),N2_max,0.0004899645393337164,s-2
+2016-12-01,Zona berlapis (paparan),N2_max,0.0004398448864791477,s-2
+2017-01-01,Zona berlapis (paparan),N2_max,0.0002974293274487513,s-2
+2017-02-01,Zona berlapis (paparan),N2_max,0.00029934658177016723,s-2
+2017-03-01,Zona berlapis (paparan),N2_max,0.00040023695552148496,s-2
+2017-04-01,Zona berlapis (paparan),N2_max,0.0004326976242265729,s-2
+2017-05-01,Zona berlapis (paparan),N2_max,0.0005700552850712599,s-2
+2017-06-01,Zona berlapis (paparan),N2_max,0.0007340991755237014,s-2
+2017-07-01,Zona berlapis (paparan),N2_max,0.00065593679868677,s-2
+2017-08-01,Zona berlapis (paparan),N2_max,0.0006036723808656448,s-2
+2017-09-01,Zona berlapis (paparan),N2_max,0.0005237138720765881,s-2
+2017-10-01,Zona berlapis (paparan),N2_max,0.00043048034418467264,s-2
+2017-11-01,Zona berlapis (paparan),N2_max,0.0004686707946812739,s-2
+2017-12-01,Zona berlapis (paparan),N2_max,0.00045604586914009895,s-2
+2018-01-01,Zona berlapis (paparan),N2_max,0.0003613016855253297,s-2
+2018-02-01,Zona berlapis (paparan),N2_max,0.0003134489251136277,s-2
+2018-03-01,Zona berlapis (paparan),N2_max,0.000320125604566114,s-2
+2018-04-01,Zona berlapis (paparan),N2_max,0.000452886200062311,s-2
+2018-05-01,Zona berlapis (paparan),N2_max,0.0007054566312476989,s-2
+2018-06-01,Zona berlapis (paparan),N2_max,0.000774479668391376,s-2
+2018-07-01,Zona berlapis (paparan),N2_max,0.0006949799186662334,s-2
+2018-08-01,Zona berlapis (paparan),N2_max,0.000549905972989337,s-2
+2018-09-01,Zona berlapis (paparan),N2_max,0.00044512886573550085,s-2
+2018-10-01,Zona berlapis (paparan),N2_max,0.0004431669538925147,s-2
+2018-11-01,Zona berlapis (paparan),N2_max,0.0004711199255539823,s-2
+2018-12-01,Zona berlapis (paparan),N2_max,0.00043620075528068715,s-2
+2019-01-01,Zona berlapis (paparan),N2_max,0.000299287476640385,s-2
+2019-02-01,Zona berlapis (paparan),N2_max,0.0002956647471591802,s-2
+2019-03-01,Zona berlapis (paparan),N2_max,0.0004051590284665666,s-2
+2019-04-01,Zona berlapis (paparan),N2_max,0.0004981960255489762,s-2
+2019-05-01,Zona berlapis (paparan),N2_max,0.0006766316000817572,s-2
+2019-06-01,Zona berlapis (paparan),N2_max,0.0009122026377197687,s-2
+2019-07-01,Zona berlapis (paparan),N2_max,0.0008449359047941274,s-2
+2019-08-01,Zona berlapis (paparan),N2_max,0.0007340291156368965,s-2
+2019-09-01,Zona berlapis (paparan),N2_max,0.0006613133963874334,s-2
+2019-10-01,Zona berlapis (paparan),N2_max,0.0005511985396719264,s-2
+2019-11-01,Zona berlapis (paparan),N2_max,0.0004658680104833069,s-2
+2019-12-01,Zona berlapis (paparan),N2_max,0.00041795957412094374,s-2
+2020-01-01,Zona berlapis (paparan),N2_max,0.00033787043180294257,s-2
+2020-02-01,Zona berlapis (paparan),N2_max,0.00031200659290148847,s-2
+2020-03-01,Zona berlapis (paparan),N2_max,0.0004034383822909125,s-2
+2020-04-01,Zona berlapis (paparan),N2_max,0.0004859479746193175,s-2
+2020-05-01,Zona berlapis (paparan),N2_max,0.0007030974854300145,s-2
+2020-06-01,Zona berlapis (paparan),N2_max,0.0008210722685057428,s-2
+2020-07-01,Zona berlapis (paparan),N2_max,0.00072309620193248,s-2
+2020-08-01,Zona berlapis (paparan),N2_max,0.0005539124609110807,s-2
+2020-09-01,Zona berlapis (paparan),N2_max,0.000453561456037927,s-2
+2020-10-01,Zona berlapis (paparan),N2_max,0.00040706403342056114,s-2
+2020-11-01,Zona berlapis (paparan),N2_max,0.0003968906141633568,s-2
+2020-12-01,Zona berlapis (paparan),N2_max,0.00037650626435630077,s-2
+2021-01-01,Zona berlapis (paparan),N2_max,0.0002821176874836216,s-2
+2021-02-01,Zona berlapis (paparan),N2_max,0.00019555114869378761,s-2
+2021-03-01,Zona berlapis (paparan),N2_max,0.0003212227209151922,s-2
+2021-04-01,Zona berlapis (paparan),N2_max,0.00036773311228234664,s-2
+2021-05-01,Zona berlapis (paparan),N2_max,0.0005729944455343477,s-2
+2021-06-01,Zona berlapis (paparan),N2_max,0.0006628908402248425,s-2
+2021-07-01,Zona berlapis (paparan),N2_max,0.0005965991821894363,s-2
+2021-08-01,Zona berlapis (paparan),N2_max,0.0005135805233211861,s-2
+2021-09-01,Zona berlapis (paparan),N2_max,0.0005193359122551961,s-2
+2021-10-01,Zona berlapis (paparan),N2_max,0.00045204632709105807,s-2
+2021-11-01,Zona berlapis (paparan),N2_max,0.0003848558845946577,s-2
+2021-12-01,Zona berlapis (paparan),N2_max,0.0003031831053178239,s-2
+2022-01-01,Zona berlapis (paparan),N2_max,0.00019990104500622867,s-2
+2022-02-01,Zona berlapis (paparan),N2_max,0.00029824502566542637,s-2
+2022-03-01,Zona berlapis (paparan),N2_max,0.0003512481848400353,s-2
+2022-04-01,Zona berlapis (paparan),N2_max,0.0004246189466934539,s-2
+2022-05-01,Zona berlapis (paparan),N2_max,0.0004867125878254539,s-2
+2022-06-01,Zona berlapis (paparan),N2_max,0.0005451044505380807,s-2
+2022-07-01,Zona berlapis (paparan),N2_max,0.0005584005340939168,s-2
+2022-08-01,Zona berlapis (paparan),N2_max,0.0004663160280330124,s-2
+2022-09-01,Zona berlapis (paparan),N2_max,0.0003882009765376381,s-2
+2022-10-01,Zona berlapis (paparan),N2_max,0.00042405044410153325,s-2
+2022-11-01,Zona berlapis (paparan),N2_max,0.0004249512772692502,s-2
+2022-12-01,Zona berlapis (paparan),N2_max,0.00038518927309687907,s-2
+2023-01-01,Zona berlapis (paparan),N2_max,0.00020529124788808064,s-2
+2023-02-01,Zona berlapis (paparan),N2_max,0.0001591105712101224,s-2
+2023-03-01,Zona berlapis (paparan),N2_max,0.0002774258172357564,s-2
+2023-04-01,Zona berlapis (paparan),N2_max,0.00031724892039843315,s-2
+2023-05-01,Zona berlapis (paparan),N2_max,0.000506098791743732,s-2
+2023-06-01,Zona berlapis (paparan),N2_max,0.0007094502604945752,s-2
+2023-07-01,Zona berlapis (paparan),N2_max,0.0007192680309711099,s-2
+2023-08-01,Zona berlapis (paparan),N2_max,0.000793159010145512,s-2
+2023-09-01,Zona berlapis (paparan),N2_max,0.0006960932013881971,s-2
+2023-10-01,Zona berlapis (paparan),N2_max,0.000557312840152419,s-2
+2023-11-01,Zona berlapis (paparan),N2_max,0.0005054529193128784,s-2
+2023-12-01,Zona berlapis (paparan),N2_max,0.00038034017721585213,s-2
+2024-01-01,Zona berlapis (paparan),N2_max,0.0002851288251634548,s-2
+2024-02-01,Zona berlapis (paparan),N2_max,0.0002685046774131971,s-2
+2024-03-01,Zona berlapis (paparan),N2_max,0.00046810157385480163,s-2
+2024-04-01,Zona berlapis (paparan),N2_max,0.0004959189788065828,s-2
+2024-05-01,Zona berlapis (paparan),N2_max,0.0006533128656696605,s-2
+2024-06-01,Zona berlapis (paparan),N2_max,0.0008298655980498034,s-2
+2024-07-01,Zona berlapis (paparan),N2_max,0.0007430224781249777,s-2
+2024-08-01,Zona berlapis (paparan),N2_max,0.0006199230385215504,s-2
+2024-09-01,Zona berlapis (paparan),N2_max,0.00048750816995315083,s-2
+2024-10-01,Zona berlapis (paparan),N2_max,0.0004221428363274372,s-2
+2024-11-01,Zona berlapis (paparan),N2_max,0.0003968214627084218,s-2
+2024-12-01,Zona berlapis (paparan),N2_max,0.00034029671912355993,s-2
+2015-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005550564083940031,s-2
+2015-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007941705187414182,s-2
+2015-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0008808795092447182,s-2
+2015-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007207099332336683,s-2
+2015-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006726023060578339,s-2
+2015-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007745395593728586,s-2
+2015-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007966387442078634,s-2
+2015-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007397649784057848,s-2
+2015-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005775360971839008,s-2
+2015-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005937258810004085,s-2
+2015-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006069356791557079,s-2
+2015-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00041180493198832705,s-2
+2016-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005273657546636082,s-2
+2016-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006170207237030062,s-2
+2016-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007640814256058257,s-2
+2016-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007040292758928325,s-2
+2016-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006169994093924379,s-2
+2016-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006494323449565135,s-2
+2016-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000586059991710123,s-2
+2016-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006321007177215584,s-2
+2016-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004549428727091154,s-2
+2016-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005051680803348012,s-2
+2016-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000498219787278064,s-2
+2016-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00047736137898877405,s-2
+2017-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006269565812376048,s-2
+2017-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007979575309307935,s-2
+2017-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007682071856802219,s-2
+2017-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005835558197215589,s-2
+2017-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005188803908057437,s-2
+2017-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005666616675074278,s-2
+2017-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005451895104024415,s-2
+2017-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006711008145301784,s-2
+2017-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005305236500856492,s-2
+2017-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00038702045598829033,s-2
+2017-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004349596021966506,s-2
+2017-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00044308374910410013,s-2
+2018-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005226331916119119,s-2
+2018-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006708832535105076,s-2
+2018-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000650895136491485,s-2
+2018-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000575726646109225,s-2
+2018-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006381636259710734,s-2
+2018-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006095595702757064,s-2
+2018-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005527203562756198,s-2
+2018-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00045179163154193414,s-2
+2018-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004629692775599554,s-2
+2018-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004093527946386585,s-2
+2018-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00043280270176079523,s-2
+2018-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005552966434904344,s-2
+2019-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007411601915098951,s-2
+2019-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007833284415953313,s-2
+2019-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007111841015670241,s-2
+2019-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005555625111503938,s-2
+2019-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006798755434713433,s-2
+2019-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007159313682277203,s-2
+2019-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006732185206947817,s-2
+2019-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005441752597921264,s-2
+2019-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005479709660771581,s-2
+2019-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00042810396058210755,s-2
+2019-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00043645973497230984,s-2
+2019-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00047714300242257665,s-2
+2020-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006307504860607457,s-2
+2020-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007375248851756593,s-2
+2020-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007351914749217553,s-2
+2020-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005997933945011595,s-2
+2020-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007021413886019459,s-2
+2020-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007128142989229803,s-2
+2020-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000605608860132914,s-2
+2020-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004913737125567044,s-2
+2020-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00046274893450661903,s-2
+2020-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003846638396554358,s-2
+2020-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003638311956019633,s-2
+2020-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004241891137392495,s-2
+2021-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005407338054057056,s-2
+2021-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005856855924445266,s-2
+2021-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005409222291264187,s-2
+2021-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00037420137736220133,s-2
+2021-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006003515617641194,s-2
+2021-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005715495809457874,s-2
+2021-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004969350853449464,s-2
+2021-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004559681042825976,s-2
+2021-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004632547482797015,s-2
+2021-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00038834335669326567,s-2
+2021-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003543242625296331,s-2
+2021-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003491860105779041,s-2
+2022-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004940835286452002,s-2
+2022-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006075621926044046,s-2
+2022-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005750404493333782,s-2
+2022-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00045595372011177597,s-2
+2022-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004962155550323407,s-2
+2022-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005389363536793814,s-2
+2022-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00039984737661864306,s-2
+2022-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00033618736408618183,s-2
+2022-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00030383719869191215,s-2
+2022-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003461144913887414,s-2
+2022-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0003411546476088114,s-2
+2022-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00034017018971821406,s-2
+2023-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00041150304231015773,s-2
+2023-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004805631537040112,s-2
+2023-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004957290809640628,s-2
+2023-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00038799206544206505,s-2
+2023-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00048649582436468837,s-2
+2023-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005544885836092456,s-2
+2023-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005298100335209254,s-2
+2023-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006308711742992816,s-2
+2023-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005036541796132844,s-2
+2023-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00045268400399729123,s-2
+2023-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005069010861382122,s-2
+2023-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004680274702186216,s-2
+2024-01-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006611014864076576,s-2
+2024-02-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0007830176896959814,s-2
+2024-03-01,Tepi paparan/laut dalam (>200 m),N2_max,0.000811359079063326,s-2
+2024-04-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006918969470213529,s-2
+2024-05-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006737167323320123,s-2
+2024-06-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0006749933341815703,s-2
+2024-07-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005826041946763079,s-2
+2024-08-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0005104019679415671,s-2
+2024-09-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004416551108090563,s-2
+2024-10-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00044225526550562884,s-2
+2024-11-01,Tepi paparan/laut dalam (>200 m),N2_max,0.00041704019875489067,s-2
+2024-12-01,Tepi paparan/laut dalam (>200 m),N2_max,0.0004529146849720568,s-2

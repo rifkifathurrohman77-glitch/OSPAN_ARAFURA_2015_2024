@@ -1,0 +1,16 @@
+region,prediktor,target,spearman_rho,n_tahun
+Domain Arafura,anomali tau Jun-Agu,anomali log10 klorofil Jun-Agu,0.07878787878787878,10
+Domain Arafura,anomali w_E Jun-Agu,anomali log10 klorofil Jun-Agu,-0.29696969696969694,10
+Domain Arafura,anomali SST Jun-Agu,anomali log10 klorofil Jun-Agu,0.09090909090909088,10
+Zona teraduk pasut,anomali tau Jun-Agu,anomali log10 klorofil Jun-Agu,0.12727272727272726,10
+Zona teraduk pasut,anomali w_E Jun-Agu,anomali log10 klorofil Jun-Agu,-0.35757575757575755,10
+Zona teraduk pasut,anomali SST Jun-Agu,anomali log10 klorofil Jun-Agu,0.07878787878787878,10
+Zona front pasut,anomali tau Jun-Agu,anomali log10 klorofil Jun-Agu,-0.22424242424242422,10
+Zona front pasut,anomali w_E Jun-Agu,anomali log10 klorofil Jun-Agu,-0.19999999999999998,10
+Zona front pasut,anomali SST Jun-Agu,anomali log10 klorofil Jun-Agu,0.10303030303030303,10
+Zona berlapis (paparan),anomali tau Jun-Agu,anomali log10 klorofil Jun-Agu,-0.07878787878787878,10
+Zona berlapis (paparan),anomali w_E Jun-Agu,anomali log10 klorofil Jun-Agu,0.34545454545454546,10
+Zona berlapis (paparan),anomali SST Jun-Agu,anomali log10 klorofil Jun-Agu,0.4424242424242424,10
+Tepi paparan/laut dalam (>200 m),anomali tau Jun-Agu,anomali log10 klorofil Jun-Agu,0.6242424242424242,10
+Tepi paparan/laut dalam (>200 m),anomali w_E Jun-Agu,anomali log10 klorofil Jun-Agu,0.24848484848484845,10
+Tepi paparan/laut dalam (>200 m),anomali SST Jun-Agu,anomali log10 klorofil Jun-Agu,-0.9030303030303028,10

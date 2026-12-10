@@ -1,0 +1,51 @@
+region,jenis,lag_bulan,korelasi_pearson,keterangan
+Domain Arafura,mentah,0,0.7734988220414715,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,mentah,1,0.6684226906249949,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,mentah,2,0.3783511898205697,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,mentah,3,0.10829162357363263,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,mentah,4,-0.135765422701918,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,anomali,0,0.5536413616527486,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,anomali,1,0.12457811374426807,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,anomali,2,0.03286257280259402,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,anomali,3,0.13781422467858556,tau domain mendahului klorofil sebanyak lag bulan
+Domain Arafura,anomali,4,0.16107346019246194,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,mentah,0,0.4149748833489186,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,mentah,1,0.47077909673485013,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,mentah,2,0.2941681448729346,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,mentah,3,-0.015822345103390565,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,mentah,4,-0.30947578575017043,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,anomali,0,0.2704186029335514,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,anomali,1,0.06432040342985235,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,anomali,2,0.07634698217071541,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,anomali,3,0.09482170907920771,tau domain mendahului klorofil sebanyak lag bulan
+Zona teraduk pasut,anomali,4,0.10918494105088719,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,mentah,0,0.7903121810243644,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,mentah,1,0.6170151967245325,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,mentah,2,0.33187343695789556,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,mentah,3,0.0949807862613689,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,mentah,4,-0.12554259643092455,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,anomali,0,0.5643918973608137,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,anomali,1,0.05771242325888666,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,anomali,2,0.003793475410453912,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,anomali,3,0.10421135653386517,tau domain mendahului klorofil sebanyak lag bulan
+Zona front pasut,anomali,4,0.13403440333188812,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),mentah,0,0.7680231883920957,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),mentah,1,0.6101500529894689,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),mentah,2,0.32125766175545667,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),mentah,3,0.12882195466076043,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),mentah,4,-0.03436205316710497,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),anomali,0,0.5080073988216544,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),anomali,1,0.12365430378264639,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),anomali,2,-0.03485659026747742,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),anomali,3,0.09836150822765706,tau domain mendahului klorofil sebanyak lag bulan
+Zona berlapis (paparan),anomali,4,0.10088143233626844,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),mentah,0,0.6956571006618558,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),mentah,1,0.7283922693097956,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),mentah,2,0.4703893623484821,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),mentah,3,0.2000013182140066,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),mentah,4,-0.02083203750713989,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),anomali,0,0.46150256882014135,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),anomali,1,0.33134596161311647,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),anomali,2,0.16576046175657191,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),anomali,3,0.24288123681872034,tau domain mendahului klorofil sebanyak lag bulan
+Tepi paparan/laut dalam (>200 m),anomali,4,0.2952226612091276,tau domain mendahului klorofil sebanyak lag bulan

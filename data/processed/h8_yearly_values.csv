@@ -1,0 +1,701 @@
+variabel,satuan,musim,region,tahun,kelompok,nilai
+tau,N m-2,timur,Domain Arafura,2015,hangat,0.10005905022075456
+tau,N m-2,timur,Domain Arafura,2016,dingin,0.08667783704030498
+tau,N m-2,timur,Domain Arafura,2017,netral,0.1047273125360274
+tau,N m-2,timur,Domain Arafura,2018,netral,0.09120480737034062
+tau,N m-2,timur,Domain Arafura,2019,hangat,0.10527702907018016
+tau,N m-2,timur,Domain Arafura,2020,netral,0.10159277513120012
+tau,N m-2,timur,Domain Arafura,2021,dingin,0.08656059085359914
+tau,N m-2,timur,Domain Arafura,2022,dingin,0.09074559036105007
+tau,N m-2,timur,Domain Arafura,2023,hangat,0.09959481552902158
+tau,N m-2,timur,Domain Arafura,2024,netral,0.09748173463862825
+tau,N m-2,timur,Zona teraduk pasut,2015,hangat,0.09508229417944242
+tau,N m-2,timur,Zona teraduk pasut,2016,dingin,0.08126775946234926
+tau,N m-2,timur,Zona teraduk pasut,2017,netral,0.10138735690813887
+tau,N m-2,timur,Zona teraduk pasut,2018,netral,0.08747769591343632
+tau,N m-2,timur,Zona teraduk pasut,2019,hangat,0.09909874539562066
+tau,N m-2,timur,Zona teraduk pasut,2020,netral,0.09750246405291105
+tau,N m-2,timur,Zona teraduk pasut,2021,dingin,0.08121378408021966
+tau,N m-2,timur,Zona teraduk pasut,2022,dingin,0.08473848262891408
+tau,N m-2,timur,Zona teraduk pasut,2023,hangat,0.09537409087638622
+tau,N m-2,timur,Zona teraduk pasut,2024,netral,0.09343022038807818
+tau,N m-2,timur,Zona front pasut,2015,hangat,0.09983425639995465
+tau,N m-2,timur,Zona front pasut,2016,dingin,0.08761603586142978
+tau,N m-2,timur,Zona front pasut,2017,netral,0.1044113981080249
+tau,N m-2,timur,Zona front pasut,2018,netral,0.09073641723047522
+tau,N m-2,timur,Zona front pasut,2019,hangat,0.10444886406945371
+tau,N m-2,timur,Zona front pasut,2020,netral,0.10130917645743226
+tau,N m-2,timur,Zona front pasut,2021,dingin,0.08646284548452654
+tau,N m-2,timur,Zona front pasut,2022,dingin,0.091302753990641
+tau,N m-2,timur,Zona front pasut,2023,hangat,0.0990140986861724
+tau,N m-2,timur,Zona front pasut,2024,netral,0.09668186874337951
+tau,N m-2,timur,Zona berlapis (paparan),2015,hangat,0.11652890299309265
+tau,N m-2,timur,Zona berlapis (paparan),2016,dingin,0.10157131709839472
+tau,N m-2,timur,Zona berlapis (paparan),2017,netral,0.11999762477057833
+tau,N m-2,timur,Zona berlapis (paparan),2018,netral,0.10422718996246333
+tau,N m-2,timur,Zona berlapis (paparan),2019,hangat,0.12298607844457357
+tau,N m-2,timur,Zona berlapis (paparan),2020,netral,0.11643501666683255
+tau,N m-2,timur,Zona berlapis (paparan),2021,dingin,0.10355378302533168
+tau,N m-2,timur,Zona berlapis (paparan),2022,dingin,0.10831064201338518
+tau,N m-2,timur,Zona berlapis (paparan),2023,hangat,0.11363658718727347
+tau,N m-2,timur,Zona berlapis (paparan),2024,netral,0.11141929636720103
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,0.085735848961186
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,0.07359614970702855
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2017,netral,0.08705248372999252
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2018,netral,0.08060364085250554
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,0.09527757596172894
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2020,netral,0.08779182148515503
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,0.07172176889811739
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,0.07524826432050404
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,0.08926855843444244
+tau,N m-2,timur,Tepi paparan/laut dalam (>200 m),2024,netral,0.08726791224330978
+tau,N m-2,peralihan2,Domain Arafura,2015,hangat,0.059042450903513344
+tau,N m-2,peralihan2,Domain Arafura,2016,dingin,0.04312100285176021
+tau,N m-2,peralihan2,Domain Arafura,2017,netral,0.04671274183489642
+tau,N m-2,peralihan2,Domain Arafura,2018,netral,0.045621322300582405
+tau,N m-2,peralihan2,Domain Arafura,2019,hangat,0.05902118205339835
+tau,N m-2,peralihan2,Domain Arafura,2020,netral,0.05655743651326749
+tau,N m-2,peralihan2,Domain Arafura,2021,dingin,0.047613891268911974
+tau,N m-2,peralihan2,Domain Arafura,2022,dingin,0.027167632489979072
+tau,N m-2,peralihan2,Domain Arafura,2023,hangat,0.06067468185851255
+tau,N m-2,peralihan2,Domain Arafura,2024,netral,0.054960092583374275
+tau,N m-2,peralihan2,Zona teraduk pasut,2015,hangat,0.060644150225499786
+tau,N m-2,peralihan2,Zona teraduk pasut,2016,dingin,0.04450430726525546
+tau,N m-2,peralihan2,Zona teraduk pasut,2017,netral,0.04777103619507761
+tau,N m-2,peralihan2,Zona teraduk pasut,2018,netral,0.048073266856985125
+tau,N m-2,peralihan2,Zona teraduk pasut,2019,hangat,0.061560400080392555
+tau,N m-2,peralihan2,Zona teraduk pasut,2020,netral,0.05855763406686683
+tau,N m-2,peralihan2,Zona teraduk pasut,2021,dingin,0.04806383259703834
+tau,N m-2,peralihan2,Zona teraduk pasut,2022,dingin,0.028384440524446292
+tau,N m-2,peralihan2,Zona teraduk pasut,2023,hangat,0.06330939527213952
+tau,N m-2,peralihan2,Zona teraduk pasut,2024,netral,0.055563591264981727
+tau,N m-2,peralihan2,Zona front pasut,2015,hangat,0.06060281936670958
+tau,N m-2,peralihan2,Zona front pasut,2016,dingin,0.0442946434604028
+tau,N m-2,peralihan2,Zona front pasut,2017,netral,0.0480374667862985
+tau,N m-2,peralihan2,Zona front pasut,2018,netral,0.04704502179781106
+tau,N m-2,peralihan2,Zona front pasut,2019,hangat,0.05944906030306943
+tau,N m-2,peralihan2,Zona front pasut,2020,netral,0.05801788900858716
+tau,N m-2,peralihan2,Zona front pasut,2021,dingin,0.049058362806812215
+tau,N m-2,peralihan2,Zona front pasut,2022,dingin,0.027988475552651517
+tau,N m-2,peralihan2,Zona front pasut,2023,hangat,0.06224573861256348
+tau,N m-2,peralihan2,Zona front pasut,2024,netral,0.056352395842199754
+tau,N m-2,peralihan2,Zona berlapis (paparan),2015,hangat,0.06261391400115968
+tau,N m-2,peralihan2,Zona berlapis (paparan),2016,dingin,0.04585527505964352
+tau,N m-2,peralihan2,Zona berlapis (paparan),2017,netral,0.051119949496044884
+tau,N m-2,peralihan2,Zona berlapis (paparan),2018,netral,0.04538192578169246
+tau,N m-2,peralihan2,Zona berlapis (paparan),2019,hangat,0.060688104971484046
+tau,N m-2,peralihan2,Zona berlapis (paparan),2020,netral,0.05929162287462671
+tau,N m-2,peralihan2,Zona berlapis (paparan),2021,dingin,0.0523644517469159
+tau,N m-2,peralihan2,Zona berlapis (paparan),2022,dingin,0.027996176208015613
+tau,N m-2,peralihan2,Zona berlapis (paparan),2023,hangat,0.06211175868045323
+tau,N m-2,peralihan2,Zona berlapis (paparan),2024,netral,0.059902972745297774
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,0.04034455190187774
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,0.028390376248848197
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,0.028814272795345312
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,0.032728933019525584
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,0.04501526955308469
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,0.03864860349349123
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,0.03116459081782471
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,0.018394331681252627
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,0.04293603935063047
+tau,N m-2,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,0.03778078520405674
+M_ekman,m2 s-1,timur,Domain Arafura,2015,hangat,4.868341338239271
+M_ekman,m2 s-1,timur,Domain Arafura,2016,dingin,4.191173119718553
+M_ekman,m2 s-1,timur,Domain Arafura,2017,netral,5.052541522076368
+M_ekman,m2 s-1,timur,Domain Arafura,2018,netral,4.440357232361502
+M_ekman,m2 s-1,timur,Domain Arafura,2019,hangat,5.148659155800867
+M_ekman,m2 s-1,timur,Domain Arafura,2020,netral,4.937011158759447
+M_ekman,m2 s-1,timur,Domain Arafura,2021,dingin,4.146183913649193
+M_ekman,m2 s-1,timur,Domain Arafura,2022,dingin,4.357005146684249
+M_ekman,m2 s-1,timur,Domain Arafura,2023,hangat,4.85981393562866
+M_ekman,m2 s-1,timur,Domain Arafura,2024,netral,4.754455206641156
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2015,hangat,4.755844392470951
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2016,dingin,4.035853166620507
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2017,netral,5.0027586314895505
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2018,netral,4.360469923521707
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2019,hangat,4.983680900910557
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2020,netral,4.850532132906138
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2021,dingin,3.9842553843133772
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2022,dingin,4.176445078323689
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2023,hangat,4.769009266784641
+M_ekman,m2 s-1,timur,Zona teraduk pasut,2024,netral,4.664931047719108
+M_ekman,m2 s-1,timur,Zona front pasut,2015,hangat,4.718919900824156
+M_ekman,m2 s-1,timur,Zona front pasut,2016,dingin,4.1078604946948625
+M_ekman,m2 s-1,timur,Zona front pasut,2017,netral,4.890201765083212
+M_ekman,m2 s-1,timur,Zona front pasut,2018,netral,4.288803135614041
+M_ekman,m2 s-1,timur,Zona front pasut,2019,hangat,4.964388687011878
+M_ekman,m2 s-1,timur,Zona front pasut,2020,netral,4.78606318078893
+M_ekman,m2 s-1,timur,Zona front pasut,2021,dingin,4.011617413908363
+M_ekman,m2 s-1,timur,Zona front pasut,2022,dingin,4.249382842366823
+M_ekman,m2 s-1,timur,Zona front pasut,2023,hangat,4.690859564838234
+M_ekman,m2 s-1,timur,Zona front pasut,2024,netral,4.578702091119139
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2015,hangat,5.194748940095323
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2016,dingin,4.518084278994953
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2017,netral,5.340803885359553
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2018,netral,4.649139222512525
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2019,hangat,5.4813631297625935
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2020,netral,5.193202843639903
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2021,dingin,4.599555754940025
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2022,dingin,4.803278539439612
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2023,hangat,5.0704601111296554
+M_ekman,m2 s-1,timur,Zona berlapis (paparan),2024,netral,4.976972471182479
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,5.252176594189894
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,4.506575289799446
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2017,netral,5.324454878039913
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2018,netral,4.970864753868695
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,5.868025970626819
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2020,netral,5.392348387988472
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,4.3597657878911615
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,4.583429305963966
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,5.504062820914634
+M_ekman,m2 s-1,timur,Tepi paparan/laut dalam (>200 m),2024,netral,5.378289972392656
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2015,hangat,2.79349979610463
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2016,dingin,2.023947069147078
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2017,netral,2.1780879826530746
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2018,netral,2.175341104459769
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2019,hangat,2.8429467771662913
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2020,netral,2.6613335549377406
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2021,dingin,2.238770689919839
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2022,dingin,1.2730142938016942
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2023,hangat,2.8958259095325203
+M_ekman,m2 s-1,peralihan2,Domain Arafura,2024,netral,2.576070266136565
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2015,hangat,2.9173983121001155
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2016,dingin,2.1140540242892314
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2017,netral,2.2616358173387936
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2018,netral,2.3131644109544838
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2019,hangat,3.003999670432695
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2020,netral,2.7851648992533216
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2021,dingin,2.29827072219473
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2022,dingin,1.3392422819286507
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2023,hangat,3.0653916843850597
+M_ekman,m2 s-1,peralihan2,Zona teraduk pasut,2024,netral,2.6388866529677637
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2015,hangat,2.7731036178070276
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2016,dingin,2.019102847846727
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2017,netral,2.172668724973015
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2018,netral,2.1771850983983287
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2019,hangat,2.7792182183897385
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2020,netral,2.645291667365432
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2021,dingin,2.2407075524154396
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2022,dingin,1.2703384492292389
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2023,hangat,2.8836704604249324
+M_ekman,m2 s-1,peralihan2,Zona front pasut,2024,netral,2.553875173187975
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2015,hangat,2.7895655715047774
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2016,dingin,2.0353500573507772
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2017,netral,2.2623409268999524
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2018,netral,2.0292545918122915
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2019,hangat,2.7253975672550848
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2020,netral,2.6389403090100023
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2021,dingin,2.3183947145465127
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2022,dingin,1.2484801698668673
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2023,hangat,2.773683015840447
+M_ekman,m2 s-1,peralihan2,Zona berlapis (paparan),2024,netral,2.6572398697219564
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,2.445095254941705
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,1.715055142879463
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,1.7229892098470772
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,2.0249978371019526
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,2.771923110537135
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,2.3493509697962867
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,1.8790244442479487
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,1.1174948810892054
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,2.6237293755796105
+M_ekman,m2 s-1,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,2.2890255825919357
+wE,m/hari,timur,Domain Arafura,2015,hangat,0.4609921310283349
+wE,m/hari,timur,Domain Arafura,2016,dingin,0.41084138911210866
+wE,m/hari,timur,Domain Arafura,2017,netral,0.452128736921239
+wE,m/hari,timur,Domain Arafura,2018,netral,0.3460982833132436
+wE,m/hari,timur,Domain Arafura,2019,hangat,0.43751736958066184
+wE,m/hari,timur,Domain Arafura,2020,netral,0.3905461524525862
+wE,m/hari,timur,Domain Arafura,2021,dingin,0.42847311743416727
+wE,m/hari,timur,Domain Arafura,2022,dingin,0.5043191594334213
+wE,m/hari,timur,Domain Arafura,2023,hangat,0.45913771484971955
+wE,m/hari,timur,Domain Arafura,2024,netral,0.40236207503534793
+wE,m/hari,timur,Zona teraduk pasut,2015,hangat,0.9035613867589494
+wE,m/hari,timur,Zona teraduk pasut,2016,dingin,0.7982420137299512
+wE,m/hari,timur,Zona teraduk pasut,2017,netral,0.9713881732538747
+wE,m/hari,timur,Zona teraduk pasut,2018,netral,0.7630487239284991
+wE,m/hari,timur,Zona teraduk pasut,2019,hangat,0.7939278189760849
+wE,m/hari,timur,Zona teraduk pasut,2020,netral,0.8491256547731237
+wE,m/hari,timur,Zona teraduk pasut,2021,dingin,0.8823572179441991
+wE,m/hari,timur,Zona teraduk pasut,2022,dingin,0.8761844661935249
+wE,m/hari,timur,Zona teraduk pasut,2023,hangat,0.9049208217907886
+wE,m/hari,timur,Zona teraduk pasut,2024,netral,0.8344712753319544
+wE,m/hari,timur,Zona front pasut,2015,hangat,0.29160331302187253
+wE,m/hari,timur,Zona front pasut,2016,dingin,0.2684781167955321
+wE,m/hari,timur,Zona front pasut,2017,netral,0.22113171551668429
+wE,m/hari,timur,Zona front pasut,2018,netral,0.18375839209736097
+wE,m/hari,timur,Zona front pasut,2019,hangat,0.32988062824989123
+wE,m/hari,timur,Zona front pasut,2020,netral,0.19518115182434737
+wE,m/hari,timur,Zona front pasut,2021,dingin,0.2607600037682121
+wE,m/hari,timur,Zona front pasut,2022,dingin,0.3876353724952161
+wE,m/hari,timur,Zona front pasut,2023,hangat,0.29851354467525426
+wE,m/hari,timur,Zona front pasut,2024,netral,0.24462457820018693
+wE,m/hari,timur,Zona berlapis (paparan),2015,hangat,-0.026551228979823763
+wE,m/hari,timur,Zona berlapis (paparan),2016,dingin,-0.011806684857411518
+wE,m/hari,timur,Zona berlapis (paparan),2017,netral,-0.04871205023333979
+wE,m/hari,timur,Zona berlapis (paparan),2018,netral,-0.050072734070318294
+wE,m/hari,timur,Zona berlapis (paparan),2019,hangat,0.012256516448790921
+wE,m/hari,timur,Zona berlapis (paparan),2020,netral,-0.08266313096840501
+wE,m/hari,timur,Zona berlapis (paparan),2021,dingin,-0.06319540689933592
+wE,m/hari,timur,Zona berlapis (paparan),2022,dingin,0.04676645488520405
+wE,m/hari,timur,Zona berlapis (paparan),2023,hangat,-0.02044779057948266
+wE,m/hari,timur,Zona berlapis (paparan),2024,netral,-0.08176658819516554
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,0.5004699882591943
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,0.41422903043641607
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2017,netral,0.39333735197780945
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2018,netral,0.2284561022966144
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,0.4879129555186576
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2020,netral,0.4055921441379733
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,0.38156350824485724
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,0.5632935378064476
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,0.43309064578875045
+wE,m/hari,timur,Tepi paparan/laut dalam (>200 m),2024,netral,0.4390245154648506
+wE,m/hari,peralihan2,Domain Arafura,2015,hangat,0.3341624396292614
+wE,m/hari,peralihan2,Domain Arafura,2016,dingin,0.2240451715958078
+wE,m/hari,peralihan2,Domain Arafura,2017,netral,0.26930827833852117
+wE,m/hari,peralihan2,Domain Arafura,2018,netral,0.20869772350983698
+wE,m/hari,peralihan2,Domain Arafura,2019,hangat,0.20182585896522776
+wE,m/hari,peralihan2,Domain Arafura,2020,netral,0.26516505833527976
+wE,m/hari,peralihan2,Domain Arafura,2021,dingin,0.25822831060892587
+wE,m/hari,peralihan2,Domain Arafura,2022,dingin,0.189925372680292
+wE,m/hari,peralihan2,Domain Arafura,2023,hangat,0.2649195207628915
+wE,m/hari,peralihan2,Domain Arafura,2024,netral,0.30227108017829785
+wE,m/hari,peralihan2,Zona teraduk pasut,2015,hangat,0.7755838570069167
+wE,m/hari,peralihan2,Zona teraduk pasut,2016,dingin,0.5554446009497317
+wE,m/hari,peralihan2,Zona teraduk pasut,2017,netral,0.6308758613497687
+wE,m/hari,peralihan2,Zona teraduk pasut,2018,netral,0.5647372380395824
+wE,m/hari,peralihan2,Zona teraduk pasut,2019,hangat,0.6110796240063787
+wE,m/hari,peralihan2,Zona teraduk pasut,2020,netral,0.7335409786328511
+wE,m/hari,peralihan2,Zona teraduk pasut,2021,dingin,0.5963436433566843
+wE,m/hari,peralihan2,Zona teraduk pasut,2022,dingin,0.43330837629595476
+wE,m/hari,peralihan2,Zona teraduk pasut,2023,hangat,0.6885297170496756
+wE,m/hari,peralihan2,Zona teraduk pasut,2024,netral,0.7569304590736289
+wE,m/hari,peralihan2,Zona front pasut,2015,hangat,0.12843361286431845
+wE,m/hari,peralihan2,Zona front pasut,2016,dingin,0.04835887680987871
+wE,m/hari,peralihan2,Zona front pasut,2017,netral,0.05454974219096443
+wE,m/hari,peralihan2,Zona front pasut,2018,netral,0.021043294110875296
+wE,m/hari,peralihan2,Zona front pasut,2019,hangat,-0.026505179768836724
+wE,m/hari,peralihan2,Zona front pasut,2020,netral,0.03377957613915535
+wE,m/hari,peralihan2,Zona front pasut,2021,dingin,0.08698631520934293
+wE,m/hari,peralihan2,Zona front pasut,2022,dingin,0.0650761249933283
+wE,m/hari,peralihan2,Zona front pasut,2023,hangat,0.03642947142266121
+wE,m/hari,peralihan2,Zona front pasut,2024,netral,0.0730648430402198
+wE,m/hari,peralihan2,Zona berlapis (paparan),2015,hangat,-0.14093000898771865
+wE,m/hari,peralihan2,Zona berlapis (paparan),2016,dingin,-0.09142322139448915
+wE,m/hari,peralihan2,Zona berlapis (paparan),2017,netral,-0.055936895025597635
+wE,m/hari,peralihan2,Zona berlapis (paparan),2018,netral,-0.13806677344547405
+wE,m/hari,peralihan2,Zona berlapis (paparan),2019,hangat,-0.17230760259798542
+wE,m/hari,peralihan2,Zona berlapis (paparan),2020,netral,-0.19051073801923152
+wE,m/hari,peralihan2,Zona berlapis (paparan),2021,dingin,-0.05422968352168947
+wE,m/hari,peralihan2,Zona berlapis (paparan),2022,dingin,-0.05819852000674342
+wE,m/hari,peralihan2,Zona berlapis (paparan),2023,hangat,-0.15515196581807933
+wE,m/hari,peralihan2,Zona berlapis (paparan),2024,netral,-0.12241283472807807
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,0.41022743445480897
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,0.23420737285970328
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,0.31033917896292545
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,0.24559607563597316
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,0.24288207563220243
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,0.24087680416190962
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,0.21591715857736624
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,0.20720795098013362
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,0.3574970164917507
+wE,m/hari,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,0.2588969435282633
+sst,degC,timur,Domain Arafura,2015,hangat,26.14423370361328
+sst,degC,timur,Domain Arafura,2016,dingin,27.315412521362305
+sst,degC,timur,Domain Arafura,2017,netral,26.82880401611328
+sst,degC,timur,Domain Arafura,2018,netral,26.503578186035156
+sst,degC,timur,Domain Arafura,2019,hangat,26.070362091064453
+sst,degC,timur,Domain Arafura,2020,netral,26.748790740966797
+sst,degC,timur,Domain Arafura,2021,dingin,27.338497161865234
+sst,degC,timur,Domain Arafura,2022,dingin,27.414024353027344
+sst,degC,timur,Domain Arafura,2023,hangat,26.88577651977539
+sst,degC,timur,Domain Arafura,2024,netral,26.58873176574707
+sst,degC,timur,Zona teraduk pasut,2015,hangat,26.16435432434082
+sst,degC,timur,Zona teraduk pasut,2016,dingin,27.317161560058594
+sst,degC,timur,Zona teraduk pasut,2017,netral,26.790672302246094
+sst,degC,timur,Zona teraduk pasut,2018,netral,26.469385147094727
+sst,degC,timur,Zona teraduk pasut,2019,hangat,26.08401870727539
+sst,degC,timur,Zona teraduk pasut,2020,netral,26.743715286254883
+sst,degC,timur,Zona teraduk pasut,2021,dingin,27.305408477783203
+sst,degC,timur,Zona teraduk pasut,2022,dingin,27.471193313598633
+sst,degC,timur,Zona teraduk pasut,2023,hangat,26.91771697998047
+sst,degC,timur,Zona teraduk pasut,2024,netral,26.567665100097656
+sst,degC,timur,Zona front pasut,2015,hangat,26.060001373291016
+sst,degC,timur,Zona front pasut,2016,dingin,27.276145935058594
+sst,degC,timur,Zona front pasut,2017,netral,26.824779510498047
+sst,degC,timur,Zona front pasut,2018,netral,26.464082717895508
+sst,degC,timur,Zona front pasut,2019,hangat,26.00288963317871
+sst,degC,timur,Zona front pasut,2020,netral,26.700597763061523
+sst,degC,timur,Zona front pasut,2021,dingin,27.327159881591797
+sst,degC,timur,Zona front pasut,2022,dingin,27.410415649414062
+sst,degC,timur,Zona front pasut,2023,hangat,26.85481071472168
+sst,degC,timur,Zona front pasut,2024,netral,26.519447326660156
+sst,degC,timur,Zona berlapis (paparan),2015,hangat,26.25323486328125
+sst,degC,timur,Zona berlapis (paparan),2016,dingin,27.365711212158203
+sst,degC,timur,Zona berlapis (paparan),2017,netral,26.837787628173828
+sst,degC,timur,Zona berlapis (paparan),2018,netral,26.546749114990234
+sst,degC,timur,Zona berlapis (paparan),2019,hangat,26.12569236755371
+sst,degC,timur,Zona berlapis (paparan),2020,netral,26.790145874023438
+sst,degC,timur,Zona berlapis (paparan),2021,dingin,27.329914093017578
+sst,degC,timur,Zona berlapis (paparan),2022,dingin,27.262239456176758
+sst,degC,timur,Zona berlapis (paparan),2023,hangat,26.847970962524414
+sst,degC,timur,Zona berlapis (paparan),2024,netral,26.69133758544922
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,26.044239044189453
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,27.456762313842773
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2017,netral,27.06942367553711
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2018,netral,26.719942092895508
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,26.078475952148438
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2020,netral,26.847488403320312
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,27.645151138305664
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,27.717548370361328
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,27.000822067260742
+sst,degC,timur,Tepi paparan/laut dalam (>200 m),2024,netral,26.700695037841797
+sst,degC,peralihan2,Domain Arafura,2015,hangat,26.729520797729492
+sst,degC,peralihan2,Domain Arafura,2016,dingin,28.55698585510254
+sst,degC,peralihan2,Domain Arafura,2017,netral,28.111942291259766
+sst,degC,peralihan2,Domain Arafura,2018,netral,27.77854347229004
+sst,degC,peralihan2,Domain Arafura,2019,hangat,26.98556137084961
+sst,degC,peralihan2,Domain Arafura,2020,netral,27.952810287475586
+sst,degC,peralihan2,Domain Arafura,2021,dingin,28.56719398498535
+sst,degC,peralihan2,Domain Arafura,2022,dingin,29.02478790283203
+sst,degC,peralihan2,Domain Arafura,2023,hangat,27.338918685913086
+sst,degC,peralihan2,Domain Arafura,2024,netral,28.124792098999023
+sst,degC,peralihan2,Zona teraduk pasut,2015,hangat,26.608259201049805
+sst,degC,peralihan2,Zona teraduk pasut,2016,dingin,28.468814849853516
+sst,degC,peralihan2,Zona teraduk pasut,2017,netral,28.025699615478516
+sst,degC,peralihan2,Zona teraduk pasut,2018,netral,27.660383224487305
+sst,degC,peralihan2,Zona teraduk pasut,2019,hangat,26.858299255371094
+sst,degC,peralihan2,Zona teraduk pasut,2020,netral,27.813980102539062
+sst,degC,peralihan2,Zona teraduk pasut,2021,dingin,28.446367263793945
+sst,degC,peralihan2,Zona teraduk pasut,2022,dingin,28.90863609313965
+sst,degC,peralihan2,Zona teraduk pasut,2023,hangat,27.2247371673584
+sst,degC,peralihan2,Zona teraduk pasut,2024,netral,27.987173080444336
+sst,degC,peralihan2,Zona front pasut,2015,hangat,26.669628143310547
+sst,degC,peralihan2,Zona front pasut,2016,dingin,28.51119613647461
+sst,degC,peralihan2,Zona front pasut,2017,netral,28.067646026611328
+sst,degC,peralihan2,Zona front pasut,2018,netral,27.725040435791016
+sst,degC,peralihan2,Zona front pasut,2019,hangat,26.88677978515625
+sst,degC,peralihan2,Zona front pasut,2020,netral,27.874515533447266
+sst,degC,peralihan2,Zona front pasut,2021,dingin,28.53396224975586
+sst,degC,peralihan2,Zona front pasut,2022,dingin,28.97601890563965
+sst,degC,peralihan2,Zona front pasut,2023,hangat,27.270048141479492
+sst,degC,peralihan2,Zona front pasut,2024,netral,28.005016326904297
+sst,degC,peralihan2,Zona berlapis (paparan),2015,hangat,26.932432174682617
+sst,degC,peralihan2,Zona berlapis (paparan),2016,dingin,28.659469604492188
+sst,degC,peralihan2,Zona berlapis (paparan),2017,netral,28.20566749572754
+sst,degC,peralihan2,Zona berlapis (paparan),2018,netral,27.902984619140625
+sst,degC,peralihan2,Zona berlapis (paparan),2019,hangat,27.165489196777344
+sst,degC,peralihan2,Zona berlapis (paparan),2020,netral,28.130191802978516
+sst,degC,peralihan2,Zona berlapis (paparan),2021,dingin,28.692790985107422
+sst,degC,peralihan2,Zona berlapis (paparan),2022,dingin,29.18636131286621
+sst,degC,peralihan2,Zona berlapis (paparan),2023,hangat,27.495655059814453
+sst,degC,peralihan2,Zona berlapis (paparan),2024,netral,28.303016662597656
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,26.894113540649414
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,29.053539276123047
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,28.51543617248535
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,28.252178192138672
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,27.433303833007812
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,28.443958282470703
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,29.021486282348633
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,29.465957641601562
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,27.684106826782227
+sst,degC,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,28.80486488342285
+chl_log,log10(mg m-3),timur,Domain Arafura,2015,hangat,-0.09967319667339325
+chl_log,log10(mg m-3),timur,Domain Arafura,2016,dingin,-0.028191911056637764
+chl_log,log10(mg m-3),timur,Domain Arafura,2017,netral,-0.0657995343208313
+chl_log,log10(mg m-3),timur,Domain Arafura,2018,netral,-0.07664600014686584
+chl_log,log10(mg m-3),timur,Domain Arafura,2019,hangat,-0.04694154113531113
+chl_log,log10(mg m-3),timur,Domain Arafura,2020,netral,-0.048975713551044464
+chl_log,log10(mg m-3),timur,Domain Arafura,2021,dingin,-0.07053714990615845
+chl_log,log10(mg m-3),timur,Domain Arafura,2022,dingin,-0.07406771183013916
+chl_log,log10(mg m-3),timur,Domain Arafura,2023,hangat,-0.10997197031974792
+chl_log,log10(mg m-3),timur,Domain Arafura,2024,netral,-0.07760144770145416
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2015,hangat,-0.03753110393881798
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2016,dingin,0.04095350205898285
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2017,netral,0.03160770237445831
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2018,netral,0.029778512194752693
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2019,hangat,0.051687587052583694
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2020,netral,0.05897213891148567
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2021,dingin,0.0331588052213192
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2022,dingin,0.02877584844827652
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2023,hangat,0.01629061810672283
+chl_log,log10(mg m-3),timur,Zona teraduk pasut,2024,netral,0.013250664807856083
+chl_log,log10(mg m-3),timur,Zona front pasut,2015,hangat,-0.02456892654299736
+chl_log,log10(mg m-3),timur,Zona front pasut,2016,dingin,0.06132141128182411
+chl_log,log10(mg m-3),timur,Zona front pasut,2017,netral,-0.0038611728232353926
+chl_log,log10(mg m-3),timur,Zona front pasut,2018,netral,-0.01358722522854805
+chl_log,log10(mg m-3),timur,Zona front pasut,2019,hangat,0.009701350703835487
+chl_log,log10(mg m-3),timur,Zona front pasut,2020,netral,-0.00017255682905670255
+chl_log,log10(mg m-3),timur,Zona front pasut,2021,dingin,0.01045945007354021
+chl_log,log10(mg m-3),timur,Zona front pasut,2022,dingin,-0.01566139981150627
+chl_log,log10(mg m-3),timur,Zona front pasut,2023,hangat,-0.049232617020606995
+chl_log,log10(mg m-3),timur,Zona front pasut,2024,netral,-0.0030172017868608236
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2015,hangat,-0.2806382477283478
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2016,dingin,-0.18011607229709625
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2017,netral,-0.24436162412166595
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2018,netral,-0.29341810941696167
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2019,hangat,-0.2545388638973236
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2020,netral,-0.25230672955513
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2021,dingin,-0.26322680711746216
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2022,dingin,-0.2393859475851059
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2023,hangat,-0.3389023244380951
+chl_log,log10(mg m-3),timur,Zona berlapis (paparan),2024,netral,-0.2867865562438965
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2015,hangat,-0.2348334640264511
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2016,dingin,-0.38687869906425476
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2017,netral,-0.36456599831581116
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2018,netral,-0.3029831349849701
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2019,hangat,-0.22512830793857574
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2020,netral,-0.25575169920921326
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2021,dingin,-0.444315642118454
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2022,dingin,-0.43043574690818787
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2023,hangat,-0.39518824219703674
+chl_log,log10(mg m-3),timur,Tepi paparan/laut dalam (>200 m),2024,netral,-0.2906430661678314
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2015,hangat,-0.12559767067432404
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2016,dingin,-0.14424040913581848
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2017,netral,-0.22135090827941895
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2018,netral,-0.20134396851062775
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2019,hangat,-0.11912183463573456
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2020,netral,-0.15174761414527893
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2021,dingin,-0.166725292801857
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2022,dingin,-0.2377551645040512
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2023,hangat,-0.17605289816856384
+chl_log,log10(mg m-3),peralihan2,Domain Arafura,2024,netral,-0.16164614260196686
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2015,hangat,-0.013836835511028767
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2016,dingin,0.0247354693710804
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2017,netral,-0.0526711642742157
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2018,netral,-0.013047662563621998
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2019,hangat,0.07125815749168396
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2020,netral,0.012191344052553177
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2021,dingin,-0.005541748832911253
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2022,dingin,-0.014814692549407482
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2023,hangat,0.03693835809826851
+chl_log,log10(mg m-3),peralihan2,Zona teraduk pasut,2024,netral,0.0050145662389695644
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2015,hangat,-0.07465043663978577
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2016,dingin,-0.10322463512420654
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2017,netral,-0.17325402796268463
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2018,netral,-0.16586169600486755
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2019,hangat,-0.06925787031650543
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2020,netral,-0.11853989213705063
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2021,dingin,-0.14010174572467804
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2022,dingin,-0.2231971174478531
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2023,hangat,-0.14941781759262085
+chl_log,log10(mg m-3),peralihan2,Zona front pasut,2024,netral,-0.11533186584711075
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2015,hangat,-0.33689141273498535
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2016,dingin,-0.3787177801132202
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2017,netral,-0.4860779345035553
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2018,netral,-0.4808894991874695
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2019,hangat,-0.4358755052089691
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2020,netral,-0.38040921092033386
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2021,dingin,-0.3597885072231293
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2022,dingin,-0.5202543139457703
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2023,hangat,-0.4956863224506378
+chl_log,log10(mg m-3),peralihan2,Zona berlapis (paparan),2024,netral,-0.3871261477470398
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,-0.3409739136695862
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,-0.6005429029464722
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,-0.6070197224617004
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,-0.5840809345245361
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,-0.4428447484970093
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,-0.5539773106575012
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,-0.6459734439849854
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,-0.7286950945854187
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,-0.5098212361335754
+chl_log,log10(mg m-3),peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,-0.6533567309379578
+phi,J m-3,timur,Domain Arafura,2015,hangat,160.88413340755832
+phi,J m-3,timur,Domain Arafura,2016,dingin,162.45805907969603
+phi,J m-3,timur,Domain Arafura,2017,netral,161.9338381100701
+phi,J m-3,timur,Domain Arafura,2018,netral,155.5342981869042
+phi,J m-3,timur,Domain Arafura,2019,hangat,156.77718467275832
+phi,J m-3,timur,Domain Arafura,2020,netral,154.7344595078145
+phi,J m-3,timur,Domain Arafura,2021,dingin,153.7879597424491
+phi,J m-3,timur,Domain Arafura,2022,dingin,150.9337622071564
+phi,J m-3,timur,Domain Arafura,2023,hangat,159.14734206659404
+phi,J m-3,timur,Domain Arafura,2024,netral,158.84727010341152
+phi,J m-3,timur,Zona teraduk pasut,2015,hangat,27.032537192422396
+phi,J m-3,timur,Zona teraduk pasut,2016,dingin,23.84780546055788
+phi,J m-3,timur,Zona teraduk pasut,2017,netral,22.247887940456348
+phi,J m-3,timur,Zona teraduk pasut,2018,netral,21.957943975298637
+phi,J m-3,timur,Zona teraduk pasut,2019,hangat,23.833203254393418
+phi,J m-3,timur,Zona teraduk pasut,2020,netral,24.29274637785622
+phi,J m-3,timur,Zona teraduk pasut,2021,dingin,21.53227346399731
+phi,J m-3,timur,Zona teraduk pasut,2022,dingin,20.67764123403981
+phi,J m-3,timur,Zona teraduk pasut,2023,hangat,20.957075562491244
+phi,J m-3,timur,Zona teraduk pasut,2024,netral,22.3422919595398
+phi,J m-3,timur,Zona front pasut,2015,hangat,54.61435899263265
+phi,J m-3,timur,Zona front pasut,2016,dingin,47.29683077721032
+phi,J m-3,timur,Zona front pasut,2017,netral,42.285585423546216
+phi,J m-3,timur,Zona front pasut,2018,netral,41.32362192858627
+phi,J m-3,timur,Zona front pasut,2019,hangat,49.55016501873623
+phi,J m-3,timur,Zona front pasut,2020,netral,43.208762714074965
+phi,J m-3,timur,Zona front pasut,2021,dingin,40.95450148155635
+phi,J m-3,timur,Zona front pasut,2022,dingin,43.49664173525719
+phi,J m-3,timur,Zona front pasut,2023,hangat,43.44853351980658
+phi,J m-3,timur,Zona front pasut,2024,netral,43.305340087010116
+phi,J m-3,timur,Zona berlapis (paparan),2015,hangat,298.94691160225153
+phi,J m-3,timur,Zona berlapis (paparan),2016,dingin,285.07892918852207
+phi,J m-3,timur,Zona berlapis (paparan),2017,netral,284.6768590172169
+phi,J m-3,timur,Zona berlapis (paparan),2018,netral,274.07088934363117
+phi,J m-3,timur,Zona berlapis (paparan),2019,hangat,292.3912938214062
+phi,J m-3,timur,Zona berlapis (paparan),2020,netral,274.53879855062485
+phi,J m-3,timur,Zona berlapis (paparan),2021,dingin,262.3170398140726
+phi,J m-3,timur,Zona berlapis (paparan),2022,dingin,241.7391302956796
+phi,J m-3,timur,Zona berlapis (paparan),2023,hangat,288.1837131911004
+phi,J m-3,timur,Zona berlapis (paparan),2024,netral,286.1103122506076
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,901.6375512995772
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,1014.0732646611764
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2017,netral,1038.0987396736296
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2018,netral,989.6591790471457
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,904.1928053978605
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2020,netral,956.5503587801992
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,1005.4062788691988
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,1023.135649099568
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,991.3030909441349
+phi,J m-3,timur,Tepi paparan/laut dalam (>200 m),2024,netral,986.8226736853442
+phi,J m-3,peralihan2,Domain Arafura,2015,hangat,154.42731854875478
+phi,J m-3,peralihan2,Domain Arafura,2016,dingin,164.71258318498218
+phi,J m-3,peralihan2,Domain Arafura,2017,netral,160.98018359068016
+phi,J m-3,peralihan2,Domain Arafura,2018,netral,151.25107943862446
+phi,J m-3,peralihan2,Domain Arafura,2019,hangat,148.76028825243733
+phi,J m-3,peralihan2,Domain Arafura,2020,netral,149.9298424464733
+phi,J m-3,peralihan2,Domain Arafura,2021,dingin,150.1522930117474
+phi,J m-3,peralihan2,Domain Arafura,2022,dingin,148.86302630812662
+phi,J m-3,peralihan2,Domain Arafura,2023,hangat,147.52672580158938
+phi,J m-3,peralihan2,Domain Arafura,2024,netral,156.74818199766074
+phi,J m-3,peralihan2,Zona teraduk pasut,2015,hangat,33.36629897043112
+phi,J m-3,peralihan2,Zona teraduk pasut,2016,dingin,30.8666198834191
+phi,J m-3,peralihan2,Zona teraduk pasut,2017,netral,26.91018300439151
+phi,J m-3,peralihan2,Zona teraduk pasut,2018,netral,24.888096344786653
+phi,J m-3,peralihan2,Zona teraduk pasut,2019,hangat,27.197209954362716
+phi,J m-3,peralihan2,Zona teraduk pasut,2020,netral,25.246289719741053
+phi,J m-3,peralihan2,Zona teraduk pasut,2021,dingin,23.1777765188502
+phi,J m-3,peralihan2,Zona teraduk pasut,2022,dingin,26.15914847103733
+phi,J m-3,peralihan2,Zona teraduk pasut,2023,hangat,23.902648919608993
+phi,J m-3,peralihan2,Zona teraduk pasut,2024,netral,25.076936012955553
+phi,J m-3,peralihan2,Zona front pasut,2015,hangat,57.63205421292134
+phi,J m-3,peralihan2,Zona front pasut,2016,dingin,55.90392719057179
+phi,J m-3,peralihan2,Zona front pasut,2017,netral,51.27575529715043
+phi,J m-3,peralihan2,Zona front pasut,2018,netral,44.37419171664928
+phi,J m-3,peralihan2,Zona front pasut,2019,hangat,45.215069703010805
+phi,J m-3,peralihan2,Zona front pasut,2020,netral,43.641572170132804
+phi,J m-3,peralihan2,Zona front pasut,2021,dingin,41.78730706903012
+phi,J m-3,peralihan2,Zona front pasut,2022,dingin,49.357274810988805
+phi,J m-3,peralihan2,Zona front pasut,2023,hangat,39.09465729397984
+phi,J m-3,peralihan2,Zona front pasut,2024,netral,42.390724465974394
+phi,J m-3,peralihan2,Zona berlapis (paparan),2015,hangat,262.57802756806444
+phi,J m-3,peralihan2,Zona berlapis (paparan),2016,dingin,255.074746438157
+phi,J m-3,peralihan2,Zona berlapis (paparan),2017,netral,241.66400062047873
+phi,J m-3,peralihan2,Zona berlapis (paparan),2018,netral,231.87487536551842
+phi,J m-3,peralihan2,Zona berlapis (paparan),2019,hangat,239.49582884767418
+phi,J m-3,peralihan2,Zona berlapis (paparan),2020,netral,226.55031770310444
+phi,J m-3,peralihan2,Zona berlapis (paparan),2021,dingin,226.73624021817164
+phi,J m-3,peralihan2,Zona berlapis (paparan),2022,dingin,228.79815128102663
+phi,J m-3,peralihan2,Zona berlapis (paparan),2023,hangat,249.6752281538003
+phi,J m-3,peralihan2,Zona berlapis (paparan),2024,netral,233.84108044337214
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,880.035488706711
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,1063.8547102071252
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,1094.8506984846056
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,1032.635031665058
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,959.3248477643539
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,1031.988058001383
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,1053.2472965301363
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,981.2836895403852
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,954.7590793038827
+phi,J m-3,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,1109.111653721418
+sla,cm,timur,Domain Arafura,2015,hangat,-17.23455810546875
+sla,cm,timur,Domain Arafura,2016,dingin,-2.535015344619751
+sla,cm,timur,Domain Arafura,2017,netral,-4.110834121704102
+sla,cm,timur,Domain Arafura,2018,netral,-4.660543918609619
+sla,cm,timur,Domain Arafura,2019,hangat,-13.263995170593262
+sla,cm,timur,Domain Arafura,2020,netral,-3.5521278381347656
+sla,cm,timur,Domain Arafura,2021,dingin,2.029069185256958
+sla,cm,timur,Domain Arafura,2022,dingin,8.820342063903809
+sla,cm,timur,Domain Arafura,2023,hangat,-5.111230850219727
+sla,cm,timur,Domain Arafura,2024,netral,-2.511300563812256
+sla,cm,timur,Zona teraduk pasut,2015,hangat,-20.061983108520508
+sla,cm,timur,Zona teraduk pasut,2016,dingin,-4.438725471496582
+sla,cm,timur,Zona teraduk pasut,2017,netral,-6.761774063110352
+sla,cm,timur,Zona teraduk pasut,2018,netral,-7.3916473388671875
+sla,cm,timur,Zona teraduk pasut,2019,hangat,-15.796961784362793
+sla,cm,timur,Zona teraduk pasut,2020,netral,-6.439280033111572
+sla,cm,timur,Zona teraduk pasut,2021,dingin,0.35533973574638367
+sla,cm,timur,Zona teraduk pasut,2022,dingin,7.075859546661377
+sla,cm,timur,Zona teraduk pasut,2023,hangat,-8.224778175354004
+sla,cm,timur,Zona teraduk pasut,2024,netral,-5.448073387145996
+sla,cm,timur,Zona front pasut,2015,hangat,-17.63608741760254
+sla,cm,timur,Zona front pasut,2016,dingin,-2.5802905559539795
+sla,cm,timur,Zona front pasut,2017,netral,-4.429328918457031
+sla,cm,timur,Zona front pasut,2018,netral,-4.904596328735352
+sla,cm,timur,Zona front pasut,2019,hangat,-14.025348663330078
+sla,cm,timur,Zona front pasut,2020,netral,-3.7837562561035156
+sla,cm,timur,Zona front pasut,2021,dingin,2.029184341430664
+sla,cm,timur,Zona front pasut,2022,dingin,8.517888069152832
+sla,cm,timur,Zona front pasut,2023,hangat,-5.534001350402832
+sla,cm,timur,Zona front pasut,2024,netral,-2.537067174911499
+sla,cm,timur,Zona berlapis (paparan),2015,hangat,-13.531390190124512
+sla,cm,timur,Zona berlapis (paparan),2016,dingin,-0.39322590827941895
+sla,cm,timur,Zona berlapis (paparan),2017,netral,-0.741439700126648
+sla,cm,timur,Zona berlapis (paparan),2018,netral,-1.4353492259979248
+sla,cm,timur,Zona berlapis (paparan),2019,hangat,-9.772467613220215
+sla,cm,timur,Zona berlapis (paparan),2020,netral,-0.188973531126976
+sla,cm,timur,Zona berlapis (paparan),2021,dingin,3.7961626052856445
+sla,cm,timur,Zona berlapis (paparan),2022,dingin,10.91760540008545
+sla,cm,timur,Zona berlapis (paparan),2023,hangat,-1.0270963907241821
+sla,cm,timur,Zona berlapis (paparan),2024,netral,0.9243461489677429
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2015,hangat,-12.164685249328613
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2016,dingin,1.0627764463424683
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2017,netral,0.8014395236968994
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2018,netral,0.819836437702179
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2019,hangat,-7.506762981414795
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2020,netral,2.216698169708252
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2021,dingin,5.384737491607666
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2022,dingin,12.886892318725586
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2023,hangat,0.5057698488235474
+sla,cm,timur,Tepi paparan/laut dalam (>200 m),2024,netral,2.454925775527954
+sla,cm,peralihan2,Domain Arafura,2015,hangat,-13.784783363342285
+sla,cm,peralihan2,Domain Arafura,2016,dingin,7.5823445320129395
+sla,cm,peralihan2,Domain Arafura,2017,netral,5.578830718994141
+sla,cm,peralihan2,Domain Arafura,2018,netral,-1.1110637187957764
+sla,cm,peralihan2,Domain Arafura,2019,hangat,-6.762866020202637
+sla,cm,peralihan2,Domain Arafura,2020,netral,6.533189296722412
+sla,cm,peralihan2,Domain Arafura,2021,dingin,11.767053604125977
+sla,cm,peralihan2,Domain Arafura,2022,dingin,18.465715408325195
+sla,cm,peralihan2,Domain Arafura,2023,hangat,-5.935438632965088
+sla,cm,peralihan2,Domain Arafura,2024,netral,6.548263072967529
+sla,cm,peralihan2,Zona teraduk pasut,2015,hangat,-15.30411148071289
+sla,cm,peralihan2,Zona teraduk pasut,2016,dingin,7.190004825592041
+sla,cm,peralihan2,Zona teraduk pasut,2017,netral,4.924382209777832
+sla,cm,peralihan2,Zona teraduk pasut,2018,netral,-2.288607120513916
+sla,cm,peralihan2,Zona teraduk pasut,2019,hangat,-8.0370454788208
+sla,cm,peralihan2,Zona teraduk pasut,2020,netral,5.475090980529785
+sla,cm,peralihan2,Zona teraduk pasut,2021,dingin,11.018377304077148
+sla,cm,peralihan2,Zona teraduk pasut,2022,dingin,18.172964096069336
+sla,cm,peralihan2,Zona teraduk pasut,2023,hangat,-7.804551124572754
+sla,cm,peralihan2,Zona teraduk pasut,2024,netral,5.343901634216309
+sla,cm,peralihan2,Zona front pasut,2015,hangat,-13.480714797973633
+sla,cm,peralihan2,Zona front pasut,2016,dingin,7.984248161315918
+sla,cm,peralihan2,Zona front pasut,2017,netral,5.687285423278809
+sla,cm,peralihan2,Zona front pasut,2018,netral,-1.0783404111862183
+sla,cm,peralihan2,Zona front pasut,2019,hangat,-6.869917869567871
+sla,cm,peralihan2,Zona front pasut,2020,netral,6.42683744430542
+sla,cm,peralihan2,Zona front pasut,2021,dingin,11.936210632324219
+sla,cm,peralihan2,Zona front pasut,2022,dingin,18.746726989746094
+sla,cm,peralihan2,Zona front pasut,2023,hangat,-6.132817268371582
+sla,cm,peralihan2,Zona front pasut,2024,netral,6.9896745681762695
+sla,cm,peralihan2,Zona berlapis (paparan),2015,hangat,-12.175032615661621
+sla,cm,peralihan2,Zona berlapis (paparan),2016,dingin,7.3830246925354
+sla,cm,peralihan2,Zona berlapis (paparan),2017,netral,6.0627593994140625
+sla,cm,peralihan2,Zona berlapis (paparan),2018,netral,0.08366077393293381
+sla,cm,peralihan2,Zona berlapis (paparan),2019,hangat,-5.319352626800537
+sla,cm,peralihan2,Zona berlapis (paparan),2020,netral,7.52820348739624
+sla,cm,peralihan2,Zona berlapis (paparan),2021,dingin,12.26402473449707
+sla,cm,peralihan2,Zona berlapis (paparan),2022,dingin,18.568849563598633
+sla,cm,peralihan2,Zona berlapis (paparan),2023,hangat,-3.441807270050049
+sla,cm,peralihan2,Zona berlapis (paparan),2024,netral,7.609373569488525
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2015,hangat,-11.9898042678833
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2016,dingin,8.542671203613281
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2017,netral,7.042511463165283
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2018,netral,1.4239509105682373
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2019,hangat,-3.932806968688965
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2020,netral,9.458221435546875
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2021,dingin,13.49587345123291
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2022,dingin,18.445674896240234
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2023,hangat,-2.9539120197296143
+sla,cm,peralihan2,Tepi paparan/laut dalam (>200 m),2024,netral,7.7730231285095215

@@ -1,0 +1,1801 @@
+date,region,variable,value,unit
+2015-01-01,Domain Arafura,sst,29.378426,degC
+2015-02-01,Domain Arafura,sst,28.928917,degC
+2015-03-01,Domain Arafura,sst,28.893173,degC
+2015-04-01,Domain Arafura,sst,29.437845,degC
+2015-05-01,Domain Arafura,sst,28.424072,degC
+2015-06-01,Domain Arafura,sst,27.178343,degC
+2015-07-01,Domain Arafura,sst,25.965181,degC
+2015-08-01,Domain Arafura,sst,25.289183,degC
+2015-09-01,Domain Arafura,sst,25.778847,degC
+2015-10-01,Domain Arafura,sst,25.911438,degC
+2015-11-01,Domain Arafura,sst,28.498276,degC
+2015-12-01,Domain Arafura,sst,29.245962,degC
+2016-01-01,Domain Arafura,sst,29.614557,degC
+2016-02-01,Domain Arafura,sst,29.701557,degC
+2016-03-01,Domain Arafura,sst,30.166307,degC
+2016-04-01,Domain Arafura,sst,29.875319,degC
+2016-05-01,Domain Arafura,sst,29.564564,degC
+2016-06-01,Domain Arafura,sst,28.491932,degC
+2016-07-01,Domain Arafura,sst,26.91519,degC
+2016-08-01,Domain Arafura,sst,26.539114,degC
+2016-09-01,Domain Arafura,sst,27.665918,degC
+2016-10-01,Domain Arafura,sst,28.413942,degC
+2016-11-01,Domain Arafura,sst,29.591097,degC
+2016-12-01,Domain Arafura,sst,30.067175,degC
+2017-01-01,Domain Arafura,sst,29.54618,degC
+2017-02-01,Domain Arafura,sst,29.296268,degC
+2017-03-01,Domain Arafura,sst,29.426594,degC
+2017-04-01,Domain Arafura,sst,29.182562,degC
+2017-05-01,Domain Arafura,sst,28.728294,degC
+2017-06-01,Domain Arafura,sst,27.472042,degC
+2017-07-01,Domain Arafura,sst,26.654366,degC
+2017-08-01,Domain Arafura,sst,26.359991,degC
+2017-09-01,Domain Arafura,sst,26.584555,degC
+2017-10-01,Domain Arafura,sst,28.353527,degC
+2017-11-01,Domain Arafura,sst,29.397747,degC
+2017-12-01,Domain Arafura,sst,30.288975,degC
+2018-01-01,Domain Arafura,sst,29.969378,degC
+2018-02-01,Domain Arafura,sst,29.481237,degC
+2018-03-01,Domain Arafura,sst,29.371614,degC
+2018-04-01,Domain Arafura,sst,29.513466,degC
+2018-05-01,Domain Arafura,sst,28.49748,degC
+2018-06-01,Domain Arafura,sst,27.103745,degC
+2018-07-01,Domain Arafura,sst,26.204847,degC
+2018-08-01,Domain Arafura,sst,26.202147,degC
+2018-09-01,Domain Arafura,sst,26.514822,degC
+2018-10-01,Domain Arafura,sst,27.586586,degC
+2018-11-01,Domain Arafura,sst,29.234226,degC
+2018-12-01,Domain Arafura,sst,29.976126,degC
+2019-01-01,Domain Arafura,sst,29.338942,degC
+2019-02-01,Domain Arafura,sst,29.1778,degC
+2019-03-01,Domain Arafura,sst,29.466543,degC
+2019-04-01,Domain Arafura,sst,29.32672,degC
+2019-05-01,Domain Arafura,sst,28.761232,degC
+2019-06-01,Domain Arafura,sst,27.00904,degC
+2019-07-01,Domain Arafura,sst,25.819897,degC
+2019-08-01,Domain Arafura,sst,25.38215,degC
+2019-09-01,Domain Arafura,sst,25.40425,degC
+2019-10-01,Domain Arafura,sst,26.905897,degC
+2019-11-01,Domain Arafura,sst,28.646538,degC
+2019-12-01,Domain Arafura,sst,30.184883,degC
+2020-01-01,Domain Arafura,sst,29.942429,degC
+2020-02-01,Domain Arafura,sst,29.648476,degC
+2020-03-01,Domain Arafura,sst,29.815626,degC
+2020-04-01,Domain Arafura,sst,29.878328,degC
+2020-05-01,Domain Arafura,sst,28.732428,degC
+2020-06-01,Domain Arafura,sst,27.41861,degC
+2020-07-01,Domain Arafura,sst,26.424763,degC
+2020-08-01,Domain Arafura,sst,26.403002,degC
+2020-09-01,Domain Arafura,sst,26.669594,degC
+2020-10-01,Domain Arafura,sst,27.841042,degC
+2020-11-01,Domain Arafura,sst,29.347794,degC
+2020-12-01,Domain Arafura,sst,29.873335,degC
+2021-01-01,Domain Arafura,sst,29.541569,degC
+2021-02-01,Domain Arafura,sst,28.951508,degC
+2021-03-01,Domain Arafura,sst,29.518581,degC
+2021-04-01,Domain Arafura,sst,29.740911,degC
+2021-05-01,Domain Arafura,sst,28.811855,degC
+2021-06-01,Domain Arafura,sst,27.77826,degC
+2021-07-01,Domain Arafura,sst,27.250929,degC
+2021-08-01,Domain Arafura,sst,26.98631,degC
+2021-09-01,Domain Arafura,sst,27.079054,degC
+2021-10-01,Domain Arafura,sst,28.790611,degC
+2021-11-01,Domain Arafura,sst,29.831917,degC
+2021-12-01,Domain Arafura,sst,30.233297,degC
+2022-01-01,Domain Arafura,sst,29.379974,degC
+2022-02-01,Domain Arafura,sst,29.684103,degC
+2022-03-01,Domain Arafura,sst,29.87528,degC
+2022-04-01,Domain Arafura,sst,29.917171,degC
+2022-05-01,Domain Arafura,sst,29.522123,degC
+2022-06-01,Domain Arafura,sst,28.561472,degC
+2022-07-01,Domain Arafura,sst,26.983107,degC
+2022-08-01,Domain Arafura,sst,26.697489,degC
+2022-09-01,Domain Arafura,sst,27.644108,degC
+2022-10-01,Domain Arafura,sst,29.200796,degC
+2022-11-01,Domain Arafura,sst,30.22946,degC
+2022-12-01,Domain Arafura,sst,29.909294,degC
+2023-01-01,Domain Arafura,sst,29.148151,degC
+2023-02-01,Domain Arafura,sst,28.922934,degC
+2023-03-01,Domain Arafura,sst,29.443485,degC
+2023-04-01,Domain Arafura,sst,29.629719,degC
+2023-05-01,Domain Arafura,sst,28.67807,degC
+2023-06-01,Domain Arafura,sst,27.701122,degC
+2023-07-01,Domain Arafura,sst,26.87436,degC
+2023-08-01,Domain Arafura,sst,26.081846,degC
+2023-09-01,Domain Arafura,sst,26.052162,degC
+2023-10-01,Domain Arafura,sst,27.261084,degC
+2023-11-01,Domain Arafura,sst,28.703505,degC
+2023-12-01,Domain Arafura,sst,29.751389,degC
+2024-01-01,Domain Arafura,sst,29.88295,degC
+2024-02-01,Domain Arafura,sst,29.53966,degC
+2024-03-01,Domain Arafura,sst,29.86745,degC
+2024-04-01,Domain Arafura,sst,29.716612,degC
+2024-05-01,Domain Arafura,sst,28.67475,degC
+2024-06-01,Domain Arafura,sst,27.349073,degC
+2024-07-01,Domain Arafura,sst,26.273443,degC
+2024-08-01,Domain Arafura,sst,26.143675,degC
+2024-09-01,Domain Arafura,sst,27.030941,degC
+2024-10-01,Domain Arafura,sst,28.117138,degC
+2024-11-01,Domain Arafura,sst,29.226292,degC
+2024-12-01,Domain Arafura,sst,29.694016,degC
+2015-01-01,Zona teraduk pasut,sst,29.390123,degC
+2015-02-01,Zona teraduk pasut,sst,29.042246,degC
+2015-03-01,Zona teraduk pasut,sst,28.938774,degC
+2015-04-01,Zona teraduk pasut,sst,29.443586,degC
+2015-05-01,Zona teraduk pasut,sst,28.438292,degC
+2015-06-01,Zona teraduk pasut,sst,27.218575,degC
+2015-07-01,Zona teraduk pasut,sst,25.940294,degC
+2015-08-01,Zona teraduk pasut,sst,25.334192,degC
+2015-09-01,Zona teraduk pasut,sst,25.724384,degC
+2015-10-01,Zona teraduk pasut,sst,25.76411,degC
+2015-11-01,Zona teraduk pasut,sst,28.336283,degC
+2015-12-01,Zona teraduk pasut,sst,29.145704,degC
+2016-01-01,Zona teraduk pasut,sst,29.66487,degC
+2016-02-01,Zona teraduk pasut,sst,29.740507,degC
+2016-03-01,Zona teraduk pasut,sst,30.246342,degC
+2016-04-01,Zona teraduk pasut,sst,29.924088,degC
+2016-05-01,Zona teraduk pasut,sst,29.518185,degC
+2016-06-01,Zona teraduk pasut,sst,28.478926,degC
+2016-07-01,Zona teraduk pasut,sst,26.867908,degC
+2016-08-01,Zona teraduk pasut,sst,26.604647,degC
+2016-09-01,Zona teraduk pasut,sst,27.650986,degC
+2016-10-01,Zona teraduk pasut,sst,28.295042,degC
+2016-11-01,Zona teraduk pasut,sst,29.460417,degC
+2016-12-01,Zona teraduk pasut,sst,29.94441,degC
+2017-01-01,Zona teraduk pasut,sst,29.687683,degC
+2017-02-01,Zona teraduk pasut,sst,29.407667,degC
+2017-03-01,Zona teraduk pasut,sst,29.592258,degC
+2017-04-01,Zona teraduk pasut,sst,29.340626,degC
+2017-05-01,Zona teraduk pasut,sst,28.7873,degC
+2017-06-01,Zona teraduk pasut,sst,27.476015,degC
+2017-07-01,Zona teraduk pasut,sst,26.561842,degC
+2017-08-01,Zona teraduk pasut,sst,26.334166,degC
+2017-09-01,Zona teraduk pasut,sst,26.546343,degC
+2017-10-01,Zona teraduk pasut,sst,28.28189,degC
+2017-11-01,Zona teraduk pasut,sst,29.248865,degC
+2017-12-01,Zona teraduk pasut,sst,30.09627,degC
+2018-01-01,Zona teraduk pasut,sst,29.971725,degC
+2018-02-01,Zona teraduk pasut,sst,29.67081,degC
+2018-03-01,Zona teraduk pasut,sst,29.42883,degC
+2018-04-01,Zona teraduk pasut,sst,29.483618,degC
+2018-05-01,Zona teraduk pasut,sst,28.553698,degC
+2018-06-01,Zona teraduk pasut,sst,27.069767,degC
+2018-07-01,Zona teraduk pasut,sst,26.155523,degC
+2018-08-01,Zona teraduk pasut,sst,26.182861,degC
+2018-09-01,Zona teraduk pasut,sst,26.468794,degC
+2018-10-01,Zona teraduk pasut,sst,27.43163,degC
+2018-11-01,Zona teraduk pasut,sst,29.08072,degC
+2018-12-01,Zona teraduk pasut,sst,29.9574,degC
+2019-01-01,Zona teraduk pasut,sst,29.391607,degC
+2019-02-01,Zona teraduk pasut,sst,29.27515,degC
+2019-03-01,Zona teraduk pasut,sst,29.405655,degC
+2019-04-01,Zona teraduk pasut,sst,29.30276,degC
+2019-05-01,Zona teraduk pasut,sst,28.78747,degC
+2019-06-01,Zona teraduk pasut,sst,27.036095,degC
+2019-07-01,Zona teraduk pasut,sst,25.796925,degC
+2019-08-01,Zona teraduk pasut,sst,25.419037,degC
+2019-09-01,Zona teraduk pasut,sst,25.422523,degC
+2019-10-01,Zona teraduk pasut,sst,26.827517,degC
+2019-11-01,Zona teraduk pasut,sst,28.324858,degC
+2019-12-01,Zona teraduk pasut,sst,29.850163,degC
+2020-01-01,Zona teraduk pasut,sst,29.928753,degC
+2020-02-01,Zona teraduk pasut,sst,29.752934,degC
+2020-03-01,Zona teraduk pasut,sst,29.868158,degC
+2020-04-01,Zona teraduk pasut,sst,29.887754,degC
+2020-05-01,Zona teraduk pasut,sst,28.755245,degC
+2020-06-01,Zona teraduk pasut,sst,27.417221,degC
+2020-07-01,Zona teraduk pasut,sst,26.365227,degC
+2020-08-01,Zona teraduk pasut,sst,26.448698,degC
+2020-09-01,Zona teraduk pasut,sst,26.639376,degC
+2020-10-01,Zona teraduk pasut,sst,27.679895,degC
+2020-11-01,Zona teraduk pasut,sst,29.122673,degC
+2020-12-01,Zona teraduk pasut,sst,29.745344,degC
+2021-01-01,Zona teraduk pasut,sst,29.546736,degC
+2021-02-01,Zona teraduk pasut,sst,29.05861,degC
+2021-03-01,Zona teraduk pasut,sst,29.6032,degC
+2021-04-01,Zona teraduk pasut,sst,29.754648,degC
+2021-05-01,Zona teraduk pasut,sst,28.853048,degC
+2021-06-01,Zona teraduk pasut,sst,27.752598,degC
+2021-07-01,Zona teraduk pasut,sst,27.226326,degC
+2021-08-01,Zona teraduk pasut,sst,26.937302,degC
+2021-09-01,Zona teraduk pasut,sst,27.074646,degC
+2021-10-01,Zona teraduk pasut,sst,28.67271,degC
+2021-11-01,Zona teraduk pasut,sst,29.591745,degC
+2021-12-01,Zona teraduk pasut,sst,30.008055,degC
+2022-01-01,Zona teraduk pasut,sst,29.36263,degC
+2022-02-01,Zona teraduk pasut,sst,29.621195,degC
+2022-03-01,Zona teraduk pasut,sst,29.814045,degC
+2022-04-01,Zona teraduk pasut,sst,29.86544,degC
+2022-05-01,Zona teraduk pasut,sst,29.508078,degC
+2022-06-01,Zona teraduk pasut,sst,28.517881,degC
+2022-07-01,Zona teraduk pasut,sst,27.128824,degC
+2022-08-01,Zona teraduk pasut,sst,26.76687,degC
+2022-09-01,Zona teraduk pasut,sst,27.70514,degC
+2022-10-01,Zona teraduk pasut,sst,29.00417,degC
+2022-11-01,Zona teraduk pasut,sst,30.016605,degC
+2022-12-01,Zona teraduk pasut,sst,29.777618,degC
+2023-01-01,Zona teraduk pasut,sst,29.152311,degC
+2023-02-01,Zona teraduk pasut,sst,28.91261,degC
+2023-03-01,Zona teraduk pasut,sst,29.45095,degC
+2023-04-01,Zona teraduk pasut,sst,29.702238,degC
+2023-05-01,Zona teraduk pasut,sst,28.734268,degC
+2023-06-01,Zona teraduk pasut,sst,27.75747,degC
+2023-07-01,Zona teraduk pasut,sst,26.879763,degC
+2023-08-01,Zona teraduk pasut,sst,26.115915,degC
+2023-09-01,Zona teraduk pasut,sst,26.058525,degC
+2023-10-01,Zona teraduk pasut,sst,27.182688,degC
+2023-11-01,Zona teraduk pasut,sst,28.432999,degC
+2023-12-01,Zona teraduk pasut,sst,29.51375,degC
+2024-01-01,Zona teraduk pasut,sst,29.904081,degC
+2024-02-01,Zona teraduk pasut,sst,29.618937,degC
+2024-03-01,Zona teraduk pasut,sst,29.810612,degC
+2024-04-01,Zona teraduk pasut,sst,29.75537,degC
+2024-05-01,Zona teraduk pasut,sst,28.637442,degC
+2024-06-01,Zona teraduk pasut,sst,27.290762,degC
+2024-07-01,Zona teraduk pasut,sst,26.209152,degC
+2024-08-01,Zona teraduk pasut,sst,26.203081,degC
+2024-09-01,Zona teraduk pasut,sst,26.996948,degC
+2024-10-01,Zona teraduk pasut,sst,27.948803,degC
+2024-11-01,Zona teraduk pasut,sst,29.015768,degC
+2024-12-01,Zona teraduk pasut,sst,29.549826,degC
+2015-01-01,Zona front pasut,sst,29.346064,degC
+2015-02-01,Zona front pasut,sst,28.901869,degC
+2015-03-01,Zona front pasut,sst,28.844604,degC
+2015-04-01,Zona front pasut,sst,29.434393,degC
+2015-05-01,Zona front pasut,sst,28.412458,degC
+2015-06-01,Zona front pasut,sst,27.114061,degC
+2015-07-01,Zona front pasut,sst,25.86213,degC
+2015-08-01,Zona front pasut,sst,25.203808,degC
+2015-09-01,Zona front pasut,sst,25.720568,degC
+2015-10-01,Zona front pasut,sst,25.823135,degC
+2015-11-01,Zona front pasut,sst,28.465178,degC
+2015-12-01,Zona front pasut,sst,29.192854,degC
+2016-01-01,Zona front pasut,sst,29.548296,degC
+2016-02-01,Zona front pasut,sst,29.72608,degC
+2016-03-01,Zona front pasut,sst,30.225239,degC
+2016-04-01,Zona front pasut,sst,29.854015,degC
+2016-05-01,Zona front pasut,sst,29.560566,degC
+2016-06-01,Zona front pasut,sst,28.453785,degC
+2016-07-01,Zona front pasut,sst,26.879503,degC
+2016-08-01,Zona front pasut,sst,26.495155,degC
+2016-09-01,Zona front pasut,sst,27.650377,degC
+2016-10-01,Zona front pasut,sst,28.36291,degC
+2016-11-01,Zona front pasut,sst,29.520296,degC
+2016-12-01,Zona front pasut,sst,30.07702,degC
+2017-01-01,Zona front pasut,sst,29.521086,degC
+2017-02-01,Zona front pasut,sst,29.317942,degC
+2017-03-01,Zona front pasut,sst,29.451042,degC
+2017-04-01,Zona front pasut,sst,29.171127,degC
+2017-05-01,Zona front pasut,sst,28.72686,degC
+2017-06-01,Zona front pasut,sst,27.483032,degC
+2017-07-01,Zona front pasut,sst,26.661251,degC
+2017-08-01,Zona front pasut,sst,26.330053,degC
+2017-09-01,Zona front pasut,sst,26.509714,degC
+2017-10-01,Zona front pasut,sst,28.338768,degC
+2017-11-01,Zona front pasut,sst,29.354458,degC
+2017-12-01,Zona front pasut,sst,30.349922,degC
+2018-01-01,Zona front pasut,sst,30.014479,degC
+2018-02-01,Zona front pasut,sst,29.460922,degC
+2018-03-01,Zona front pasut,sst,29.368952,degC
+2018-04-01,Zona front pasut,sst,29.470905,degC
+2018-05-01,Zona front pasut,sst,28.447206,degC
+2018-06-01,Zona front pasut,sst,27.06954,degC
+2018-07-01,Zona front pasut,sst,26.186691,degC
+2018-08-01,Zona front pasut,sst,26.136007,degC
+2018-09-01,Zona front pasut,sst,26.4451,degC
+2018-10-01,Zona front pasut,sst,27.532303,degC
+2018-11-01,Zona front pasut,sst,29.197712,degC
+2018-12-01,Zona front pasut,sst,29.937094,degC
+2019-01-01,Zona front pasut,sst,29.372818,degC
+2019-02-01,Zona front pasut,sst,29.181992,degC
+2019-03-01,Zona front pasut,sst,29.523815,degC
+2019-04-01,Zona front pasut,sst,29.309685,degC
+2019-05-01,Zona front pasut,sst,28.760117,degC
+2019-06-01,Zona front pasut,sst,27.004433,degC
+2019-07-01,Zona front pasut,sst,25.737288,degC
+2019-08-01,Zona front pasut,sst,25.26695,degC
+2019-09-01,Zona front pasut,sst,25.27928,degC
+2019-10-01,Zona front pasut,sst,26.840979,degC
+2019-11-01,Zona front pasut,sst,28.54008,degC
+2019-12-01,Zona front pasut,sst,30.15762,degC
+2020-01-01,Zona front pasut,sst,29.901146,degC
+2020-02-01,Zona front pasut,sst,29.629763,degC
+2020-03-01,Zona front pasut,sst,29.795523,degC
+2020-04-01,Zona front pasut,sst,29.883701,degC
+2020-05-01,Zona front pasut,sst,28.73764,degC
+2020-06-01,Zona front pasut,sst,27.362648,degC
+2020-07-01,Zona front pasut,sst,26.409672,degC
+2020-08-01,Zona front pasut,sst,26.329473,degC
+2020-09-01,Zona front pasut,sst,26.605043,degC
+2020-10-01,Zona front pasut,sst,27.782606,degC
+2020-11-01,Zona front pasut,sst,29.235891,degC
+2020-12-01,Zona front pasut,sst,29.845074,degC
+2021-01-01,Zona front pasut,sst,29.46792,degC
+2021-02-01,Zona front pasut,sst,28.901417,degC
+2021-03-01,Zona front pasut,sst,29.50404,degC
+2021-04-01,Zona front pasut,sst,29.757792,degC
+2021-05-01,Zona front pasut,sst,28.802214,degC
+2021-06-01,Zona front pasut,sst,27.786053,degC
+2021-07-01,Zona front pasut,sst,27.230925,degC
+2021-08-01,Zona front pasut,sst,26.964506,degC
+2021-09-01,Zona front pasut,sst,27.027384,degC
+2021-10-01,Zona front pasut,sst,28.750996,degC
+2021-11-01,Zona front pasut,sst,29.8235,degC
+2021-12-01,Zona front pasut,sst,30.30167,degC
+2022-01-01,Zona front pasut,sst,29.419493,degC
+2022-02-01,Zona front pasut,sst,29.73072,degC
+2022-03-01,Zona front pasut,sst,29.958187,degC
+2022-04-01,Zona front pasut,sst,29.934464,degC
+2022-05-01,Zona front pasut,sst,29.488922,degC
+2022-06-01,Zona front pasut,sst,28.554646,degC
+2022-07-01,Zona front pasut,sst,26.988888,degC
+2022-08-01,Zona front pasut,sst,26.687717,degC
+2022-09-01,Zona front pasut,sst,27.580944,degC
+2022-10-01,Zona front pasut,sst,29.166555,degC
+2022-11-01,Zona front pasut,sst,30.180563,degC
+2022-12-01,Zona front pasut,sst,29.905506,degC
+2023-01-01,Zona front pasut,sst,29.076178,degC
+2023-02-01,Zona front pasut,sst,28.971973,degC
+2023-03-01,Zona front pasut,sst,29.42836,degC
+2023-04-01,Zona front pasut,sst,29.65027,degC
+2023-05-01,Zona front pasut,sst,28.691837,degC
+2023-06-01,Zona front pasut,sst,27.729637,degC
+2023-07-01,Zona front pasut,sst,26.807907,degC
+2023-08-01,Zona front pasut,sst,26.026882,degC
+2023-09-01,Zona front pasut,sst,25.987682,degC
+2023-10-01,Zona front pasut,sst,27.190472,degC
+2023-11-01,Zona front pasut,sst,28.631987,degC
+2023-12-01,Zona front pasut,sst,29.742615,degC
+2024-01-01,Zona front pasut,sst,29.813005,degC
+2024-02-01,Zona front pasut,sst,29.533445,degC
+2024-03-01,Zona front pasut,sst,29.90774,degC
+2024-04-01,Zona front pasut,sst,29.697466,degC
+2024-05-01,Zona front pasut,sst,28.696508,degC
+2024-06-01,Zona front pasut,sst,27.319485,degC
+2024-07-01,Zona front pasut,sst,26.190147,degC
+2024-08-01,Zona front pasut,sst,26.048702,degC
+2024-09-01,Zona front pasut,sst,26.927156,degC
+2024-10-01,Zona front pasut,sst,27.985962,degC
+2024-11-01,Zona front pasut,sst,29.101921,degC
+2024-12-01,Zona front pasut,sst,29.702126,degC
+2015-01-01,Zona berlapis (paparan),sst,29.38674,degC
+2015-02-01,Zona berlapis (paparan),sst,28.81976,degC
+2015-03-01,Zona berlapis (paparan),sst,28.857708,degC
+2015-04-01,Zona berlapis (paparan),sst,29.366816,degC
+2015-05-01,Zona berlapis (paparan),sst,28.36846,degC
+2015-06-01,Zona berlapis (paparan),sst,27.220047,degC
+2015-07-01,Zona berlapis (paparan),sst,26.139004,degC
+2015-08-01,Zona berlapis (paparan),sst,25.400652,degC
+2015-09-01,Zona berlapis (paparan),sst,25.91068,degC
+2015-10-01,Zona berlapis (paparan),sst,26.166384,degC
+2015-11-01,Zona berlapis (paparan),sst,28.72023,degC
+2015-12-01,Zona berlapis (paparan),sst,29.402617,degC
+2016-01-01,Zona berlapis (paparan),sst,29.631617,degC
+2016-02-01,Zona berlapis (paparan),sst,29.672434,degC
+2016-03-01,Zona berlapis (paparan),sst,30.086973,degC
+2016-04-01,Zona berlapis (paparan),sst,29.858538,degC
+2016-05-01,Zona berlapis (paparan),sst,29.586386,degC
+2016-06-01,Zona berlapis (paparan),sst,28.596596,degC
+2016-07-01,Zona berlapis (paparan),sst,27.020863,degC
+2016-08-01,Zona berlapis (paparan),sst,26.479675,degC
+2016-09-01,Zona berlapis (paparan),sst,27.650404,degC
+2016-10-01,Zona berlapis (paparan),sst,28.545267,degC
+2016-11-01,Zona berlapis (paparan),sst,29.782734,degC
+2016-12-01,Zona berlapis (paparan),sst,30.24155,degC
+2017-01-01,Zona berlapis (paparan),sst,29.390547,degC
+2017-02-01,Zona berlapis (paparan),sst,29.105099,degC
+2017-03-01,Zona berlapis (paparan),sst,29.198229,degC
+2017-04-01,Zona berlapis (paparan),sst,28.936422,degC
+2017-05-01,Zona berlapis (paparan),sst,28.543335,degC
+2017-06-01,Zona berlapis (paparan),sst,27.408384,degC
+2017-07-01,Zona berlapis (paparan),sst,26.707207,degC
+2017-08-01,Zona berlapis (paparan),sst,26.397774,degC
+2017-09-01,Zona berlapis (paparan),sst,26.701431,degC
+2017-10-01,Zona berlapis (paparan),sst,28.349382,degC
+2017-11-01,Zona berlapis (paparan),sst,29.566189,degC
+2017-12-01,Zona berlapis (paparan),sst,30.600283,degC
+2018-01-01,Zona berlapis (paparan),sst,29.995485,degC
+2018-02-01,Zona berlapis (paparan),sst,29.234356,degC
+2018-03-01,Zona berlapis (paparan),sst,29.31476,degC
+2018-04-01,Zona berlapis (paparan),sst,29.600351,degC
+2018-05-01,Zona berlapis (paparan),sst,28.393295,degC
+2018-06-01,Zona berlapis (paparan),sst,27.15903,degC
+2018-07-01,Zona berlapis (paparan),sst,26.244062,degC
+2018-08-01,Zona berlapis (paparan),sst,26.237158,degC
+2018-09-01,Zona berlapis (paparan),sst,26.578804,degC
+2018-10-01,Zona berlapis (paparan),sst,27.749708,degC
+2018-11-01,Zona berlapis (paparan),sst,29.380445,degC
+2018-12-01,Zona berlapis (paparan),sst,30.086893,degC
+2019-01-01,Zona berlapis (paparan),sst,29.254663,degC
+2019-02-01,Zona berlapis (paparan),sst,29.05619,degC
+2019-03-01,Zona berlapis (paparan),sst,29.55887,degC
+2019-04-01,Zona berlapis (paparan),sst,29.34694,degC
+2019-05-01,Zona berlapis (paparan),sst,28.672173,degC
+2019-06-01,Zona berlapis (paparan),sst,26.96734,degC
+2019-07-01,Zona berlapis (paparan),sst,25.947193,degC
+2019-08-01,Zona berlapis (paparan),sst,25.462543,degC
+2019-09-01,Zona berlapis (paparan),sst,25.472084,degC
+2019-10-01,Zona berlapis (paparan),sst,26.923033,degC
+2019-11-01,Zona berlapis (paparan),sst,29.101355,degC
+2019-12-01,Zona berlapis (paparan),sst,30.694662,degC
+2020-01-01,Zona berlapis (paparan),sst,30.025494,degC
+2020-02-01,Zona berlapis (paparan),sst,29.521223,degC
+2020-03-01,Zona berlapis (paparan),sst,29.76502,degC
+2020-04-01,Zona berlapis (paparan),sst,29.879604,degC
+2020-05-01,Zona berlapis (paparan),sst,28.618654,degC
+2020-06-01,Zona berlapis (paparan),sst,27.476917,degC
+2020-07-01,Zona berlapis (paparan),sst,26.517677,degC
+2020-08-01,Zona berlapis (paparan),sst,26.375837,degC
+2020-09-01,Zona berlapis (paparan),sst,26.698887,degC
+2020-10-01,Zona berlapis (paparan),sst,27.976032,degC
+2020-11-01,Zona berlapis (paparan),sst,29.715652,degC
+2020-12-01,Zona berlapis (paparan),sst,30.118698,degC
+2021-01-01,Zona berlapis (paparan),sst,29.56781,degC
+2021-02-01,Zona berlapis (paparan),sst,28.797815,degC
+2021-03-01,Zona berlapis (paparan),sst,29.424263,degC
+2021-04-01,Zona berlapis (paparan),sst,29.663544,degC
+2021-05-01,Zona berlapis (paparan),sst,28.704805,degC
+2021-06-01,Zona berlapis (paparan),sst,27.7774,degC
+2021-07-01,Zona berlapis (paparan),sst,27.21306,degC
+2021-08-01,Zona berlapis (paparan),sst,26.999277,degC
+2021-09-01,Zona berlapis (paparan),sst,27.009626,degC
+2021-10-01,Zona berlapis (paparan),sst,28.911392,degC
+2021-11-01,Zona berlapis (paparan),sst,30.15735,degC
+2021-12-01,Zona berlapis (paparan),sst,30.594461,degC
+2022-01-01,Zona berlapis (paparan),sst,29.360968,degC
+2022-02-01,Zona berlapis (paparan),sst,29.745232,degC
+2022-03-01,Zona berlapis (paparan),sst,29.898542,degC
+2022-04-01,Zona berlapis (paparan),sst,30.042711,degC
+2022-05-01,Zona berlapis (paparan),sst,29.543505,degC
+2022-06-01,Zona berlapis (paparan),sst,28.545362,degC
+2022-07-01,Zona berlapis (paparan),sst,26.683651,degC
+2022-08-01,Zona berlapis (paparan),sst,26.557705,degC
+2022-09-01,Zona berlapis (paparan),sst,27.503124,degC
+2022-10-01,Zona berlapis (paparan),sst,29.435865,degC
+2022-11-01,Zona berlapis (paparan),sst,30.620092,degC
+2022-12-01,Zona berlapis (paparan),sst,30.195368,degC
+2023-01-01,Zona berlapis (paparan),sst,29.170092,degC
+2023-02-01,Zona berlapis (paparan),sst,28.837961,degC
+2023-03-01,Zona berlapis (paparan),sst,29.437336,degC
+2023-04-01,Zona berlapis (paparan),sst,29.520388,degC
+2023-05-01,Zona berlapis (paparan),sst,28.505972,degC
+2023-06-01,Zona berlapis (paparan),sst,27.571184,degC
+2023-07-01,Zona berlapis (paparan),sst,26.889269,degC
+2023-08-01,Zona berlapis (paparan),sst,26.083462,degC
+2023-09-01,Zona berlapis (paparan),sst,26.126247,degC
+2023-10-01,Zona berlapis (paparan),sst,27.369781,degC
+2023-11-01,Zona berlapis (paparan),sst,28.990942,degC
+2023-12-01,Zona berlapis (paparan),sst,30.082195,degC
+2024-01-01,Zona berlapis (paparan),sst,29.949171,degC
+2024-02-01,Zona berlapis (paparan),sst,29.42436,degC
+2024-03-01,Zona berlapis (paparan),sst,29.924067,degC
+2024-04-01,Zona berlapis (paparan),sst,29.650711,degC
+2024-05-01,Zona berlapis (paparan),sst,28.622728,degC
+2024-06-01,Zona berlapis (paparan),sst,27.469109,degC
+2024-07-01,Zona berlapis (paparan),sst,26.45122,degC
+2024-08-01,Zona berlapis (paparan),sst,26.153687,degC
+2024-09-01,Zona berlapis (paparan),sst,27.062279,degC
+2024-10-01,Zona berlapis (paparan),sst,28.350723,degC
+2024-11-01,Zona berlapis (paparan),sst,29.496056,degC
+2024-12-01,Zona berlapis (paparan),sst,29.903194,degC
+2015-01-01,Tepi paparan/laut dalam (>200 m),sst,29.470606,degC
+2015-02-01,Tepi paparan/laut dalam (>200 m),sst,28.785059,degC
+2015-03-01,Tepi paparan/laut dalam (>200 m),sst,28.965744,degC
+2015-04-01,Tepi paparan/laut dalam (>200 m),sst,29.699078,degC
+2015-05-01,Tepi paparan/laut dalam (>200 m),sst,28.602219,degC
+2015-06-01,Tepi paparan/laut dalam (>200 m),sst,27.135872,degC
+2015-07-01,Tepi paparan/laut dalam (>200 m),sst,25.989113,degC
+2015-08-01,Tepi paparan/laut dalam (>200 m),sst,25.007736,degC
+2015-09-01,Tepi paparan/laut dalam (>200 m),sst,25.79544,degC
+2015-10-01,Tepi paparan/laut dalam (>200 m),sst,26.092482,degC
+2015-11-01,Tepi paparan/laut dalam (>200 m),sst,28.794416,degC
+2015-12-01,Tepi paparan/laut dalam (>200 m),sst,29.50996,degC
+2016-01-01,Tepi paparan/laut dalam (>200 m),sst,29.68191,degC
+2016-02-01,Tepi paparan/laut dalam (>200 m),sst,29.584143,degC
+2016-03-01,Tepi paparan/laut dalam (>200 m),sst,29.92653,degC
+2016-04-01,Tepi paparan/laut dalam (>200 m),sst,29.90041,degC
+2016-05-01,Tepi paparan/laut dalam (>200 m),sst,29.9346,degC
+2016-06-01,Tepi paparan/laut dalam (>200 m),sst,28.585234,degC
+2016-07-01,Tepi paparan/laut dalam (>200 m),sst,27.115545,degC
+2016-08-01,Tepi paparan/laut dalam (>200 m),sst,26.66951,degC
+2016-09-01,Tepi paparan/laut dalam (>200 m),sst,28.020845,degC
+2016-10-01,Tepi paparan/laut dalam (>200 m),sst,28.991062,degC
+2016-11-01,Tepi paparan/laut dalam (>200 m),sst,30.148708,degC
+2016-12-01,Tepi paparan/laut dalam (>200 m),sst,30.247467,degC
+2017-01-01,Tepi paparan/laut dalam (>200 m),sst,29.47063,degC
+2017-02-01,Tepi paparan/laut dalam (>200 m),sst,29.260277,degC
+2017-03-01,Tepi paparan/laut dalam (>200 m),sst,29.236277,degC
+2017-04-01,Tepi paparan/laut dalam (>200 m),sst,29.16948,degC
+2017-05-01,Tepi paparan/laut dalam (>200 m),sst,29.029493,degC
+2017-06-01,Tepi paparan/laut dalam (>200 m),sst,27.650284,degC
+2017-07-01,Tepi paparan/laut dalam (>200 m),sst,27.021147,degC
+2017-08-01,Tepi paparan/laut dalam (>200 m),sst,26.536854,degC
+2017-09-01,Tepi paparan/laut dalam (>200 m),sst,26.74656,degC
+2017-10-01,Tepi paparan/laut dalam (>200 m),sst,28.892572,degC
+2017-11-01,Tepi paparan/laut dalam (>200 m),sst,29.90718,degC
+2017-12-01,Tepi paparan/laut dalam (>200 m),sst,30.172617,degC
+2018-01-01,Tepi paparan/laut dalam (>200 m),sst,29.809622,degC
+2018-02-01,Tepi paparan/laut dalam (>200 m),sst,29.428507,degC
+2018-03-01,Tepi paparan/laut dalam (>200 m),sst,29.317099,degC
+2018-04-01,Tepi paparan/laut dalam (>200 m),sst,29.636202,degC
+2018-05-01,Tepi paparan/laut dalam (>200 m),sst,28.782814,degC
+2018-06-01,Tepi paparan/laut dalam (>200 m),sst,27.266207,degC
+2018-07-01,Tepi paparan/laut dalam (>200 m),sst,26.42289,degC
+2018-08-01,Tepi paparan/laut dalam (>200 m),sst,26.470736,degC
+2018-09-01,Tepi paparan/laut dalam (>200 m),sst,26.831917,degC
+2018-10-01,Tepi paparan/laut dalam (>200 m),sst,28.127647,degC
+2018-11-01,Tepi paparan/laut dalam (>200 m),sst,29.796974,degC
+2018-12-01,Tepi paparan/laut dalam (>200 m),sst,29.97117,degC
+2019-01-01,Tepi paparan/laut dalam (>200 m),sst,29.212427,degC
+2019-02-01,Tepi paparan/laut dalam (>200 m),sst,29.057787,degC
+2019-03-01,Tepi paparan/laut dalam (>200 m),sst,29.313402,degC
+2019-04-01,Tepi paparan/laut dalam (>200 m),sst,29.47414,degC
+2019-05-01,Tepi paparan/laut dalam (>200 m),sst,28.939632,degC
+2019-06-01,Tepi paparan/laut dalam (>200 m),sst,26.999912,degC
+2019-07-01,Tepi paparan/laut dalam (>200 m),sst,25.870743,degC
+2019-08-01,Tepi paparan/laut dalam (>200 m),sst,25.364775,degC
+2019-09-01,Tepi paparan/laut dalam (>200 m),sst,25.53291,degC
+2019-10-01,Tepi paparan/laut dalam (>200 m),sst,27.44173,degC
+2019-11-01,Tepi paparan/laut dalam (>200 m),sst,29.325283,degC
+2019-12-01,Tepi paparan/laut dalam (>200 m),sst,30.503382,degC
+2020-01-01,Tepi paparan/laut dalam (>200 m),sst,29.977955,degC
+2020-02-01,Tepi paparan/laut dalam (>200 m),sst,29.612549,degC
+2020-03-01,Tepi paparan/laut dalam (>200 m),sst,29.870733,degC
+2020-04-01,Tepi paparan/laut dalam (>200 m),sst,29.83273,degC
+2020-05-01,Tepi paparan/laut dalam (>200 m),sst,28.960064,degC
+2020-06-01,Tepi paparan/laut dalam (>200 m),sst,27.494877,degC
+2020-07-01,Tepi paparan/laut dalam (>200 m),sst,26.511864,degC
+2020-08-01,Tepi paparan/laut dalam (>200 m),sst,26.535727,degC
+2020-09-01,Tepi paparan/laut dalam (>200 m),sst,26.981192,degC
+2020-10-01,Tepi paparan/laut dalam (>200 m),sst,28.487814,degC
+2020-11-01,Tepi paparan/laut dalam (>200 m),sst,29.862877,degC
+2020-12-01,Tepi paparan/laut dalam (>200 m),sst,29.91688,degC
+2021-01-01,Tepi paparan/laut dalam (>200 m),sst,29.825333,degC
+2021-02-01,Tepi paparan/laut dalam (>200 m),sst,29.092875,degC
+2021-03-01,Tepi paparan/laut dalam (>200 m),sst,29.46344,degC
+2021-04-01,Tepi paparan/laut dalam (>200 m),sst,29.855305,degC
+2021-05-01,Tepi paparan/laut dalam (>200 m),sst,29.006298,degC
+2021-06-01,Tepi paparan/laut dalam (>200 m),sst,27.949587,degC
+2021-07-01,Tepi paparan/laut dalam (>200 m),sst,27.666473,degC
+2021-08-01,Tepi paparan/laut dalam (>200 m),sst,27.319397,degC
+2021-09-01,Tepi paparan/laut dalam (>200 m),sst,27.558062,degC
+2021-10-01,Tepi paparan/laut dalam (>200 m),sst,29.302074,degC
+2021-11-01,Tepi paparan/laut dalam (>200 m),sst,30.204329,degC
+2021-12-01,Tepi paparan/laut dalam (>200 m),sst,30.059805,degC
+2022-01-01,Tepi paparan/laut dalam (>200 m),sst,29.378645,degC
+2022-02-01,Tepi paparan/laut dalam (>200 m),sst,29.66441,degC
+2022-03-01,Tepi paparan/laut dalam (>200 m),sst,29.818766,degC
+2022-04-01,Tepi paparan/laut dalam (>200 m),sst,29.804438,degC
+2022-05-01,Tepi paparan/laut dalam (>200 m),sst,29.74709,degC
+2022-06-01,Tepi paparan/laut dalam (>200 m),sst,29.010532,degC
+2022-07-01,Tepi paparan/laut dalam (>200 m),sst,27.23797,degC
+2022-08-01,Tepi paparan/laut dalam (>200 m),sst,26.904135,degC
+2022-09-01,Tepi paparan/laut dalam (>200 m),sst,28.11291,degC
+2022-10-01,Tepi paparan/laut dalam (>200 m),sst,29.818329,degC
+2022-11-01,Tepi paparan/laut dalam (>200 m),sst,30.46663,degC
+2022-12-01,Tepi paparan/laut dalam (>200 m),sst,29.778494,degC
+2023-01-01,Tepi paparan/laut dalam (>200 m),sst,29.376127,degC
+2023-02-01,Tepi paparan/laut dalam (>200 m),sst,29.017467,degC
+2023-03-01,Tepi paparan/laut dalam (>200 m),sst,29.503014,degC
+2023-04-01,Tepi paparan/laut dalam (>200 m),sst,29.526287,degC
+2023-05-01,Tepi paparan/laut dalam (>200 m),sst,28.909674,degC
+2023-06-01,Tepi paparan/laut dalam (>200 m),sst,27.743912,degC
+2023-07-01,Tepi paparan/laut dalam (>200 m),sst,27.132328,degC
+2023-08-01,Tepi paparan/laut dalam (>200 m),sst,26.126232,degC
+2023-09-01,Tepi paparan/laut dalam (>200 m),sst,26.021692,degC
+2023-10-01,Tepi paparan/laut dalam (>200 m),sst,27.55972,degC
+2023-11-01,Tepi paparan/laut dalam (>200 m),sst,29.470911,degC
+2023-12-01,Tepi paparan/laut dalam (>200 m),sst,30.003456,degC
+2024-01-01,Tepi paparan/laut dalam (>200 m),sst,29.907888,degC
+2024-02-01,Tepi paparan/laut dalam (>200 m),sst,29.53754,degC
+2024-03-01,Tepi paparan/laut dalam (>200 m),sst,29.896763,degC
+2024-04-01,Tepi paparan/laut dalam (>200 m),sst,29.846338,degC
+2024-05-01,Tepi paparan/laut dalam (>200 m),sst,28.976295,degC
+2024-06-01,Tepi paparan/laut dalam (>200 m),sst,27.442513,degC
+2024-07-01,Tepi paparan/laut dalam (>200 m),sst,26.445494,degC
+2024-08-01,Tepi paparan/laut dalam (>200 m),sst,26.214067,degC
+2024-09-01,Tepi paparan/laut dalam (>200 m),sst,27.546864,degC
+2024-10-01,Tepi paparan/laut dalam (>200 m),sst,28.842865,degC
+2024-11-01,Tepi paparan/laut dalam (>200 m),sst,30.02487,degC
+2024-12-01,Tepi paparan/laut dalam (>200 m),sst,29.768826,degC
+2015-01-01,Domain Arafura,sst_anom,-0.19583108,degC
+2015-02-01,Domain Arafura,sst_anom,-0.40432888,degC
+2015-03-01,Domain Arafura,sst_anom,-0.6912925,degC
+2015-04-01,Domain Arafura,sst_anom,-0.18401794,degC
+2015-05-01,Domain Arafura,sst_anom,-0.41541433,degC
+2015-06-01,Domain Arafura,sst_anom,-0.42802343,degC
+2015-07-01,Domain Arafura,sst_anom,-0.57142866,degC
+2015-08-01,Domain Arafura,sst_anom,-0.9193072,degC
+2015-09-01,Domain Arafura,sst_anom,-0.8635769,degC
+2015-10-01,Domain Arafura,sst_anom,-1.9267678,degC
+2015-11-01,Domain Arafura,sst_anom,-0.77240837,degC
+2015-12-01,Domain Arafura,sst_anom,-0.67648184,degC
+2016-01-01,Domain Arafura,sst_anom,0.04030264,degC
+2016-02-01,Domain Arafura,sst_anom,0.36830935,degC
+2016-03-01,Domain Arafura,sst_anom,0.581842,degC
+2016-04-01,Domain Arafura,sst_anom,0.25345322,degC
+2016-05-01,Domain Arafura,sst_anom,0.7250765,degC
+2016-06-01,Domain Arafura,sst_anom,0.88556933,degC
+2016-07-01,Domain Arafura,sst_anom,0.37858155,degC
+2016-08-01,Domain Arafura,sst_anom,0.33062446,degC
+2016-09-01,Domain Arafura,sst_anom,1.0234927,degC
+2016-10-01,Domain Arafura,sst_anom,0.57573795,degC
+2016-11-01,Domain Arafura,sst_anom,0.32041186,degC
+2016-12-01,Domain Arafura,sst_anom,0.14472957,degC
+2017-01-01,Domain Arafura,sst_anom,-0.028076628,degC
+2017-02-01,Domain Arafura,sst_anom,-0.03697701,degC
+2017-03-01,Domain Arafura,sst_anom,-0.15787105,degC
+2017-04-01,Domain Arafura,sst_anom,-0.43930474,degC
+2017-05-01,Domain Arafura,sst_anom,-0.11119167,degC
+2017-06-01,Domain Arafura,sst_anom,-0.13431883,degC
+2017-07-01,Domain Arafura,sst_anom,0.11775947,degC
+2017-08-01,Domain Arafura,sst_anom,0.15149942,degC
+2017-09-01,Domain Arafura,sst_anom,-0.057869233,degC
+2017-10-01,Domain Arafura,sst_anom,0.5153192,degC
+2017-11-01,Domain Arafura,sst_anom,0.1270629,degC
+2017-12-01,Domain Arafura,sst_anom,0.36652932,degC
+2018-01-01,Domain Arafura,sst_anom,0.395121,degC
+2018-02-01,Domain Arafura,sst_anom,0.14799356,degC
+2018-03-01,Domain Arafura,sst_anom,-0.21285401,degC
+2018-04-01,Domain Arafura,sst_anom,-0.10840159,degC
+2018-05-01,Domain Arafura,sst_anom,-0.34200424,degC
+2018-06-01,Domain Arafura,sst_anom,-0.5026191,degC
+2018-07-01,Domain Arafura,sst_anom,-0.33176023,degC
+2018-08-01,Domain Arafura,sst_anom,-0.0063443747,degC
+2018-09-01,Domain Arafura,sst_anom,-0.12760364,degC
+2018-10-01,Domain Arafura,sst_anom,-0.25161985,degC
+2018-11-01,Domain Arafura,sst_anom,-0.036458597,degC
+2018-12-01,Domain Arafura,sst_anom,0.053680122,degC
+2019-01-01,Domain Arafura,sst_anom,-0.23531435,degC
+2019-02-01,Domain Arafura,sst_anom,-0.1554472,degC
+2019-03-01,Domain Arafura,sst_anom,-0.11792222,degC
+2019-04-01,Domain Arafura,sst_anom,-0.2951462,degC
+2019-05-01,Domain Arafura,sst_anom,-0.078253634,degC
+2019-06-01,Domain Arafura,sst_anom,-0.5973219,degC
+2019-07-01,Domain Arafura,sst_anom,-0.7167106,degC
+2019-08-01,Domain Arafura,sst_anom,-0.8263423,degC
+2019-09-01,Domain Arafura,sst_anom,-1.2381771,degC
+2019-10-01,Domain Arafura,sst_anom,-0.9323106,degC
+2019-11-01,Domain Arafura,sst_anom,-0.62414736,degC
+2019-12-01,Domain Arafura,sst_anom,0.26243654,degC
+2020-01-01,Domain Arafura,sst_anom,0.36817336,degC
+2020-02-01,Domain Arafura,sst_anom,0.31522864,degC
+2020-03-01,Domain Arafura,sst_anom,0.23116142,degC
+2020-04-01,Domain Arafura,sst_anom,0.25646323,degC
+2020-05-01,Domain Arafura,sst_anom,-0.10705927,degC
+2020-06-01,Domain Arafura,sst_anom,-0.18775597,degC
+2020-07-01,Domain Arafura,sst_anom,-0.1118463,degC
+2020-08-01,Domain Arafura,sst_anom,0.19451173,degC
+2020-09-01,Domain Arafura,sst_anom,0.027169293,degC
+2020-10-01,Domain Arafura,sst_anom,0.0028353755,degC
+2020-11-01,Domain Arafura,sst_anom,0.077108756,degC
+2020-12-01,Domain Arafura,sst_anom,-0.049109004,degC
+2021-01-01,Domain Arafura,sst_anom,-0.03268609,degC
+2021-02-01,Domain Arafura,sst_anom,-0.38173708,degC
+2021-03-01,Domain Arafura,sst_anom,-0.065884866,degC
+2021-04-01,Domain Arafura,sst_anom,0.11904608,degC
+2021-05-01,Domain Arafura,sst_anom,-0.027631804,degC
+2021-06-01,Domain Arafura,sst_anom,0.17189352,degC
+2021-07-01,Domain Arafura,sst_anom,0.71432024,degC
+2021-08-01,Domain Arafura,sst_anom,0.7778208,degC
+2021-09-01,Domain Arafura,sst_anom,0.43662733,degC
+2021-10-01,Domain Arafura,sst_anom,0.9524067,degC
+2021-11-01,Domain Arafura,sst_anom,0.56123316,degC
+2021-12-01,Domain Arafura,sst_anom,0.3108524,degC
+2022-01-01,Domain Arafura,sst_anom,-0.19428116,degC
+2022-02-01,Domain Arafura,sst_anom,0.3508574,degC
+2022-03-01,Domain Arafura,sst_anom,0.29081756,degC
+2022-04-01,Domain Arafura,sst_anom,0.29530796,degC
+2022-05-01,Domain Arafura,sst_anom,0.68263537,degC
+2022-06-01,Domain Arafura,sst_anom,0.9551082,degC
+2022-07-01,Domain Arafura,sst_anom,0.44649836,degC
+2022-08-01,Domain Arafura,sst_anom,0.4889989,degC
+2022-09-01,Domain Arafura,sst_anom,1.001682,degC
+2022-10-01,Domain Arafura,sst_anom,1.3625908,degC
+2022-11-01,Domain Arafura,sst_anom,0.9587723,degC
+2022-12-01,Domain Arafura,sst_anom,-0.0131512955,degC
+2023-01-01,Domain Arafura,sst_anom,-0.4261041,degC
+2023-02-01,Domain Arafura,sst_anom,-0.41031307,degC
+2023-03-01,Domain Arafura,sst_anom,-0.14098024,degC
+2023-04-01,Domain Arafura,sst_anom,0.0078533655,degC
+2023-05-01,Domain Arafura,sst_anom,-0.16141899,degC
+2023-06-01,Domain Arafura,sst_anom,0.094757475,degC
+2023-07-01,Domain Arafura,sst_anom,0.33775124,degC
+2023-08-01,Domain Arafura,sst_anom,-0.1266459,degC
+2023-09-01,Domain Arafura,sst_anom,-0.59026086,degC
+2023-10-01,Domain Arafura,sst_anom,-0.5771219,degC
+2023-11-01,Domain Arafura,sst_anom,-0.5671801,degC
+2023-12-01,Domain Arafura,sst_anom,-0.17105667,degC
+2024-01-01,Domain Arafura,sst_anom,0.30869636,degC
+2024-02-01,Domain Arafura,sst_anom,0.2064144,degC
+2024-03-01,Domain Arafura,sst_anom,0.28298405,degC
+2024-04-01,Domain Arafura,sst_anom,0.094746366,degC
+2024-05-01,Domain Arafura,sst_anom,-0.16473834,degC
+2024-06-01,Domain Arafura,sst_anom,-0.25728926,degC
+2024-07-01,Domain Arafura,sst_anom,-0.2631647,degC
+2024-08-01,Domain Arafura,sst_anom,-0.064815596,degC
+2024-09-01,Domain Arafura,sst_anom,0.38851637,degC
+2024-10-01,Domain Arafura,sst_anom,0.2789301,degC
+2024-11-01,Domain Arafura,sst_anom,-0.04439442,degC
+2024-12-01,Domain Arafura,sst_anom,-0.22842924,degC
+2015-01-01,Zona teraduk pasut,sst_anom,-0.20992906,degC
+2015-02-01,Zona teraduk pasut,sst_anom,-0.36782002,degC
+2015-03-01,Zona teraduk pasut,sst_anom,-0.6771075,degC
+2015-04-01,Zona teraduk pasut,sst_anom,-0.20242535,degC
+2015-05-01,Zona teraduk pasut,sst_anom,-0.4190103,degC
+2015-06-01,Zona teraduk pasut,sst_anom,-0.38295645,degC
+2015-07-01,Zona teraduk pasut,sst_anom,-0.572882,degC
+2015-08-01,Zona teraduk pasut,sst_anom,-0.90048456,degC
+2015-09-01,Zona teraduk pasut,sst_anom,-0.904382,degC
+2015-10-01,Zona teraduk pasut,sst_anom,-1.9447342,degC
+2015-11-01,Zona teraduk pasut,sst_anom,-0.72680974,degC
+2015-12-01,Zona teraduk pasut,sst_anom,-0.61314905,degC
+2016-01-01,Zona teraduk pasut,sst_anom,0.064817384,degC
+2016-02-01,Zona teraduk pasut,sst_anom,0.33044064,degC
+2016-03-01,Zona teraduk pasut,sst_anom,0.6304574,degC
+2016-04-01,Zona teraduk pasut,sst_anom,0.27807322,degC
+2016-05-01,Zona teraduk pasut,sst_anom,0.66088206,degC
+2016-06-01,Zona teraduk pasut,sst_anom,0.8773952,degC
+2016-07-01,Zona teraduk pasut,sst_anom,0.3547307,degC
+2016-08-01,Zona teraduk pasut,sst_anom,0.36997205,degC
+2016-09-01,Zona teraduk pasut,sst_anom,1.0222198,degC
+2016-10-01,Zona teraduk pasut,sst_anom,0.58619606,degC
+2016-11-01,Zona teraduk pasut,sst_anom,0.39732125,degC
+2016-12-01,Zona teraduk pasut,sst_anom,0.18555728,degC
+2017-01-01,Zona teraduk pasut,sst_anom,0.08763105,degC
+2017-02-01,Zona teraduk pasut,sst_anom,-0.0023991633,degC
+2017-03-01,Zona teraduk pasut,sst_anom,-0.023622742,degC
+2017-04-01,Zona teraduk pasut,sst_anom,-0.3053854,degC
+2017-05-01,Zona teraduk pasut,sst_anom,-0.07000231,degC
+2017-06-01,Zona teraduk pasut,sst_anom,-0.12551524,degC
+2017-07-01,Zona teraduk pasut,sst_anom,0.048660923,degC
+2017-08-01,Zona teraduk pasut,sst_anom,0.099488616,degC
+2017-09-01,Zona teraduk pasut,sst_anom,-0.08242456,degC
+2017-10-01,Zona teraduk pasut,sst_anom,0.5730447,degC
+2017-11-01,Zona teraduk pasut,sst_anom,0.18576962,degC
+2017-12-01,Zona teraduk pasut,sst_anom,0.33741495,degC
+2018-01-01,Zona teraduk pasut,sst_anom,0.37167093,degC
+2018-02-01,Zona teraduk pasut,sst_anom,0.26074162,degC
+2018-03-01,Zona teraduk pasut,sst_anom,-0.18705371,degC
+2018-04-01,Zona teraduk pasut,sst_anom,-0.16239506,degC
+2018-05-01,Zona teraduk pasut,sst_anom,-0.30360547,degC
+2018-06-01,Zona teraduk pasut,sst_anom,-0.5317641,degC
+2018-07-01,Zona teraduk pasut,sst_anom,-0.35765535,degC
+2018-08-01,Zona teraduk pasut,sst_anom,-0.051815886,degC
+2018-09-01,Zona teraduk pasut,sst_anom,-0.15997149,degC
+2018-10-01,Zona teraduk pasut,sst_anom,-0.27721623,degC
+2018-11-01,Zona teraduk pasut,sst_anom,0.017628057,degC
+2018-12-01,Zona teraduk pasut,sst_anom,0.19854535,degC
+2019-01-01,Zona teraduk pasut,sst_anom,-0.20844394,degC
+2019-02-01,Zona teraduk pasut,sst_anom,-0.13491717,degC
+2019-03-01,Zona teraduk pasut,sst_anom,-0.21022914,degC
+2019-04-01,Zona teraduk pasut,sst_anom,-0.34325358,degC
+2019-05-01,Zona teraduk pasut,sst_anom,-0.069831476,degC
+2019-06-01,Zona teraduk pasut,sst_anom,-0.5654371,degC
+2019-07-01,Zona teraduk pasut,sst_anom,-0.7162548,degC
+2019-08-01,Zona teraduk pasut,sst_anom,-0.81564295,degC
+2019-09-01,Zona teraduk pasut,sst_anom,-1.2062428,degC
+2019-10-01,Zona teraduk pasut,sst_anom,-0.8813285,degC
+2019-11-01,Zona teraduk pasut,sst_anom,-0.7382345,degC
+2019-12-01,Zona teraduk pasut,sst_anom,0.09130928,degC
+2020-01-01,Zona teraduk pasut,sst_anom,0.32869965,degC
+2020-02-01,Zona teraduk pasut,sst_anom,0.34286773,degC
+2020-03-01,Zona teraduk pasut,sst_anom,0.252275,degC
+2020-04-01,Zona teraduk pasut,sst_anom,0.24174255,degC
+2020-05-01,Zona teraduk pasut,sst_anom,-0.10205779,degC
+2020-06-01,Zona teraduk pasut,sst_anom,-0.18430926,degC
+2020-07-01,Zona teraduk pasut,sst_anom,-0.14795242,degC
+2020-08-01,Zona teraduk pasut,sst_anom,0.2140214,degC
+2020-09-01,Zona teraduk pasut,sst_anom,0.010606681,degC
+2020-10-01,Zona teraduk pasut,sst_anom,-0.028950343,degC
+2020-11-01,Zona teraduk pasut,sst_anom,0.059581917,degC
+2020-12-01,Zona teraduk pasut,sst_anom,-0.013509722,degC
+2021-01-01,Zona teraduk pasut,sst_anom,-0.053317275,degC
+2021-02-01,Zona teraduk pasut,sst_anom,-0.35145682,degC
+2021-03-01,Zona teraduk pasut,sst_anom,-0.012682202,degC
+2021-04-01,Zona teraduk pasut,sst_anom,0.108635195,degC
+2021-05-01,Zona teraduk pasut,sst_anom,-0.0042558247,degC
+2021-06-01,Zona teraduk pasut,sst_anom,0.15106827,degC
+2021-07-01,Zona teraduk pasut,sst_anom,0.7131467,degC
+2021-08-01,Zona teraduk pasut,sst_anom,0.7026259,degC
+2021-09-01,Zona teraduk pasut,sst_anom,0.44588104,degC
+2021-10-01,Zona teraduk pasut,sst_anom,0.9638637,degC
+2021-11-01,Zona teraduk pasut,sst_anom,0.52865255,degC
+2021-12-01,Zona teraduk pasut,sst_anom,0.24920213,degC
+2022-01-01,Zona teraduk pasut,sst_anom,-0.23741917,degC
+2022-02-01,Zona teraduk pasut,sst_anom,0.2111294,degC
+2022-03-01,Zona teraduk pasut,sst_anom,0.19816278,degC
+2022-04-01,Zona teraduk pasut,sst_anom,0.2194257,degC
+2022-05-01,Zona teraduk pasut,sst_anom,0.6507742,degC
+2022-06-01,Zona teraduk pasut,sst_anom,0.9163508,degC
+2022-07-01,Zona teraduk pasut,sst_anom,0.6156464,degC
+2022-08-01,Zona teraduk pasut,sst_anom,0.5321948,degC
+2022-09-01,Zona teraduk pasut,sst_anom,1.0763721,degC
+2022-10-01,Zona teraduk pasut,sst_anom,1.2953234,degC
+2022-11-01,Zona teraduk pasut,sst_anom,0.953511,degC
+2022-12-01,Zona teraduk pasut,sst_anom,0.018765807,degC
+2023-01-01,Zona teraduk pasut,sst_anom,-0.44774106,degC
+2023-02-01,Zona teraduk pasut,sst_anom,-0.497456,degC
+2023-03-01,Zona teraduk pasut,sst_anom,-0.16493061,degC
+2023-04-01,Zona teraduk pasut,sst_anom,0.056225892,degC
+2023-05-01,Zona teraduk pasut,sst_anom,-0.12303251,degC
+2023-06-01,Zona teraduk pasut,sst_anom,0.15593807,degC
+2023-07-01,Zona teraduk pasut,sst_anom,0.36658505,degC
+2023-08-01,Zona teraduk pasut,sst_anom,-0.11876242,degC
+2023-09-01,Zona teraduk pasut,sst_anom,-0.57024056,degC
+2023-10-01,Zona teraduk pasut,sst_anom,-0.52615535,degC
+2023-11-01,Zona teraduk pasut,sst_anom,-0.6300949,degC
+2023-12-01,Zona teraduk pasut,sst_anom,-0.2451052,degC
+2024-01-01,Zona teraduk pasut,sst_anom,0.3040312,degC
+2024-02-01,Zona teraduk pasut,sst_anom,0.20886992,degC
+2024-03-01,Zona teraduk pasut,sst_anom,0.19473092,degC
+2024-04-01,Zona teraduk pasut,sst_anom,0.10935657,degC
+2024-05-01,Zona teraduk pasut,sst_anom,-0.21986057,degC
+2024-06-01,Zona teraduk pasut,sst_anom,-0.31076998,degC
+2024-07-01,Zona teraduk pasut,sst_anom,-0.3040253,degC
+2024-08-01,Zona teraduk pasut,sst_anom,-0.031596754,degC
+2024-09-01,Zona teraduk pasut,sst_anom,0.36818206,degC
+2024-10-01,Zona teraduk pasut,sst_anom,0.23995689,degC
+2024-11-01,Zona teraduk pasut,sst_anom,-0.047324847,degC
+2024-12-01,Zona teraduk pasut,sst_anom,-0.2090311,degC
+2015-01-01,Zona front pasut,sst_anom,-0.20198673,degC
+2015-02-01,Zona front pasut,sst_anom,-0.43374264,degC
+2015-03-01,Zona front pasut,sst_anom,-0.7561475,degC
+2015-04-01,Zona front pasut,sst_anom,-0.18198904,degC
+2015-05-01,Zona front pasut,sst_anom,-0.41997436,degC
+2015-06-01,Zona front pasut,sst_anom,-0.4736698,degC
+2015-07-01,Zona front pasut,sst_anom,-0.6333103,degC
+2015-08-01,Zona front pasut,sst_anom,-0.9451174,degC
+2015-09-01,Zona front pasut,sst_anom,-0.8527574,degC
+2015-10-01,Zona front pasut,sst_anom,-1.9543359,degC
+2015-11-01,Zona front pasut,sst_anom,-0.7399793,degC
+2015-12-01,Zona front pasut,sst_anom,-0.7282956,degC
+2016-01-01,Zona front pasut,sst_anom,0.00024921205,degC
+2016-02-01,Zona front pasut,sst_anom,0.39046887,degC
+2016-03-01,Zona front pasut,sst_anom,0.62448865,degC
+2016-04-01,Zona front pasut,sst_anom,0.23763372,degC
+2016-05-01,Zona front pasut,sst_anom,0.72813433,degC
+2016-06-01,Zona front pasut,sst_anom,0.86605346,degC
+2016-07-01,Zona front pasut,sst_anom,0.3840619,degC
+2016-08-01,Zona front pasut,sst_anom,0.34622878,degC
+2016-09-01,Zona front pasut,sst_anom,1.0770526,degC
+2016-10-01,Zona front pasut,sst_anom,0.58543915,degC
+2016-11-01,Zona front pasut,sst_anom,0.31513944,degC
+2016-12-01,Zona front pasut,sst_anom,0.15587056,degC
+2017-01-01,Zona front pasut,sst_anom,-0.026963934,degC
+2017-02-01,Zona front pasut,sst_anom,-0.017669952,degC
+2017-03-01,Zona front pasut,sst_anom,-0.14970653,degC
+2017-04-01,Zona front pasut,sst_anom,-0.44525486,degC
+2017-05-01,Zona front pasut,sst_anom,-0.10557218,degC
+2017-06-01,Zona front pasut,sst_anom,-0.10470133,degC
+2017-07-01,Zona front pasut,sst_anom,0.16581228,degC
+2017-08-01,Zona front pasut,sst_anom,0.18112892,degC
+2017-09-01,Zona front pasut,sst_anom,-0.06361251,degC
+2017-10-01,Zona front pasut,sst_anom,0.5612996,degC
+2017-11-01,Zona front pasut,sst_anom,0.14929917,degC
+2017-12-01,Zona front pasut,sst_anom,0.4287732,degC
+2018-01-01,Zona front pasut,sst_anom,0.4664316,degC
+2018-02-01,Zona front pasut,sst_anom,0.12530823,degC
+2018-03-01,Zona front pasut,sst_anom,-0.2317965,degC
+2018-04-01,Zona front pasut,sst_anom,-0.14547387,degC
+2018-05-01,Zona front pasut,sst_anom,-0.38522682,degC
+2018-06-01,Zona front pasut,sst_anom,-0.5181906,degC
+2018-07-01,Zona front pasut,sst_anom,-0.30874735,degC
+2018-08-01,Zona front pasut,sst_anom,-0.012918429,degC
+2018-09-01,Zona front pasut,sst_anom,-0.1282239,degC
+2018-10-01,Zona front pasut,sst_anom,-0.24516648,degC
+2018-11-01,Zona front pasut,sst_anom,-0.0074477475,degC
+2018-12-01,Zona front pasut,sst_anom,0.015944714,degC
+2019-01-01,Zona front pasut,sst_anom,-0.17523244,degC
+2019-02-01,Zona front pasut,sst_anom,-0.15361966,degC
+2019-03-01,Zona front pasut,sst_anom,-0.076937206,degC
+2019-04-01,Zona front pasut,sst_anom,-0.30669782,degC
+2019-05-01,Zona front pasut,sst_anom,-0.072315685,degC
+2019-06-01,Zona front pasut,sst_anom,-0.5833001,degC
+2019-07-01,Zona front pasut,sst_anom,-0.75815135,degC
+2019-08-01,Zona front pasut,sst_anom,-0.88197654,degC
+2019-09-01,Zona front pasut,sst_anom,-1.294044,degC
+2019-10-01,Zona front pasut,sst_anom,-0.9364889,degC
+2019-11-01,Zona front pasut,sst_anom,-0.6650799,degC
+2019-12-01,Zona front pasut,sst_anom,0.2364692,degC
+2020-01-01,Zona front pasut,sst_anom,0.3530976,degC
+2020-02-01,Zona front pasut,sst_anom,0.29414916,degC
+2020-03-01,Zona front pasut,sst_anom,0.19477342,degC
+2020-04-01,Zona front pasut,sst_anom,0.26731876,degC
+2020-05-01,Zona front pasut,sst_anom,-0.09479309,degC
+2020-06-01,Zona front pasut,sst_anom,-0.2250818,degC
+2020-07-01,Zona front pasut,sst_anom,-0.08576968,degC
+2020-08-01,Zona front pasut,sst_anom,0.18054616,degC
+2020-09-01,Zona front pasut,sst_anom,0.031719636,degC
+2020-10-01,Zona front pasut,sst_anom,0.0051379795,degC
+2020-11-01,Zona front pasut,sst_anom,0.030732488,degC
+2020-12-01,Zona front pasut,sst_anom,-0.07607548,degC
+2021-01-01,Zona front pasut,sst_anom,-0.08012646,degC
+2021-02-01,Zona front pasut,sst_anom,-0.43419552,degC
+2021-03-01,Zona front pasut,sst_anom,-0.096711345,degC
+2021-04-01,Zona front pasut,sst_anom,0.14141074,degC
+2021-05-01,Zona front pasut,sst_anom,-0.030220855,degC
+2021-06-01,Zona front pasut,sst_anom,0.19832085,degC
+2021-07-01,Zona front pasut,sst_anom,0.7354833,degC
+2021-08-01,Zona front pasut,sst_anom,0.81558377,degC
+2021-09-01,Zona front pasut,sst_anom,0.4540596,degC
+2021-10-01,Zona front pasut,sst_anom,0.9735279,degC
+2021-11-01,Zona front pasut,sst_anom,0.6183414,degC
+2021-12-01,Zona front pasut,sst_anom,0.38051814,degC
+2022-01-01,Zona front pasut,sst_anom,-0.12855622,degC
+2022-02-01,Zona front pasut,sst_anom,0.39510894,degC
+2022-03-01,Zona front pasut,sst_anom,0.35743824,degC
+2022-04-01,Zona front pasut,sst_anom,0.31808177,degC
+2022-05-01,Zona front pasut,sst_anom,0.6564893,degC
+2022-06-01,Zona front pasut,sst_anom,0.9669133,degC
+2022-07-01,Zona front pasut,sst_anom,0.4934478,degC
+2022-08-01,Zona front pasut,sst_anom,0.53879046,degC
+2022-09-01,Zona front pasut,sst_anom,1.0076181,degC
+2022-10-01,Zona front pasut,sst_anom,1.3890876,degC
+2022-11-01,Zona front pasut,sst_anom,0.97540385,degC
+2022-12-01,Zona front pasut,sst_anom,-0.015643418,degC
+2023-01-01,Zona front pasut,sst_anom,-0.47186905,degC
+2023-02-01,Zona front pasut,sst_anom,-0.36364037,degC
+2023-03-01,Zona front pasut,sst_anom,-0.17239141,degC
+2023-04-01,Zona front pasut,sst_anom,0.033887368,degC
+2023-05-01,Zona front pasut,sst_anom,-0.14059663,degC
+2023-06-01,Zona front pasut,sst_anom,0.1419034,degC
+2023-07-01,Zona front pasut,sst_anom,0.31246662,degC
+2023-08-01,Zona front pasut,sst_anom,-0.122041956,degC
+2023-09-01,Zona front pasut,sst_anom,-0.58564323,degC
+2023-10-01,Zona front pasut,sst_anom,-0.5869954,degC
+2023-11-01,Zona front pasut,sst_anom,-0.57317024,degC
+2023-12-01,Zona front pasut,sst_anom,-0.1785363,degC
+2024-01-01,Zona front pasut,sst_anom,0.2649563,degC
+2024-02-01,Zona front pasut,sst_anom,0.19783372,degC
+2024-03-01,Zona front pasut,sst_anom,0.30699056,degC
+2024-04-01,Zona front pasut,sst_anom,0.08108308,degC
+2024-05-01,Zona front pasut,sst_anom,-0.13592441,degC
+2024-06-01,Zona front pasut,sst_anom,-0.26824751,degC
+2024-07-01,Zona front pasut,sst_anom,-0.30529258,degC
+2024-08-01,Zona front pasut,sst_anom,-0.10022308,degC
+2024-09-01,Zona front pasut,sst_anom,0.3538314,degC
+2024-10-01,Zona front pasut,sst_anom,0.20849454,degC
+2024-11-01,Zona front pasut,sst_anom,-0.10323905,degC
+2024-12-01,Zona front pasut,sst_anom,-0.219025,degC
+2015-01-01,Zona berlapis (paparan),sst_anom,-0.18652153,degC
+2015-02-01,Zona berlapis (paparan),sst_anom,-0.40168473,degC
+2015-03-01,Zona berlapis (paparan),sst_anom,-0.6888674,degC
+2015-04-01,Zona berlapis (paparan),sst_anom,-0.21978824,degC
+2015-05-01,Zona berlapis (paparan),sst_anom,-0.3874731,degC
+2015-06-01,Zona berlapis (paparan),sst_anom,-0.3990908,degC
+2015-07-01,Zona berlapis (paparan),sst_anom,-0.44231495,degC
+2015-08-01,Zona berlapis (paparan),sst_anom,-0.8141242,degC
+2015-09-01,Zona berlapis (paparan),sst_anom,-0.76067597,degC
+2015-10-01,Zona berlapis (paparan),sst_anom,-1.8113745,degC
+2015-11-01,Zona berlapis (paparan),sst_anom,-0.83287495,degC
+2015-12-01,Zona berlapis (paparan),sst_anom,-0.78937715,degC
+2016-01-01,Zona berlapis (paparan),sst_anom,0.058357596,degC
+2016-02-01,Zona berlapis (paparan),sst_anom,0.4509906,degC
+2016-03-01,Zona berlapis (paparan),sst_anom,0.5403967,degC
+2016-04-01,Zona berlapis (paparan),sst_anom,0.27193403,degC
+2016-05-01,Zona berlapis (paparan),sst_anom,0.83045393,degC
+2016-06-01,Zona berlapis (paparan),sst_anom,0.9774569,degC
+2016-07-01,Zona berlapis (paparan),sst_anom,0.4395413,degC
+2016-08-01,Zona berlapis (paparan),sst_anom,0.2648995,degC
+2016-09-01,Zona berlapis (paparan),sst_anom,0.9790472,degC
+2016-10-01,Zona berlapis (paparan),sst_anom,0.56751156,degC
+2016-11-01,Zona berlapis (paparan),sst_anom,0.22962914,degC
+2016-12-01,Zona berlapis (paparan),sst_anom,0.04956027,degC
+2017-01-01,Zona berlapis (paparan),sst_anom,-0.1827112,degC
+2017-02-01,Zona berlapis (paparan),sst_anom,-0.11634616,degC
+2017-03-01,Zona berlapis (paparan),sst_anom,-0.34834763,degC
+2017-04-01,Zona berlapis (paparan),sst_anom,-0.65018046,degC
+2017-05-01,Zona berlapis (paparan),sst_anom,-0.21259487,degC
+2017-06-01,Zona berlapis (paparan),sst_anom,-0.21075326,degC
+2017-07-01,Zona berlapis (paparan),sst_anom,0.12588432,degC
+2017-08-01,Zona berlapis (paparan),sst_anom,0.18299751,degC
+2017-09-01,Zona berlapis (paparan),sst_anom,0.030075438,degC
+2017-10-01,Zona berlapis (paparan),sst_anom,0.37162805,degC
+2017-11-01,Zona berlapis (paparan),sst_anom,0.0130835185,degC
+2017-12-01,Zona berlapis (paparan),sst_anom,0.4082913,degC
+2018-01-01,Zona berlapis (paparan),sst_anom,0.4222257,degC
+2018-02-01,Zona berlapis (paparan),sst_anom,0.012913169,degC
+2018-03-01,Zona berlapis (paparan),sst_anom,-0.23181438,degC
+2018-04-01,Zona berlapis (paparan),sst_anom,0.013749833,degC
+2018-05-01,Zona berlapis (paparan),sst_anom,-0.36263815,degC
+2018-06-01,Zona berlapis (paparan),sst_anom,-0.4601066,degC
+2018-07-01,Zona berlapis (paparan),sst_anom,-0.33725685,degC
+2018-08-01,Zona berlapis (paparan),sst_anom,0.0223815,degC
+2018-09-01,Zona berlapis (paparan),sst_anom,-0.09255102,degC
+2018-10-01,Zona berlapis (paparan),sst_anom,-0.22805008,degC
+2018-11-01,Zona berlapis (paparan),sst_anom,-0.1726595,degC
+2018-12-01,Zona berlapis (paparan),sst_anom,-0.10510246,degC
+2019-01-01,Zona berlapis (paparan),sst_anom,-0.31859556,degC
+2019-02-01,Zona berlapis (paparan),sst_anom,-0.16525458,degC
+2019-03-01,Zona berlapis (paparan),sst_anom,0.012293899,degC
+2019-04-01,Zona berlapis (paparan),sst_anom,-0.23966557,degC
+2019-05-01,Zona berlapis (paparan),sst_anom,-0.08375747,degC
+2019-06-01,Zona berlapis (paparan),sst_anom,-0.65179473,degC
+2019-07-01,Zona berlapis (paparan),sst_anom,-0.63412875,degC
+2019-08-01,Zona berlapis (paparan),sst_anom,-0.7522354,degC
+2019-09-01,Zona berlapis (paparan),sst_anom,-1.1992699,degC
+2019-10-01,Zona berlapis (paparan),sst_anom,-1.0547258,degC
+2019-11-01,Zona berlapis (paparan),sst_anom,-0.4517508,degC
+2019-12-01,Zona berlapis (paparan),sst_anom,0.5026712,degC
+2020-01-01,Zona berlapis (paparan),sst_anom,0.45223582,degC
+2020-02-01,Zona berlapis (paparan),sst_anom,0.2997811,degC
+2020-03-01,Zona berlapis (paparan),sst_anom,0.21844435,degC
+2020-04-01,Zona berlapis (paparan),sst_anom,0.29300123,degC
+2020-05-01,Zona berlapis (paparan),sst_anom,-0.13727768,degC
+2020-06-01,Zona berlapis (paparan),sst_anom,-0.14221944,degC
+2020-07-01,Zona berlapis (paparan),sst_anom,-0.06364398,degC
+2020-08-01,Zona berlapis (paparan),sst_anom,0.16105789,degC
+2020-09-01,Zona berlapis (paparan),sst_anom,0.02752975,degC
+2020-10-01,Zona berlapis (paparan),sst_anom,-0.0017251057,degC
+2020-11-01,Zona berlapis (paparan),sst_anom,0.16254932,degC
+2020-12-01,Zona berlapis (paparan),sst_anom,-0.07329297,degC
+2021-01-01,Zona berlapis (paparan),sst_anom,-0.005448581,degC
+2021-02-01,Zona berlapis (paparan),sst_anom,-0.42362893,degC
+2021-03-01,Zona berlapis (paparan),sst_anom,-0.12231372,degC
+2021-04-01,Zona berlapis (paparan),sst_anom,0.076944076,degC
+2021-05-01,Zona berlapis (paparan),sst_anom,-0.051124163,degC
+2021-06-01,Zona berlapis (paparan),sst_anom,0.15826279,degC
+2021-07-01,Zona berlapis (paparan),sst_anom,0.63173896,degC
+2021-08-01,Zona berlapis (paparan),sst_anom,0.7845005,degC
+2021-09-01,Zona berlapis (paparan),sst_anom,0.3382696,degC
+2021-10-01,Zona berlapis (paparan),sst_anom,0.9336356,degC
+2021-11-01,Zona berlapis (paparan),sst_anom,0.6042445,degC
+2021-12-01,Zona berlapis (paparan),sst_anom,0.40246844,degC
+2022-01-01,Zona berlapis (paparan),sst_anom,-0.21228938,degC
+2022-02-01,Zona berlapis (paparan),sst_anom,0.5237893,degC
+2022-03-01,Zona berlapis (paparan),sst_anom,0.3519645,degC
+2022-04-01,Zona berlapis (paparan),sst_anom,0.456109,degC
+2022-05-01,Zona berlapis (paparan),sst_anom,0.78757554,degC
+2022-06-01,Zona berlapis (paparan),sst_anom,0.92622447,degC
+2022-07-01,Zona berlapis (paparan),sst_anom,0.102332115,degC
+2022-08-01,Zona berlapis (paparan),sst_anom,0.3429266,degC
+2022-09-01,Zona berlapis (paparan),sst_anom,0.83176553,degC
+2022-10-01,Zona berlapis (paparan),sst_anom,1.4581091,degC
+2022-11-01,Zona berlapis (paparan),sst_anom,1.0669887,degC
+2022-12-01,Zona berlapis (paparan),sst_anom,0.003376544,degC
+2023-01-01,Zona berlapis (paparan),sst_anom,-0.4031658,degC
+2023-02-01,Zona berlapis (paparan),sst_anom,-0.38348076,degC
+2023-03-01,Zona berlapis (paparan),sst_anom,-0.10924393,degC
+2023-04-01,Zona berlapis (paparan),sst_anom,-0.06621416,degC
+2023-05-01,Zona berlapis (paparan),sst_anom,-0.2499601,degC
+2023-06-01,Zona berlapis (paparan),sst_anom,-0.047951832,degC
+2023-07-01,Zona berlapis (paparan),sst_anom,0.30794945,degC
+2023-08-01,Zona berlapis (paparan),sst_anom,-0.13131519,degC
+2023-09-01,Zona berlapis (paparan),sst_anom,-0.5451111,degC
+2023-10-01,Zona berlapis (paparan),sst_anom,-0.60797316,degC
+2023-11-01,Zona berlapis (paparan),sst_anom,-0.5621609,degC
+2023-12-01,Zona berlapis (paparan),sst_anom,-0.10979736,degC
+2024-01-01,Zona berlapis (paparan),sst_anom,0.37591374,degC
+2024-02-01,Zona berlapis (paparan),sst_anom,0.2029205,degC
+2024-03-01,Zona berlapis (paparan),sst_anom,0.37748727,degC
+2024-04-01,Zona berlapis (paparan),sst_anom,0.064109445,degC
+2024-05-01,Zona berlapis (paparan),sst_anom,-0.13320433,degC
+2024-06-01,Zona berlapis (paparan),sst_anom,-0.1500275,degC
+2024-07-01,Zona berlapis (paparan),sst_anom,-0.13010149,degC
+2024-08-01,Zona berlapis (paparan),sst_anom,-0.061088875,degC
+2024-09-01,Zona berlapis (paparan),sst_anom,0.39092025,degC
+2024-10-01,Zona berlapis (paparan),sst_anom,0.3729644,degC
+2024-11-01,Zona berlapis (paparan),sst_anom,-0.057048675,degC
+2024-12-01,Zona berlapis (paparan),sst_anom,-0.28879774,degC
+2015-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.14050601,degC
+2015-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.5190045,degC
+2015-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.56543285,degC
+2015-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.024637265,degC
+2015-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.48660088,degC
+2015-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.59202117,degC
+2015-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.75224596,degC
+2015-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,-1.3071817,degC
+2015-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,-1.1193963,degC
+2015-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,-2.2631447,degC
+2015-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,-1.0058018,degC
+2015-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.48324507,degC
+2016-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.070795394,degC
+2016-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.2800818,degC
+2016-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.3953543,degC
+2016-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.22597104,degC
+2016-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.8457844,degC
+2016-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.8573395,degC
+2016-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.3741893,degC
+2016-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.35459504,degC
+2016-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,1.1060069,degC
+2016-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.6354347,degC
+2016-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.34849072,degC
+2016-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.25426245,degC
+2017-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.14048494,degC
+2017-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.043785214,degC
+2017-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.29490095,degC
+2017-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.5049615,degC
+2017-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.0593247,degC
+2017-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.07761101,degC
+2017-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.27979022,degC
+2017-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.22193651,degC
+2017-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.16828062,degC
+2017-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.5369443,degC
+2017-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.10696402,degC
+2017-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.17941204,degC
+2018-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.19850892,degC
+2018-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.124443404,degC
+2018-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.21407771,degC
+2018-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.03824043,degC
+2018-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.306006,degC
+2018-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.46168748,degC
+2018-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.31846562,degC
+2018-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.15581748,degC
+2018-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.082919516,degC
+2018-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.22798422,degC
+2018-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.003246245,degC
+2018-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.022034654,degC
+2019-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.3986859,degC
+2019-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.24627528,degC
+2019-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.21777603,degC
+2019-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.20030196,degC
+2019-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.14918515,degC
+2019-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.72797984,degC
+2019-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.870614,degC
+2019-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.95014143,degC
+2019-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,-1.3819299,degC
+2019-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.91390127,degC
+2019-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.47493607,degC
+2019-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.5101748,degC
+2020-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.3668373,degC
+2020-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.30848816,degC
+2020-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.3395561,degC
+2020-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.15829048,degC
+2020-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.12875423,degC
+2020-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.23301521,degC
+2020-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.22949271,degC
+2020-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.22081167,degC
+2020-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.06635235,degC
+2020-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.1321837,degC
+2020-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.06266093,degC
+2020-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.07632587,degC
+2021-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.21422076,degC
+2021-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.21118627,degC
+2021-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.0677367,degC
+2021-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.18086416,degC
+2021-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.0825197,degC
+2021-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.22169313,degC
+2021-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.9251164,degC
+2021-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,1.0044785,degC
+2021-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.64322084,degC
+2021-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.94644517,degC
+2021-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.4041109,degC
+2021-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.06660108,degC
+2022-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.23246962,degC
+2022-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.36035055,degC
+2022-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.28758976,degC
+2022-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.12999706,degC
+2022-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.65826994,degC
+2022-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,1.2826407,degC
+2022-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.49661374,degC
+2022-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.589217,degC
+2022-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,1.1980695,degC
+2022-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,1.4626982,degC
+2022-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.66641325,degC
+2022-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.21471196,degC
+2023-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.23499086,degC
+2023-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.28659377,degC
+2023-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.028163578,degC
+2023-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.14815325,degC
+2023-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.1791438,degC
+2023-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.016020032,degC
+2023-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.39097002,degC
+2023-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.18868296,degC
+2023-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.8931481,degC
+2023-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.79590994,degC
+2023-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.32930693,degC
+2023-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.0102486005,degC
+2024-01-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.2967745,degC
+2024-02-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.23348092,degC
+2024-03-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.36558688,degC
+2024-04-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.17189719,degC
+2024-05-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.11252083,degC
+2024-06-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.28537896,degC
+2024-07-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.29586086,degC
+2024-08-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.100850336,degC
+2024-09-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.6320243,degC
+2024-10-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.48723423,degC
+2024-11-01,Tepi paparan/laut dalam (>200 m),sst_anom,0.2246506,degC
+2024-12-01,Tepi paparan/laut dalam (>200 m),sst_anom,-0.22438128,degC
+2015-01-01,Domain Arafura,sst_grad,0.005688152,degC/km
+2015-02-01,Domain Arafura,sst_grad,0.005523946,degC/km
+2015-03-01,Domain Arafura,sst_grad,0.004249963,degC/km
+2015-04-01,Domain Arafura,sst_grad,0.0059390487,degC/km
+2015-05-01,Domain Arafura,sst_grad,0.005079538,degC/km
+2015-06-01,Domain Arafura,sst_grad,0.0068560163,degC/km
+2015-07-01,Domain Arafura,sst_grad,0.007068906,degC/km
+2015-08-01,Domain Arafura,sst_grad,0.0067750737,degC/km
+2015-09-01,Domain Arafura,sst_grad,0.0074987304,degC/km
+2015-10-01,Domain Arafura,sst_grad,0.009052454,degC/km
+2015-11-01,Domain Arafura,sst_grad,0.0076062554,degC/km
+2015-12-01,Domain Arafura,sst_grad,0.007284441,degC/km
+2016-01-01,Domain Arafura,sst_grad,0.0069328053,degC/km
+2016-02-01,Domain Arafura,sst_grad,0.0064086583,degC/km
+2016-03-01,Domain Arafura,sst_grad,0.0071428977,degC/km
+2016-04-01,Domain Arafura,sst_grad,0.0061556483,degC/km
+2016-05-01,Domain Arafura,sst_grad,0.006703199,degC/km
+2016-06-01,Domain Arafura,sst_grad,0.00816094,degC/km
+2016-07-01,Domain Arafura,sst_grad,0.0075066,degC/km
+2016-08-01,Domain Arafura,sst_grad,0.006093626,degC/km
+2016-09-01,Domain Arafura,sst_grad,0.007961472,degC/km
+2016-10-01,Domain Arafura,sst_grad,0.007233502,degC/km
+2016-11-01,Domain Arafura,sst_grad,0.007730271,degC/km
+2016-12-01,Domain Arafura,sst_grad,0.007202603,degC/km
+2017-01-01,Domain Arafura,sst_grad,0.0066158283,degC/km
+2017-02-01,Domain Arafura,sst_grad,0.0054203975,degC/km
+2017-03-01,Domain Arafura,sst_grad,0.005083198,degC/km
+2017-04-01,Domain Arafura,sst_grad,0.0047241794,degC/km
+2017-05-01,Domain Arafura,sst_grad,0.0047305115,degC/km
+2017-06-01,Domain Arafura,sst_grad,0.006029743,degC/km
+2017-07-01,Domain Arafura,sst_grad,0.0063857147,degC/km
+2017-08-01,Domain Arafura,sst_grad,0.0050149253,degC/km
+2017-09-01,Domain Arafura,sst_grad,0.0056628888,degC/km
+2017-10-01,Domain Arafura,sst_grad,0.0069636023,degC/km
+2017-11-01,Domain Arafura,sst_grad,0.0066124476,degC/km
+2017-12-01,Domain Arafura,sst_grad,0.006666724,degC/km
+2018-01-01,Domain Arafura,sst_grad,0.0062589827,degC/km
+2018-02-01,Domain Arafura,sst_grad,0.0060348497,degC/km
+2018-03-01,Domain Arafura,sst_grad,0.0041737724,degC/km
+2018-04-01,Domain Arafura,sst_grad,0.0049279747,degC/km
+2018-05-01,Domain Arafura,sst_grad,0.005460094,degC/km
+2018-06-01,Domain Arafura,sst_grad,0.006026638,degC/km
+2018-07-01,Domain Arafura,sst_grad,0.0053647403,degC/km
+2018-08-01,Domain Arafura,sst_grad,0.005379294,degC/km
+2018-09-01,Domain Arafura,sst_grad,0.005592462,degC/km
+2018-10-01,Domain Arafura,sst_grad,0.0064353985,degC/km
+2018-11-01,Domain Arafura,sst_grad,0.006944737,degC/km
+2018-12-01,Domain Arafura,sst_grad,0.0057565975,degC/km
+2019-01-01,Domain Arafura,sst_grad,0.0048246686,degC/km
+2019-02-01,Domain Arafura,sst_grad,0.004376317,degC/km
+2019-03-01,Domain Arafura,sst_grad,0.003797789,degC/km
+2019-04-01,Domain Arafura,sst_grad,0.0037000044,degC/km
+2019-05-01,Domain Arafura,sst_grad,0.004579203,degC/km
+2019-06-01,Domain Arafura,sst_grad,0.0057712593,degC/km
+2019-07-01,Domain Arafura,sst_grad,0.0075280354,degC/km
+2019-08-01,Domain Arafura,sst_grad,0.0072047766,degC/km
+2019-09-01,Domain Arafura,sst_grad,0.0077443817,degC/km
+2019-10-01,Domain Arafura,sst_grad,0.0074372035,degC/km
+2019-11-01,Domain Arafura,sst_grad,0.008634079,degC/km
+2019-12-01,Domain Arafura,sst_grad,0.008579921,degC/km
+2020-01-01,Domain Arafura,sst_grad,0.006246591,degC/km
+2020-02-01,Domain Arafura,sst_grad,0.0055131437,degC/km
+2020-03-01,Domain Arafura,sst_grad,0.005880756,degC/km
+2020-04-01,Domain Arafura,sst_grad,0.0041517494,degC/km
+2020-05-01,Domain Arafura,sst_grad,0.0049099675,degC/km
+2020-06-01,Domain Arafura,sst_grad,0.00581456,degC/km
+2020-07-01,Domain Arafura,sst_grad,0.005716795,degC/km
+2020-08-01,Domain Arafura,sst_grad,0.005622287,degC/km
+2020-09-01,Domain Arafura,sst_grad,0.005499155,degC/km
+2020-10-01,Domain Arafura,sst_grad,0.007324877,degC/km
+2020-11-01,Domain Arafura,sst_grad,0.00752699,degC/km
+2020-12-01,Domain Arafura,sst_grad,0.0068466146,degC/km
+2021-01-01,Domain Arafura,sst_grad,0.005709339,degC/km
+2021-02-01,Domain Arafura,sst_grad,0.004171825,degC/km
+2021-03-01,Domain Arafura,sst_grad,0.004482734,degC/km
+2021-04-01,Domain Arafura,sst_grad,0.004119831,degC/km
+2021-05-01,Domain Arafura,sst_grad,0.0045973994,degC/km
+2021-06-01,Domain Arafura,sst_grad,0.0049361414,degC/km
+2021-07-01,Domain Arafura,sst_grad,0.0051969555,degC/km
+2021-08-01,Domain Arafura,sst_grad,0.0051227706,degC/km
+2021-09-01,Domain Arafura,sst_grad,0.0058985883,degC/km
+2021-10-01,Domain Arafura,sst_grad,0.0070446203,degC/km
+2021-11-01,Domain Arafura,sst_grad,0.007140167,degC/km
+2021-12-01,Domain Arafura,sst_grad,0.0061730077,degC/km
+2022-01-01,Domain Arafura,sst_grad,0.0038975058,degC/km
+2022-02-01,Domain Arafura,sst_grad,0.0045990264,degC/km
+2022-03-01,Domain Arafura,sst_grad,0.0045843897,degC/km
+2022-04-01,Domain Arafura,sst_grad,0.004774198,degC/km
+2022-05-01,Domain Arafura,sst_grad,0.0042888615,degC/km
+2022-06-01,Domain Arafura,sst_grad,0.0059919306,degC/km
+2022-07-01,Domain Arafura,sst_grad,0.006359054,degC/km
+2022-08-01,Domain Arafura,sst_grad,0.0056313258,degC/km
+2022-09-01,Domain Arafura,sst_grad,0.005947545,degC/km
+2022-10-01,Domain Arafura,sst_grad,0.0073012384,degC/km
+2022-11-01,Domain Arafura,sst_grad,0.007882765,degC/km
+2022-12-01,Domain Arafura,sst_grad,0.005303086,degC/km
+2023-01-01,Domain Arafura,sst_grad,0.0038957885,degC/km
+2023-02-01,Domain Arafura,sst_grad,0.0037954238,degC/km
+2023-03-01,Domain Arafura,sst_grad,0.0035833132,degC/km
+2023-04-01,Domain Arafura,sst_grad,0.003631845,degC/km
+2023-05-01,Domain Arafura,sst_grad,0.0040888134,degC/km
+2023-06-01,Domain Arafura,sst_grad,0.0049760216,degC/km
+2023-07-01,Domain Arafura,sst_grad,0.0049527623,degC/km
+2023-08-01,Domain Arafura,sst_grad,0.005288341,degC/km
+2023-09-01,Domain Arafura,sst_grad,0.00575192,degC/km
+2023-10-01,Domain Arafura,sst_grad,0.0059860963,degC/km
+2023-11-01,Domain Arafura,sst_grad,0.006357343,degC/km
+2023-12-01,Domain Arafura,sst_grad,0.006103688,degC/km
+2024-01-01,Domain Arafura,sst_grad,0.0057828017,degC/km
+2024-02-01,Domain Arafura,sst_grad,0.004199014,degC/km
+2024-03-01,Domain Arafura,sst_grad,0.0036740887,degC/km
+2024-04-01,Domain Arafura,sst_grad,0.003913228,degC/km
+2024-05-01,Domain Arafura,sst_grad,0.0039065965,degC/km
+2024-06-01,Domain Arafura,sst_grad,0.0053023924,degC/km
+2024-07-01,Domain Arafura,sst_grad,0.004879263,degC/km
+2024-08-01,Domain Arafura,sst_grad,0.0047387886,degC/km
+2024-09-01,Domain Arafura,sst_grad,0.0048713856,degC/km
+2024-10-01,Domain Arafura,sst_grad,0.006386275,degC/km
+2024-11-01,Domain Arafura,sst_grad,0.0066140783,degC/km
+2024-12-01,Domain Arafura,sst_grad,0.00548549,degC/km
+2015-01-01,Zona teraduk pasut,sst_grad,0.0068966425,degC/km
+2015-02-01,Zona teraduk pasut,sst_grad,0.006435151,degC/km
+2015-03-01,Zona teraduk pasut,sst_grad,0.004884459,degC/km
+2015-04-01,Zona teraduk pasut,sst_grad,0.0074803415,degC/km
+2015-05-01,Zona teraduk pasut,sst_grad,0.006489321,degC/km
+2015-06-01,Zona teraduk pasut,sst_grad,0.00926764,degC/km
+2015-07-01,Zona teraduk pasut,sst_grad,0.008690892,degC/km
+2015-08-01,Zona teraduk pasut,sst_grad,0.0082937945,degC/km
+2015-09-01,Zona teraduk pasut,sst_grad,0.0095487805,degC/km
+2015-10-01,Zona teraduk pasut,sst_grad,0.01069687,degC/km
+2015-11-01,Zona teraduk pasut,sst_grad,0.009225286,degC/km
+2015-12-01,Zona teraduk pasut,sst_grad,0.009395381,degC/km
+2016-01-01,Zona teraduk pasut,sst_grad,0.00968993,degC/km
+2016-02-01,Zona teraduk pasut,sst_grad,0.008036967,degC/km
+2016-03-01,Zona teraduk pasut,sst_grad,0.010432224,degC/km
+2016-04-01,Zona teraduk pasut,sst_grad,0.008464559,degC/km
+2016-05-01,Zona teraduk pasut,sst_grad,0.008691327,degC/km
+2016-06-01,Zona teraduk pasut,sst_grad,0.010921532,degC/km
+2016-07-01,Zona teraduk pasut,sst_grad,0.009337552,degC/km
+2016-08-01,Zona teraduk pasut,sst_grad,0.0075008757,degC/km
+2016-09-01,Zona teraduk pasut,sst_grad,0.010170146,degC/km
+2016-10-01,Zona teraduk pasut,sst_grad,0.008314387,degC/km
+2016-11-01,Zona teraduk pasut,sst_grad,0.010081006,degC/km
+2016-12-01,Zona teraduk pasut,sst_grad,0.00964183,degC/km
+2017-01-01,Zona teraduk pasut,sst_grad,0.008158197,degC/km
+2017-02-01,Zona teraduk pasut,sst_grad,0.006814386,degC/km
+2017-03-01,Zona teraduk pasut,sst_grad,0.006493876,degC/km
+2017-04-01,Zona teraduk pasut,sst_grad,0.006286607,degC/km
+2017-05-01,Zona teraduk pasut,sst_grad,0.005992419,degC/km
+2017-06-01,Zona teraduk pasut,sst_grad,0.00798875,degC/km
+2017-07-01,Zona teraduk pasut,sst_grad,0.008320732,degC/km
+2017-08-01,Zona teraduk pasut,sst_grad,0.005968322,degC/km
+2017-09-01,Zona teraduk pasut,sst_grad,0.006915505,degC/km
+2017-10-01,Zona teraduk pasut,sst_grad,0.0084632775,degC/km
+2017-11-01,Zona teraduk pasut,sst_grad,0.008656438,degC/km
+2017-12-01,Zona teraduk pasut,sst_grad,0.008718965,degC/km
+2018-01-01,Zona teraduk pasut,sst_grad,0.00806375,degC/km
+2018-02-01,Zona teraduk pasut,sst_grad,0.007717451,degC/km
+2018-03-01,Zona teraduk pasut,sst_grad,0.0052756304,degC/km
+2018-04-01,Zona teraduk pasut,sst_grad,0.006246662,degC/km
+2018-05-01,Zona teraduk pasut,sst_grad,0.0070366333,degC/km
+2018-06-01,Zona teraduk pasut,sst_grad,0.008113522,degC/km
+2018-07-01,Zona teraduk pasut,sst_grad,0.00624891,degC/km
+2018-08-01,Zona teraduk pasut,sst_grad,0.0063979556,degC/km
+2018-09-01,Zona teraduk pasut,sst_grad,0.0068701557,degC/km
+2018-10-01,Zona teraduk pasut,sst_grad,0.0077439593,degC/km
+2018-11-01,Zona teraduk pasut,sst_grad,0.008077556,degC/km
+2018-12-01,Zona teraduk pasut,sst_grad,0.0075066914,degC/km
+2019-01-01,Zona teraduk pasut,sst_grad,0.0054610646,degC/km
+2019-02-01,Zona teraduk pasut,sst_grad,0.0050600315,degC/km
+2019-03-01,Zona teraduk pasut,sst_grad,0.0042492235,degC/km
+2019-04-01,Zona teraduk pasut,sst_grad,0.0042698397,degC/km
+2019-05-01,Zona teraduk pasut,sst_grad,0.006046574,degC/km
+2019-06-01,Zona teraduk pasut,sst_grad,0.007385456,degC/km
+2019-07-01,Zona teraduk pasut,sst_grad,0.009228757,degC/km
+2019-08-01,Zona teraduk pasut,sst_grad,0.008783218,degC/km
+2019-09-01,Zona teraduk pasut,sst_grad,0.009754827,degC/km
+2019-10-01,Zona teraduk pasut,sst_grad,0.010105362,degC/km
+2019-11-01,Zona teraduk pasut,sst_grad,0.012216962,degC/km
+2019-12-01,Zona teraduk pasut,sst_grad,0.010574298,degC/km
+2020-01-01,Zona teraduk pasut,sst_grad,0.007785446,degC/km
+2020-02-01,Zona teraduk pasut,sst_grad,0.0065292413,degC/km
+2020-03-01,Zona teraduk pasut,sst_grad,0.0074591045,degC/km
+2020-04-01,Zona teraduk pasut,sst_grad,0.004925171,degC/km
+2020-05-01,Zona teraduk pasut,sst_grad,0.0059582083,degC/km
+2020-06-01,Zona teraduk pasut,sst_grad,0.006785604,degC/km
+2020-07-01,Zona teraduk pasut,sst_grad,0.0070030657,degC/km
+2020-08-01,Zona teraduk pasut,sst_grad,0.0068723965,degC/km
+2020-09-01,Zona teraduk pasut,sst_grad,0.006657647,degC/km
+2020-10-01,Zona teraduk pasut,sst_grad,0.008637603,degC/km
+2020-11-01,Zona teraduk pasut,sst_grad,0.009614996,degC/km
+2020-12-01,Zona teraduk pasut,sst_grad,0.007679298,degC/km
+2021-01-01,Zona teraduk pasut,sst_grad,0.0071034934,degC/km
+2021-02-01,Zona teraduk pasut,sst_grad,0.0048181717,degC/km
+2021-03-01,Zona teraduk pasut,sst_grad,0.00490993,degC/km
+2021-04-01,Zona teraduk pasut,sst_grad,0.0047101313,degC/km
+2021-05-01,Zona teraduk pasut,sst_grad,0.0058911466,degC/km
+2021-06-01,Zona teraduk pasut,sst_grad,0.005954023,degC/km
+2021-07-01,Zona teraduk pasut,sst_grad,0.005957312,degC/km
+2021-08-01,Zona teraduk pasut,sst_grad,0.0056727948,degC/km
+2021-09-01,Zona teraduk pasut,sst_grad,0.0063866144,degC/km
+2021-10-01,Zona teraduk pasut,sst_grad,0.0077693677,degC/km
+2021-11-01,Zona teraduk pasut,sst_grad,0.008021483,degC/km
+2021-12-01,Zona teraduk pasut,sst_grad,0.0067544696,degC/km
+2022-01-01,Zona teraduk pasut,sst_grad,0.0041454392,degC/km
+2022-02-01,Zona teraduk pasut,sst_grad,0.0050354805,degC/km
+2022-03-01,Zona teraduk pasut,sst_grad,0.0050806776,degC/km
+2022-04-01,Zona teraduk pasut,sst_grad,0.0053054728,degC/km
+2022-05-01,Zona teraduk pasut,sst_grad,0.004928457,degC/km
+2022-06-01,Zona teraduk pasut,sst_grad,0.007413515,degC/km
+2022-07-01,Zona teraduk pasut,sst_grad,0.007756977,degC/km
+2022-08-01,Zona teraduk pasut,sst_grad,0.007061492,degC/km
+2022-09-01,Zona teraduk pasut,sst_grad,0.0070859184,degC/km
+2022-10-01,Zona teraduk pasut,sst_grad,0.008325381,degC/km
+2022-11-01,Zona teraduk pasut,sst_grad,0.009260025,degC/km
+2022-12-01,Zona teraduk pasut,sst_grad,0.0053660413,degC/km
+2023-01-01,Zona teraduk pasut,sst_grad,0.004393362,degC/km
+2023-02-01,Zona teraduk pasut,sst_grad,0.0044377134,degC/km
+2023-03-01,Zona teraduk pasut,sst_grad,0.0037628342,degC/km
+2023-04-01,Zona teraduk pasut,sst_grad,0.0040458334,degC/km
+2023-05-01,Zona teraduk pasut,sst_grad,0.005030698,degC/km
+2023-06-01,Zona teraduk pasut,sst_grad,0.0064230366,degC/km
+2023-07-01,Zona teraduk pasut,sst_grad,0.006061956,degC/km
+2023-08-01,Zona teraduk pasut,sst_grad,0.006393533,degC/km
+2023-09-01,Zona teraduk pasut,sst_grad,0.0073106247,degC/km
+2023-10-01,Zona teraduk pasut,sst_grad,0.008042736,degC/km
+2023-11-01,Zona teraduk pasut,sst_grad,0.008412715,degC/km
+2023-12-01,Zona teraduk pasut,sst_grad,0.0074473014,degC/km
+2024-01-01,Zona teraduk pasut,sst_grad,0.0060363146,degC/km
+2024-02-01,Zona teraduk pasut,sst_grad,0.0043433486,degC/km
+2024-03-01,Zona teraduk pasut,sst_grad,0.004050975,degC/km
+2024-04-01,Zona teraduk pasut,sst_grad,0.00438259,degC/km
+2024-05-01,Zona teraduk pasut,sst_grad,0.00492583,degC/km
+2024-06-01,Zona teraduk pasut,sst_grad,0.0064289784,degC/km
+2024-07-01,Zona teraduk pasut,sst_grad,0.005572841,degC/km
+2024-08-01,Zona teraduk pasut,sst_grad,0.0057638674,degC/km
+2024-09-01,Zona teraduk pasut,sst_grad,0.0059741987,degC/km
+2024-10-01,Zona teraduk pasut,sst_grad,0.0069211964,degC/km
+2024-11-01,Zona teraduk pasut,sst_grad,0.0074507543,degC/km
+2024-12-01,Zona teraduk pasut,sst_grad,0.0059900214,degC/km
+2015-01-01,Zona front pasut,sst_grad,0.0054968633,degC/km
+2015-02-01,Zona front pasut,sst_grad,0.005751957,degC/km
+2015-03-01,Zona front pasut,sst_grad,0.0042374167,degC/km
+2015-04-01,Zona front pasut,sst_grad,0.005385778,degC/km
+2015-05-01,Zona front pasut,sst_grad,0.0044439496,degC/km
+2015-06-01,Zona front pasut,sst_grad,0.0055928803,degC/km
+2015-07-01,Zona front pasut,sst_grad,0.006472793,degC/km
+2015-08-01,Zona front pasut,sst_grad,0.0063139717,degC/km
+2015-09-01,Zona front pasut,sst_grad,0.0068810596,degC/km
+2015-10-01,Zona front pasut,sst_grad,0.008589673,degC/km
+2015-11-01,Zona front pasut,sst_grad,0.0069867265,degC/km
+2015-12-01,Zona front pasut,sst_grad,0.006772787,degC/km
+2016-01-01,Zona front pasut,sst_grad,0.0058315764,degC/km
+2016-02-01,Zona front pasut,sst_grad,0.0057642623,degC/km
+2016-03-01,Zona front pasut,sst_grad,0.005487972,degC/km
+2016-04-01,Zona front pasut,sst_grad,0.004876033,degC/km
+2016-05-01,Zona front pasut,sst_grad,0.0051042796,degC/km
+2016-06-01,Zona front pasut,sst_grad,0.006503414,degC/km
+2016-07-01,Zona front pasut,sst_grad,0.0060211765,degC/km
+2016-08-01,Zona front pasut,sst_grad,0.005250872,degC/km
+2016-09-01,Zona front pasut,sst_grad,0.0068306886,degC/km
+2016-10-01,Zona front pasut,sst_grad,0.0065761204,degC/km
+2016-11-01,Zona front pasut,sst_grad,0.0065962323,degC/km
+2016-12-01,Zona front pasut,sst_grad,0.0061676856,degC/km
+2017-01-01,Zona front pasut,sst_grad,0.006645823,degC/km
+2017-02-01,Zona front pasut,sst_grad,0.0051203696,degC/km
+2017-03-01,Zona front pasut,sst_grad,0.00447288,degC/km
+2017-04-01,Zona front pasut,sst_grad,0.004209214,degC/km
+2017-05-01,Zona front pasut,sst_grad,0.0040519806,degC/km
+2017-06-01,Zona front pasut,sst_grad,0.005093264,degC/km
+2017-07-01,Zona front pasut,sst_grad,0.00527816,degC/km
+2017-08-01,Zona front pasut,sst_grad,0.004465304,degC/km
+2017-09-01,Zona front pasut,sst_grad,0.005207211,degC/km
+2017-10-01,Zona front pasut,sst_grad,0.0060680206,degC/km
+2017-11-01,Zona front pasut,sst_grad,0.0054682344,degC/km
+2017-12-01,Zona front pasut,sst_grad,0.006012991,degC/km
+2018-01-01,Zona front pasut,sst_grad,0.0052361134,degC/km
+2018-02-01,Zona front pasut,sst_grad,0.0053100693,degC/km
+2018-03-01,Zona front pasut,sst_grad,0.0037293253,degC/km
+2018-04-01,Zona front pasut,sst_grad,0.00436552,degC/km
+2018-05-01,Zona front pasut,sst_grad,0.0047934945,degC/km
+2018-06-01,Zona front pasut,sst_grad,0.0048952918,degC/km
+2018-07-01,Zona front pasut,sst_grad,0.004941199,degC/km
+2018-08-01,Zona front pasut,sst_grad,0.004878649,degC/km
+2018-09-01,Zona front pasut,sst_grad,0.004864294,degC/km
+2018-10-01,Zona front pasut,sst_grad,0.0057538208,degC/km
+2018-11-01,Zona front pasut,sst_grad,0.006563046,degC/km
+2018-12-01,Zona front pasut,sst_grad,0.0050740237,degC/km
+2019-01-01,Zona front pasut,sst_grad,0.004503529,degC/km
+2019-02-01,Zona front pasut,sst_grad,0.0042299167,degC/km
+2019-03-01,Zona front pasut,sst_grad,0.0032916993,degC/km
+2019-04-01,Zona front pasut,sst_grad,0.0033225894,degC/km
+2019-05-01,Zona front pasut,sst_grad,0.0036599801,degC/km
+2019-06-01,Zona front pasut,sst_grad,0.004852139,degC/km
+2019-07-01,Zona front pasut,sst_grad,0.0071822717,degC/km
+2019-08-01,Zona front pasut,sst_grad,0.006893894,degC/km
+2019-09-01,Zona front pasut,sst_grad,0.00737295,degC/km
+2019-10-01,Zona front pasut,sst_grad,0.006441669,degC/km
+2019-11-01,Zona front pasut,sst_grad,0.0070115402,degC/km
+2019-12-01,Zona front pasut,sst_grad,0.007711591,degC/km
+2020-01-01,Zona front pasut,sst_grad,0.005401015,degC/km
+2020-02-01,Zona front pasut,sst_grad,0.0054178247,degC/km
+2020-03-01,Zona front pasut,sst_grad,0.005306343,degC/km
+2020-04-01,Zona front pasut,sst_grad,0.0036075944,degC/km
+2020-05-01,Zona front pasut,sst_grad,0.0043943673,degC/km
+2020-06-01,Zona front pasut,sst_grad,0.0052965474,degC/km
+2020-07-01,Zona front pasut,sst_grad,0.005132224,degC/km
+2020-08-01,Zona front pasut,sst_grad,0.005339877,degC/km
+2020-09-01,Zona front pasut,sst_grad,0.005148649,degC/km
+2020-10-01,Zona front pasut,sst_grad,0.006307724,degC/km
+2020-11-01,Zona front pasut,sst_grad,0.0067790197,degC/km
+2020-12-01,Zona front pasut,sst_grad,0.006437303,degC/km
+2021-01-01,Zona front pasut,sst_grad,0.0051388596,degC/km
+2021-02-01,Zona front pasut,sst_grad,0.0042043948,degC/km
+2021-03-01,Zona front pasut,sst_grad,0.0044258987,degC/km
+2021-04-01,Zona front pasut,sst_grad,0.0038524985,degC/km
+2021-05-01,Zona front pasut,sst_grad,0.003998454,degC/km
+2021-06-01,Zona front pasut,sst_grad,0.004068246,degC/km
+2021-07-01,Zona front pasut,sst_grad,0.0040453617,degC/km
+2021-08-01,Zona front pasut,sst_grad,0.004564653,degC/km
+2021-09-01,Zona front pasut,sst_grad,0.0055167335,degC/km
+2021-10-01,Zona front pasut,sst_grad,0.0062771067,degC/km
+2021-11-01,Zona front pasut,sst_grad,0.006903204,degC/km
+2021-12-01,Zona front pasut,sst_grad,0.006142755,degC/km
+2022-01-01,Zona front pasut,sst_grad,0.0038721366,degC/km
+2022-02-01,Zona front pasut,sst_grad,0.0042247064,degC/km
+2022-03-01,Zona front pasut,sst_grad,0.0041567213,degC/km
+2022-04-01,Zona front pasut,sst_grad,0.0043376614,degC/km
+2022-05-01,Zona front pasut,sst_grad,0.0036780373,degC/km
+2022-06-01,Zona front pasut,sst_grad,0.0045792097,degC/km
+2022-07-01,Zona front pasut,sst_grad,0.0057168864,degC/km
+2022-08-01,Zona front pasut,sst_grad,0.0045411815,degC/km
+2022-09-01,Zona front pasut,sst_grad,0.004870343,degC/km
+2022-10-01,Zona front pasut,sst_grad,0.006441895,degC/km
+2022-11-01,Zona front pasut,sst_grad,0.007702075,degC/km
+2022-12-01,Zona front pasut,sst_grad,0.004825201,degC/km
+2023-01-01,Zona front pasut,sst_grad,0.003916859,degC/km
+2023-02-01,Zona front pasut,sst_grad,0.0035532173,degC/km
+2023-03-01,Zona front pasut,sst_grad,0.003478738,degC/km
+2023-04-01,Zona front pasut,sst_grad,0.0032250613,degC/km
+2023-05-01,Zona front pasut,sst_grad,0.0035431792,degC/km
+2023-06-01,Zona front pasut,sst_grad,0.0043252613,degC/km
+2023-07-01,Zona front pasut,sst_grad,0.0041147596,degC/km
+2023-08-01,Zona front pasut,sst_grad,0.0045036734,degC/km
+2023-09-01,Zona front pasut,sst_grad,0.0050777453,degC/km
+2023-10-01,Zona front pasut,sst_grad,0.004956555,degC/km
+2023-11-01,Zona front pasut,sst_grad,0.005688839,degC/km
+2023-12-01,Zona front pasut,sst_grad,0.0055952347,degC/km
+2024-01-01,Zona front pasut,sst_grad,0.0054823724,degC/km
+2024-02-01,Zona front pasut,sst_grad,0.0043240283,degC/km
+2024-03-01,Zona front pasut,sst_grad,0.0033462476,degC/km
+2024-04-01,Zona front pasut,sst_grad,0.00381326,degC/km
+2024-05-01,Zona front pasut,sst_grad,0.0033330894,degC/km
+2024-06-01,Zona front pasut,sst_grad,0.0048615905,degC/km
+2024-07-01,Zona front pasut,sst_grad,0.004380313,degC/km
+2024-08-01,Zona front pasut,sst_grad,0.004124088,degC/km
+2024-09-01,Zona front pasut,sst_grad,0.004246747,degC/km
+2024-10-01,Zona front pasut,sst_grad,0.006518575,degC/km
+2024-11-01,Zona front pasut,sst_grad,0.006768025,degC/km
+2024-12-01,Zona front pasut,sst_grad,0.0056077093,degC/km
+2015-01-01,Zona berlapis (paparan),sst_grad,0.004223346,degC/km
+2015-02-01,Zona berlapis (paparan),sst_grad,0.004358749,degC/km
+2015-03-01,Zona berlapis (paparan),sst_grad,0.003657625,degC/km
+2015-04-01,Zona berlapis (paparan),sst_grad,0.00418136,degC/km
+2015-05-01,Zona berlapis (paparan),sst_grad,0.0036789724,degC/km
+2015-06-01,Zona berlapis (paparan),sst_grad,0.0048802597,degC/km
+2015-07-01,Zona berlapis (paparan),sst_grad,0.0052036964,degC/km
+2015-08-01,Zona berlapis (paparan),sst_grad,0.0053711357,degC/km
+2015-09-01,Zona berlapis (paparan),sst_grad,0.0051107844,degC/km
+2015-10-01,Zona berlapis (paparan),sst_grad,0.0068098386,degC/km
+2015-11-01,Zona berlapis (paparan),sst_grad,0.0054516294,degC/km
+2015-12-01,Zona berlapis (paparan),sst_grad,0.004878515,degC/km
+2016-01-01,Zona berlapis (paparan),sst_grad,0.003993268,degC/km
+2016-02-01,Zona berlapis (paparan),sst_grad,0.004784151,degC/km
+2016-03-01,Zona berlapis (paparan),sst_grad,0.0044022934,degC/km
+2016-04-01,Zona berlapis (paparan),sst_grad,0.003928963,degC/km
+2016-05-01,Zona berlapis (paparan),sst_grad,0.004495019,degC/km
+2016-06-01,Zona berlapis (paparan),sst_grad,0.005595614,degC/km
+2016-07-01,Zona berlapis (paparan),sst_grad,0.0066136178,degC/km
+2016-08-01,Zona berlapis (paparan),sst_grad,0.004855668,degC/km
+2016-09-01,Zona berlapis (paparan),sst_grad,0.00567626,degC/km
+2016-10-01,Zona berlapis (paparan),sst_grad,0.0061586797,degC/km
+2016-11-01,Zona berlapis (paparan),sst_grad,0.0053588743,degC/km
+2016-12-01,Zona berlapis (paparan),sst_grad,0.0049294536,degC/km
+2017-01-01,Zona berlapis (paparan),sst_grad,0.0046949466,degC/km
+2017-02-01,Zona berlapis (paparan),sst_grad,0.0038307295,degC/km
+2017-03-01,Zona berlapis (paparan),sst_grad,0.0035050635,degC/km
+2017-04-01,Zona berlapis (paparan),sst_grad,0.0031666409,degC/km
+2017-05-01,Zona berlapis (paparan),sst_grad,0.003467769,degC/km
+2017-06-01,Zona berlapis (paparan),sst_grad,0.00426983,degC/km
+2017-07-01,Zona berlapis (paparan),sst_grad,0.0044574062,degC/km
+2017-08-01,Zona berlapis (paparan),sst_grad,0.004172957,degC/km
+2017-09-01,Zona berlapis (paparan),sst_grad,0.0044364273,degC/km
+2017-10-01,Zona berlapis (paparan),sst_grad,0.0055246428,degC/km
+2017-11-01,Zona berlapis (paparan),sst_grad,0.004940651,degC/km
+2017-12-01,Zona berlapis (paparan),sst_grad,0.004467376,degC/km
+2018-01-01,Zona berlapis (paparan),sst_grad,0.005008672,degC/km
+2018-02-01,Zona berlapis (paparan),sst_grad,0.0044721654,degC/km
+2018-03-01,Zona berlapis (paparan),sst_grad,0.003059686,degC/km
+2018-04-01,Zona berlapis (paparan),sst_grad,0.0038287984,degC/km
+2018-05-01,Zona berlapis (paparan),sst_grad,0.0039979247,degC/km
+2018-06-01,Zona berlapis (paparan),sst_grad,0.0041271187,degC/km
+2018-07-01,Zona berlapis (paparan),sst_grad,0.004330322,degC/km
+2018-08-01,Zona berlapis (paparan),sst_grad,0.004244461,degC/km
+2018-09-01,Zona berlapis (paparan),sst_grad,0.0045606485,degC/km
+2018-10-01,Zona berlapis (paparan),sst_grad,0.00575171,degC/km
+2018-11-01,Zona berlapis (paparan),sst_grad,0.0055381805,degC/km
+2018-12-01,Zona berlapis (paparan),sst_grad,0.004166164,degC/km
+2019-01-01,Zona berlapis (paparan),sst_grad,0.0044460273,degC/km
+2019-02-01,Zona berlapis (paparan),sst_grad,0.003275425,degC/km
+2019-03-01,Zona berlapis (paparan),sst_grad,0.0033963036,degC/km
+2019-04-01,Zona berlapis (paparan),sst_grad,0.0031050409,degC/km
+2019-05-01,Zona berlapis (paparan),sst_grad,0.0033831438,degC/km
+2019-06-01,Zona berlapis (paparan),sst_grad,0.0046353433,degC/km
+2019-07-01,Zona berlapis (paparan),sst_grad,0.0057504294,degC/km
+2019-08-01,Zona berlapis (paparan),sst_grad,0.005939738,degC/km
+2019-09-01,Zona berlapis (paparan),sst_grad,0.0056608524,degC/km
+2019-10-01,Zona berlapis (paparan),sst_grad,0.0045190593,degC/km
+2019-11-01,Zona berlapis (paparan),sst_grad,0.005430949,degC/km
+2019-12-01,Zona berlapis (paparan),sst_grad,0.006402302,degC/km
+2020-01-01,Zona berlapis (paparan),sst_grad,0.0052709193,degC/km
+2020-02-01,Zona berlapis (paparan),sst_grad,0.004029408,degC/km
+2020-03-01,Zona berlapis (paparan),sst_grad,0.004036307,degC/km
+2020-04-01,Zona berlapis (paparan),sst_grad,0.0033692177,degC/km
+2020-05-01,Zona berlapis (paparan),sst_grad,0.004013848,degC/km
+2020-06-01,Zona berlapis (paparan),sst_grad,0.004985986,degC/km
+2020-07-01,Zona berlapis (paparan),sst_grad,0.004680382,degC/km
+2020-08-01,Zona berlapis (paparan),sst_grad,0.00418788,degC/km
+2020-09-01,Zona berlapis (paparan),sst_grad,0.004465907,degC/km
+2020-10-01,Zona berlapis (paparan),sst_grad,0.006317151,degC/km
+2020-11-01,Zona berlapis (paparan),sst_grad,0.0050992058,degC/km
+2020-12-01,Zona berlapis (paparan),sst_grad,0.005938686,degC/km
+2021-01-01,Zona berlapis (paparan),sst_grad,0.004193319,degC/km
+2021-02-01,Zona berlapis (paparan),sst_grad,0.0032417495,degC/km
+2021-03-01,Zona berlapis (paparan),sst_grad,0.0036251957,degC/km
+2021-04-01,Zona berlapis (paparan),sst_grad,0.0031815523,degC/km
+2021-05-01,Zona berlapis (paparan),sst_grad,0.0033347823,degC/km
+2021-06-01,Zona berlapis (paparan),sst_grad,0.0041591823,degC/km
+2021-07-01,Zona berlapis (paparan),sst_grad,0.0045732013,degC/km
+2021-08-01,Zona berlapis (paparan),sst_grad,0.004656977,degC/km
+2021-09-01,Zona berlapis (paparan),sst_grad,0.004882368,degC/km
+2021-10-01,Zona berlapis (paparan),sst_grad,0.00639568,degC/km
+2021-11-01,Zona berlapis (paparan),sst_grad,0.006189803,degC/km
+2021-12-01,Zona berlapis (paparan),sst_grad,0.005263684,degC/km
+2022-01-01,Zona berlapis (paparan),sst_grad,0.0035660174,degC/km
+2022-02-01,Zona berlapis (paparan),sst_grad,0.0042422563,degC/km
+2022-03-01,Zona berlapis (paparan),sst_grad,0.0042045894,degC/km
+2022-04-01,Zona berlapis (paparan),sst_grad,0.003996047,degC/km
+2022-05-01,Zona berlapis (paparan),sst_grad,0.0036803605,degC/km
+2022-06-01,Zona berlapis (paparan),sst_grad,0.005136739,degC/km
+2022-07-01,Zona berlapis (paparan),sst_grad,0.005019342,degC/km
+2022-08-01,Zona berlapis (paparan),sst_grad,0.0043189265,degC/km
+2022-09-01,Zona berlapis (paparan),sst_grad,0.004748883,degC/km
+2022-10-01,Zona berlapis (paparan),sst_grad,0.0062666647,degC/km
+2022-11-01,Zona berlapis (paparan),sst_grad,0.005968866,degC/km
+2022-12-01,Zona berlapis (paparan),sst_grad,0.005768852,degC/km
+2023-01-01,Zona berlapis (paparan),sst_grad,0.0030489014,degC/km
+2023-02-01,Zona berlapis (paparan),sst_grad,0.0032115087,degC/km
+2023-03-01,Zona berlapis (paparan),sst_grad,0.0031988602,degC/km
+2023-04-01,Zona berlapis (paparan),sst_grad,0.0034409,degC/km
+2023-05-01,Zona berlapis (paparan),sst_grad,0.00321653,degC/km
+2023-06-01,Zona berlapis (paparan),sst_grad,0.0036853126,degC/km
+2023-07-01,Zona berlapis (paparan),sst_grad,0.004172104,degC/km
+2023-08-01,Zona berlapis (paparan),sst_grad,0.0046584234,degC/km
+2023-09-01,Zona berlapis (paparan),sst_grad,0.004678612,degC/km
+2023-10-01,Zona berlapis (paparan),sst_grad,0.004227148,degC/km
+2023-11-01,Zona berlapis (paparan),sst_grad,0.00431912,degC/km
+2023-12-01,Zona berlapis (paparan),sst_grad,0.0051201703,degC/km
+2024-01-01,Zona berlapis (paparan),sst_grad,0.005802704,degC/km
+2024-02-01,Zona berlapis (paparan),sst_grad,0.0036098333,degC/km
+2024-03-01,Zona berlapis (paparan),sst_grad,0.0034328832,degC/km
+2024-04-01,Zona berlapis (paparan),sst_grad,0.0031835746,degC/km
+2024-05-01,Zona berlapis (paparan),sst_grad,0.0028938258,degC/km
+2024-06-01,Zona berlapis (paparan),sst_grad,0.0042717606,degC/km
+2024-07-01,Zona berlapis (paparan),sst_grad,0.0046342197,degC/km
+2024-08-01,Zona berlapis (paparan),sst_grad,0.0039894176,degC/km
+2024-09-01,Zona berlapis (paparan),sst_grad,0.0035357876,degC/km
+2024-10-01,Zona berlapis (paparan),sst_grad,0.005205417,degC/km
+2024-11-01,Zona berlapis (paparan),sst_grad,0.0053357137,degC/km
+2024-12-01,Zona berlapis (paparan),sst_grad,0.004869802,degC/km
+2015-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004207728,degC/km
+2015-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0032065867,degC/km
+2015-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.002930482,degC/km
+2015-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0051070997,degC/km
+2015-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0044429256,degC/km
+2015-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0057070623,degC/km
+2015-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0068044597,degC/km
+2015-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0051222695,degC/km
+2015-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006822478,degC/km
+2015-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.007529887,degC/km
+2015-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.008437128,degC/km
+2015-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006249671,degC/km
+2016-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005710617,degC/km
+2016-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0048005763,degC/km
+2016-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004921915,degC/km
+2016-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0058613517,degC/km
+2016-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.008565891,degC/km
+2016-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0071926666,degC/km
+2016-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0058806394,degC/km
+2016-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004624303,degC/km
+2016-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0065503707,degC/km
+2016-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006862513,degC/km
+2016-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0070091276,degC/km
+2016-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0055396105,degC/km
+2017-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038994434,degC/km
+2017-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.003984553,degC/km
+2017-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005104388,degC/km
+2017-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0030454844,degC/km
+2017-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004319556,degC/km
+2017-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005156688,degC/km
+2017-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006326249,degC/km
+2017-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004076855,degC/km
+2017-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004499281,degC/km
+2017-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005706798,degC/km
+2017-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005424641,degC/km
+2017-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0046708784,degC/km
+2018-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0045724716,degC/km
+2018-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0045908913,degC/km
+2018-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0035352274,degC/km
+2018-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0032477975,degC/km
+2018-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004274625,degC/km
+2018-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0057221735,degC/km
+2018-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005334961,degC/km
+2018-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005011642,degC/km
+2018-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0049873637,degC/km
+2018-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0043550874,degC/km
+2018-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0061300816,degC/km
+2018-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0037100383,degC/km
+2019-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.00394117,degC/km
+2019-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004721827,degC/km
+2019-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004915947,degC/km
+2019-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038389715,degC/km
+2019-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0041882806,degC/km
+2019-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0046737734,degC/km
+2019-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005868713,degC/km
+2019-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0043680407,degC/km
+2019-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005027152,degC/km
+2019-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006583727,degC/km
+2019-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006326886,degC/km
+2019-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.008199295,degC/km
+2020-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0039514536,degC/km
+2020-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0046581803,degC/km
+2020-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0053700176,degC/km
+2020-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0039619347,degC/km
+2020-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0039127734,degC/km
+2020-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0049507204,degC/km
+2020-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0042270524,degC/km
+2020-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0037935625,degC/km
+2020-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038482354,degC/km
+2020-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0075506,degC/km
+2020-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.007025629,degC/km
+2020-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0065100384,degC/km
+2021-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0053709946,degC/km
+2021-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.003549047,degC/km
+2021-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0045237145,degC/km
+2021-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0043459665,degC/km
+2021-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038637787,degC/km
+2021-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004842193,degC/km
+2021-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006582334,degC/km
+2021-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004827716,degC/km
+2021-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0076305517,degC/km
+2021-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0068148095,degC/km
+2021-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0054124244,degC/km
+2021-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0053514456,degC/km
+2022-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.003426017,degC/km
+2022-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0041694897,degC/km
+2022-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038718171,degC/km
+2022-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.00511695,degC/km
+2022-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0036262602,degC/km
+2022-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0058931136,degC/km
+2022-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004479511,degC/km
+2022-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0056169676,degC/km
+2022-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.006414453,degC/km
+2022-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0069185067,degC/km
+2022-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.005794816,degC/km
+2022-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.00535174,degC/km
+2023-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0037399987,degC/km
+2023-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0033518246,degC/km
+2023-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0035592709,degC/km
+2023-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0029531722,degC/km
+2023-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0037424497,degC/km
+2023-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.003152425,degC/km
+2023-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.003780928,degC/km
+2023-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0043675443,degC/km
+2023-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038472193,degC/km
+2023-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0048516258,degC/km
+2023-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0044199587,degC/km
+2023-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0038120064,degC/km
+2024-01-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0048363646,degC/km
+2024-02-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0039124363,degC/km
+2024-03-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0031461078,degC/km
+2024-04-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.00304833,degC/km
+2024-05-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004029112,degC/km
+2024-06-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.004178398,degC/km
+2024-07-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0037267213,degC/km
+2024-08-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0034430032,degC/km
+2024-09-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0047739586,degC/km
+2024-10-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0059389644,degC/km
+2024-11-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0051488196,degC/km
+2024-12-01,Tepi paparan/laut dalam (>200 m),sst_grad,0.0039827754,degC/km

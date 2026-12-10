@@ -1,0 +1,1835 @@
+date,region,variable,value,unit
+2015-01-01,Domain Arafura,sla,23.558494567871094,cm
+2015-02-01,Domain Arafura,sla,21.015283584594727,cm
+2015-03-01,Domain Arafura,sla,16.75305938720703,cm
+2015-04-01,Domain Arafura,sla,6.366644859313965,cm
+2015-05-01,Domain Arafura,sla,-6.0805559158325195,cm
+2015-06-01,Domain Arafura,sla,-12.066948890686035,cm
+2015-07-01,Domain Arafura,sla,-18.661813735961914,cm
+2015-08-01,Domain Arafura,sla,-20.974912643432617,cm
+2015-09-01,Domain Arafura,sla,-17.843252182006836,cm
+2015-10-01,Domain Arafura,sla,-16.169628143310547,cm
+2015-11-01,Domain Arafura,sla,-7.341470718383789,cm
+2015-12-01,Domain Arafura,sla,4.210884094238281,cm
+2016-01-01,Domain Arafura,sla,4.478267192840576,cm
+2016-02-01,Domain Arafura,sla,10.532732963562012,cm
+2016-03-01,Domain Arafura,sla,10.23286247253418,cm
+2016-04-01,Domain Arafura,sla,3.177701473236084,cm
+2016-05-01,Domain Arafura,sla,2.0138092041015625,cm
+2016-06-01,Domain Arafura,sla,2.6283512115478516,cm
+2016-07-01,Domain Arafura,sla,-4.175089359283447,cm
+2016-08-01,Domain Arafura,sla,-6.0583086013793945,cm
+2016-09-01,Domain Arafura,sla,1.9367800951004028,cm
+2016-10-01,Domain Arafura,sla,6.809757709503174,cm
+2016-11-01,Domain Arafura,sla,14.000494956970215,cm
+2016-12-01,Domain Arafura,sla,19.471952438354492,cm
+2017-01-01,Domain Arafura,sla,22.60511016845703,cm
+2017-02-01,Domain Arafura,sla,22.450422286987305,cm
+2017-03-01,Domain Arafura,sla,18.718914031982422,cm
+2017-04-01,Domain Arafura,sla,16.477569580078125,cm
+2017-05-01,Domain Arafura,sla,5.233256816864014,cm
+2017-06-01,Domain Arafura,sla,0.07305709272623062,cm
+2017-07-01,Domain Arafura,sla,-3.850287437438965,cm
+2017-08-01,Domain Arafura,sla,-8.555272102355957,cm
+2017-09-01,Domain Arafura,sla,-4.9527106285095215,cm
+2017-10-01,Domain Arafura,sla,7.901122570037842,cm
+2017-11-01,Domain Arafura,sla,13.788079261779785,cm
+2017-12-01,Domain Arafura,sla,19.936880111694336,cm
+2018-01-01,Domain Arafura,sla,24.682918548583984,cm
+2018-02-01,Domain Arafura,sla,25.49742317199707,cm
+2018-03-01,Domain Arafura,sla,23.35055160522461,cm
+2018-04-01,Domain Arafura,sla,11.555131912231445,cm
+2018-05-01,Domain Arafura,sla,1.1923742294311523,cm
+2018-06-01,Domain Arafura,sla,-2.594754695892334,cm
+2018-07-01,Domain Arafura,sla,-5.39055871963501,cm
+2018-08-01,Domain Arafura,sla,-5.9963178634643555,cm
+2018-09-01,Domain Arafura,sla,-6.065758228302002,cm
+2018-10-01,Domain Arafura,sla,-1.4561285972595215,cm
+2018-11-01,Domain Arafura,sla,4.188696384429932,cm
+2018-12-01,Domain Arafura,sla,16.563766479492188,cm
+2019-01-01,Domain Arafura,sla,19.408615112304688,cm
+2019-02-01,Domain Arafura,sla,20.708786010742188,cm
+2019-03-01,Domain Arafura,sla,18.16207504272461,cm
+2019-04-01,Domain Arafura,sla,9.276588439941406,cm
+2019-05-01,Domain Arafura,sla,-0.28252702951431274,cm
+2019-06-01,Domain Arafura,sla,-9.978352546691895,cm
+2019-07-01,Domain Arafura,sla,-13.939040184020996,cm
+2019-08-01,Domain Arafura,sla,-15.874592781066895,cm
+2019-09-01,Domain Arafura,sla,-14.992566108703613,cm
+2019-10-01,Domain Arafura,sla,-7.42915678024292,cm
+2019-11-01,Domain Arafura,sla,2.1331241130828857,cm
+2019-12-01,Domain Arafura,sla,6.498833179473877,cm
+2020-01-01,Domain Arafura,sla,14.541146278381348,cm
+2020-02-01,Domain Arafura,sla,17.781436920166016,cm
+2020-03-01,Domain Arafura,sla,13.476935386657715,cm
+2020-04-01,Domain Arafura,sla,10.042570114135742,cm
+2020-05-01,Domain Arafura,sla,1.8133649826049805,cm
+2020-06-01,Domain Arafura,sla,-1.6740411520004272,cm
+2020-07-01,Domain Arafura,sla,-5.608619689941406,cm
+2020-08-01,Domain Arafura,sla,-3.3737218379974365,cm
+2020-09-01,Domain Arafura,sla,-2.0136163234710693,cm
+2020-10-01,Domain Arafura,sla,7.764810562133789,cm
+2020-11-01,Domain Arafura,sla,13.848374366760254,cm
+2020-12-01,Domain Arafura,sla,26.119670867919922,cm
+2021-01-01,Domain Arafura,sla,29.12222671508789,cm
+2021-02-01,Domain Arafura,sla,34.494327545166016,cm
+2021-03-01,Domain Arafura,sla,25.692115783691406,cm
+2021-04-01,Domain Arafura,sla,20.126272201538086,cm
+2021-05-01,Domain Arafura,sla,6.158259868621826,cm
+2021-06-01,Domain Arafura,sla,2.4045183658599854,cm
+2021-07-01,Domain Arafura,sla,4.103812217712402,cm
+2021-08-01,Domain Arafura,sla,-0.4211232364177704,cm
+2021-09-01,Domain Arafura,sla,1.6913707256317139,cm
+2021-10-01,Domain Arafura,sla,13.400372505187988,cm
+2021-11-01,Domain Arafura,sla,20.20941925048828,cm
+2021-12-01,Domain Arafura,sla,31.29755401611328,cm
+2022-01-01,Domain Arafura,sla,28.708860397338867,cm
+2022-02-01,Domain Arafura,sla,27.6635799407959,cm
+2022-03-01,Domain Arafura,sla,27.624778747558594,cm
+2022-04-01,Domain Arafura,sla,23.067325592041016,cm
+2022-05-01,Domain Arafura,sla,17.659469604492188,cm
+2022-06-01,Domain Arafura,sla,14.659951210021973,cm
+2022-07-01,Domain Arafura,sla,6.522491455078125,cm
+2022-08-01,Domain Arafura,sla,5.278582572937012,cm
+2022-09-01,Domain Arafura,sla,12.784756660461426,cm
+2022-10-01,Domain Arafura,sla,19.445199966430664,cm
+2022-11-01,Domain Arafura,sla,23.16718864440918,cm
+2022-12-01,Domain Arafura,sla,27.783430099487305,cm
+2023-01-01,Domain Arafura,sla,33.60748291015625,cm
+2023-02-01,Domain Arafura,sla,34.48846435546875,cm
+2023-03-01,Domain Arafura,sla,29.337100982666016,cm
+2023-04-01,Domain Arafura,sla,20.776456832885742,cm
+2023-05-01,Domain Arafura,sla,6.453696250915527,cm
+2023-06-01,Domain Arafura,sla,2.3845744132995605,cm
+2023-07-01,Domain Arafura,sla,-4.988783359527588,cm
+2023-08-01,Domain Arafura,sla,-12.72948169708252,cm
+2023-09-01,Domain Arafura,sla,-10.214969635009766,cm
+2023-10-01,Domain Arafura,sla,-5.108362674713135,cm
+2023-11-01,Domain Arafura,sla,-2.482982873916626,cm
+2023-12-01,Domain Arafura,sla,8.118724822998047,cm
+2024-01-01,Domain Arafura,sla,16.575401306152344,cm
+2024-02-01,Domain Arafura,sla,20.14973258972168,cm
+2024-03-01,Domain Arafura,sla,21.05447769165039,cm
+2024-04-01,Domain Arafura,sla,12.596562385559082,cm
+2024-05-01,Domain Arafura,sla,2.715566396713257,cm
+2024-06-01,Domain Arafura,sla,0.06284995377063751,cm
+2024-07-01,Domain Arafura,sla,-3.3838858604431152,cm
+2024-08-01,Domain Arafura,sla,-4.212865352630615,cm
+2024-09-01,Domain Arafura,sla,-0.5047785639762878,cm
+2024-10-01,Domain Arafura,sla,6.997727870941162,cm
+2024-11-01,Domain Arafura,sla,13.151839256286621,cm
+2024-12-01,Domain Arafura,sla,27.869569778442383,cm
+2015-01-01,Zona teraduk pasut,sla,27.721435546875,cm
+2015-02-01,Zona teraduk pasut,sla,25.855497360229492,cm
+2015-03-01,Zona teraduk pasut,sla,20.716442108154297,cm
+2015-04-01,Zona teraduk pasut,sla,7.97929573059082,cm
+2015-05-01,Zona teraduk pasut,sla,-7.63455057144165,cm
+2015-06-01,Zona teraduk pasut,sla,-15.054986953735352,cm
+2015-07-01,Zona teraduk pasut,sla,-21.51874351501465,cm
+2015-08-01,Zona teraduk pasut,sla,-23.612213134765625,cm
+2015-09-01,Zona teraduk pasut,sla,-20.35761070251465,cm
+2015-10-01,Zona teraduk pasut,sla,-18.342010498046875,cm
+2015-11-01,Zona teraduk pasut,sla,-7.2127180099487305,cm
+2015-12-01,Zona teraduk pasut,sla,6.806939125061035,cm
+2016-01-01,Zona teraduk pasut,sla,7.094995975494385,cm
+2016-02-01,Zona teraduk pasut,sla,13.662627220153809,cm
+2016-03-01,Zona teraduk pasut,sla,13.3902006149292,cm
+2016-04-01,Zona teraduk pasut,sla,4.0416789054870605,cm
+2016-05-01,Zona teraduk pasut,sla,1.7156708240509033,cm
+2016-06-01,Zona teraduk pasut,sla,1.4365606307983398,cm
+2016-07-01,Zona teraduk pasut,sla,-6.440773010253906,cm
+2016-08-01,Zona teraduk pasut,sla,-8.311963081359863,cm
+2016-09-01,Zona teraduk pasut,sla,1.11130952835083,cm
+2016-10-01,Zona teraduk pasut,sla,6.21214485168457,cm
+2016-11-01,Zona teraduk pasut,sla,14.246562004089355,cm
+2016-12-01,Zona teraduk pasut,sla,21.389822006225586,cm
+2017-01-01,Zona teraduk pasut,sla,25.62509536743164,cm
+2017-02-01,Zona teraduk pasut,sla,25.98688507080078,cm
+2017-03-01,Zona teraduk pasut,sla,22.221912384033203,cm
+2017-04-01,Zona teraduk pasut,sla,18.63865852355957,cm
+2017-05-01,Zona teraduk pasut,sla,3.6536481380462646,cm
+2017-06-01,Zona teraduk pasut,sla,-2.431313991546631,cm
+2017-07-01,Zona teraduk pasut,sla,-6.777620315551758,cm
+2017-08-01,Zona teraduk pasut,sla,-11.076388359069824,cm
+2017-09-01,Zona teraduk pasut,sla,-6.937867164611816,cm
+2017-10-01,Zona teraduk pasut,sla,7.754343509674072,cm
+2017-11-01,Zona teraduk pasut,sla,13.956669807434082,cm
+2017-12-01,Zona teraduk pasut,sla,21.039697647094727,cm
+2018-01-01,Zona teraduk pasut,sla,27.116697311401367,cm
+2018-02-01,Zona teraduk pasut,sla,28.675031661987305,cm
+2018-03-01,Zona teraduk pasut,sla,27.283946990966797,cm
+2018-04-01,Zona teraduk pasut,sla,12.280792236328125,cm
+2018-05-01,Zona teraduk pasut,sla,-0.8606762290000916,cm
+2018-06-01,Zona teraduk pasut,sla,-5.468440055847168,cm
+2018-07-01,Zona teraduk pasut,sla,-8.433258056640625,cm
+2018-08-01,Zona teraduk pasut,sla,-8.273244857788086,cm
+2018-09-01,Zona teraduk pasut,sla,-8.145241737365723,cm
+2018-10-01,Zona teraduk pasut,sla,-2.749438524246216,cm
+2018-11-01,Zona teraduk pasut,sla,4.028860569000244,cm
+2018-12-01,Zona teraduk pasut,sla,20.15227699279785,cm
+2019-01-01,Zona teraduk pasut,sla,24.31354331970215,cm
+2019-02-01,Zona teraduk pasut,sla,25.156742095947266,cm
+2019-03-01,Zona teraduk pasut,sla,21.90833854675293,cm
+2019-04-01,Zona teraduk pasut,sla,10.316739082336426,cm
+2019-05-01,Zona teraduk pasut,sla,-2.0501513481140137,cm
+2019-06-01,Zona teraduk pasut,sla,-12.834857940673828,cm
+2019-07-01,Zona teraduk pasut,sla,-16.372995376586914,cm
+2019-08-01,Zona teraduk pasut,sla,-18.183034896850586,cm
+2019-09-01,Zona teraduk pasut,sla,-17.49121856689453,cm
+2019-10-01,Zona teraduk pasut,sla,-8.536276817321777,cm
+2019-11-01,Zona teraduk pasut,sla,1.9163601398468018,cm
+2019-12-01,Zona teraduk pasut,sla,7.038246154785156,cm
+2020-01-01,Zona teraduk pasut,sla,18.026222229003906,cm
+2020-02-01,Zona teraduk pasut,sla,22.610027313232422,cm
+2020-03-01,Zona teraduk pasut,sla,16.409692764282227,cm
+2020-04-01,Zona teraduk pasut,sla,10.880955696105957,cm
+2020-05-01,Zona teraduk pasut,sla,-0.02364014834165573,cm
+2020-06-01,Zona teraduk pasut,sla,-4.96642541885376,cm
+2020-07-01,Zona teraduk pasut,sla,-9.21510124206543,cm
+2020-08-01,Zona teraduk pasut,sla,-5.13631534576416,cm
+2020-09-01,Zona teraduk pasut,sla,-4.147562026977539,cm
+2020-10-01,Zona teraduk pasut,sla,7.051027297973633,cm
+2020-11-01,Zona teraduk pasut,sla,13.521806716918945,cm
+2020-12-01,Zona teraduk pasut,sla,28.428911209106445,cm
+2021-01-01,Zona teraduk pasut,sla,33.14126205444336,cm
+2021-02-01,Zona teraduk pasut,sla,39.45647048950195,cm
+2021-03-01,Zona teraduk pasut,sla,28.984054565429688,cm
+2021-04-01,Zona teraduk pasut,sla,22.319944381713867,cm
+2021-05-01,Zona teraduk pasut,sla,4.385889053344727,cm
+2021-06-01,Zona teraduk pasut,sla,0.4702654778957367,cm
+2021-07-01,Zona teraduk pasut,sla,2.554448127746582,cm
+2021-08-01,Zona teraduk pasut,sla,-1.9586944580078125,cm
+2021-09-01,Zona teraduk pasut,sla,-0.739743173122406,cm
+2021-10-01,Zona teraduk pasut,sla,13.29971694946289,cm
+2021-11-01,Zona teraduk pasut,sla,20.495161056518555,cm
+2021-12-01,Zona teraduk pasut,sla,34.488224029541016,cm
+2022-01-01,Zona teraduk pasut,sla,33.20148849487305,cm
+2022-02-01,Zona teraduk pasut,sla,31.520282745361328,cm
+2022-03-01,Zona teraduk pasut,sla,31.213300704956055,cm
+2022-04-01,Zona teraduk pasut,sla,24.56230926513672,cm
+2022-05-01,Zona teraduk pasut,sla,17.100746154785156,cm
+2022-06-01,Zona teraduk pasut,sla,13.170000076293945,cm
+2022-07-01,Zona teraduk pasut,sla,4.7796149253845215,cm
+2022-08-01,Zona teraduk pasut,sla,3.2779605388641357,cm
+2022-09-01,Zona teraduk pasut,sla,12.319755554199219,cm
+2022-10-01,Zona teraduk pasut,sla,18.53077507019043,cm
+2022-11-01,Zona teraduk pasut,sla,23.66836166381836,cm
+2022-12-01,Zona teraduk pasut,sla,30.31554412841797,cm
+2023-01-01,Zona teraduk pasut,sla,37.40379333496094,cm
+2023-02-01,Zona teraduk pasut,sla,38.889747619628906,cm
+2023-03-01,Zona teraduk pasut,sla,32.83138656616211,cm
+2023-04-01,Zona teraduk pasut,sla,22.374658584594727,cm
+2023-05-01,Zona teraduk pasut,sla,4.460752487182617,cm
+2023-06-01,Zona teraduk pasut,sla,0.3858502209186554,cm
+2023-07-01,Zona teraduk pasut,sla,-8.394330978393555,cm
+2023-08-01,Zona teraduk pasut,sla,-16.665855407714844,cm
+2023-09-01,Zona teraduk pasut,sla,-13.224438667297363,cm
+2023-10-01,Zona teraduk pasut,sla,-6.561940670013428,cm
+2023-11-01,Zona teraduk pasut,sla,-3.627274513244629,cm
+2023-12-01,Zona teraduk pasut,sla,11.238866806030273,cm
+2024-01-01,Zona teraduk pasut,sla,20.96396827697754,cm
+2024-02-01,Zona teraduk pasut,sla,23.64783477783203,cm
+2024-03-01,Zona teraduk pasut,sla,25.070362091064453,cm
+2024-04-01,Zona teraduk pasut,sla,14.014799118041992,cm
+2024-05-01,Zona teraduk pasut,sla,0.07169626653194427,cm
+2024-06-01,Zona teraduk pasut,sla,-3.2645230293273926,cm
+2024-07-01,Zona teraduk pasut,sla,-6.374043941497803,cm
+2024-08-01,Zona teraduk pasut,sla,-6.705654144287109,cm
+2024-09-01,Zona teraduk pasut,sla,-2.437554121017456,cm
+2024-10-01,Zona teraduk pasut,sla,5.883432865142822,cm
+2024-11-01,Zona teraduk pasut,sla,12.585826873779297,cm
+2024-12-01,Zona teraduk pasut,sla,30.73614501953125,cm
+2015-01-01,Zona front pasut,sla,24.110923767089844,cm
+2015-02-01,Zona front pasut,sla,21.102479934692383,cm
+2015-03-01,Zona front pasut,sla,16.68574333190918,cm
+2015-04-01,Zona front pasut,sla,6.112183570861816,cm
+2015-05-01,Zona front pasut,sla,-6.839130401611328,cm
+2015-06-01,Zona front pasut,sla,-12.261199951171875,cm
+2015-07-01,Zona front pasut,sla,-19.46744728088379,cm
+2015-08-01,Zona front pasut,sla,-21.17961311340332,cm
+2015-09-01,Zona front pasut,sla,-17.51700210571289,cm
+2015-10-01,Zona front pasut,sla,-15.848871231079102,cm
+2015-11-01,Zona front pasut,sla,-7.076270580291748,cm
+2015-12-01,Zona front pasut,sla,5.128256797790527,cm
+2016-01-01,Zona front pasut,sla,4.869443416595459,cm
+2016-02-01,Zona front pasut,sla,11.257967948913574,cm
+2016-03-01,Zona front pasut,sla,10.876344680786133,cm
+2016-04-01,Zona front pasut,sla,3.4995839595794678,cm
+2016-05-01,Zona front pasut,sla,1.9175208806991577,cm
+2016-06-01,Zona front pasut,sla,2.6529955863952637,cm
+2016-07-01,Zona front pasut,sla,-4.328711032867432,cm
+2016-08-01,Zona front pasut,sla,-6.06515645980835,cm
+2016-09-01,Zona front pasut,sla,2.4054758548736572,cm
+2016-10-01,Zona front pasut,sla,7.147883415222168,cm
+2016-11-01,Zona front pasut,sla,14.399385452270508,cm
+2016-12-01,Zona front pasut,sla,20.050655364990234,cm
+2017-01-01,Zona front pasut,sla,23.00104331970215,cm
+2017-02-01,Zona front pasut,sla,22.633981704711914,cm
+2017-03-01,Zona front pasut,sla,18.963956832885742,cm
+2017-04-01,Zona front pasut,sla,17.723581314086914,cm
+2017-05-01,Zona front pasut,sla,5.811142921447754,cm
+2017-06-01,Zona front pasut,sla,0.1197696402668953,cm
+2017-07-01,Zona front pasut,sla,-4.039854049682617,cm
+2017-08-01,Zona front pasut,sla,-9.367902755737305,cm
+2017-09-01,Zona front pasut,sla,-5.46807336807251,cm
+2017-10-01,Zona front pasut,sla,8.06372356414795,cm
+2017-11-01,Zona front pasut,sla,14.466205596923828,cm
+2017-12-01,Zona front pasut,sla,20.67746925354004,cm
+2018-01-01,Zona front pasut,sla,25.40816307067871,cm
+2018-02-01,Zona front pasut,sla,25.824148178100586,cm
+2018-03-01,Zona front pasut,sla,23.688373565673828,cm
+2018-04-01,Zona front pasut,sla,11.748064041137695,cm
+2018-05-01,Zona front pasut,sla,1.2555949687957764,cm
+2018-06-01,Zona front pasut,sla,-2.829648494720459,cm
+2018-07-01,Zona front pasut,sla,-5.422538757324219,cm
+2018-08-01,Zona front pasut,sla,-6.461602210998535,cm
+2018-09-01,Zona front pasut,sla,-6.362415313720703,cm
+2018-10-01,Zona front pasut,sla,-1.5180683135986328,cm
+2018-11-01,Zona front pasut,sla,4.645462512969971,cm
+2018-12-01,Zona front pasut,sla,16.905170440673828,cm
+2019-01-01,Zona front pasut,sla,19.95149040222168,cm
+2019-02-01,Zona front pasut,sla,20.759475708007812,cm
+2019-03-01,Zona front pasut,sla,17.848949432373047,cm
+2019-04-01,Zona front pasut,sla,9.02310848236084,cm
+2019-05-01,Zona front pasut,sla,-0.46418848633766174,cm
+2019-06-01,Zona front pasut,sla,-10.294685363769531,cm
+2019-07-01,Zona front pasut,sla,-14.88858699798584,cm
+2019-08-01,Zona front pasut,sla,-16.892776489257812,cm
+2019-09-01,Zona front pasut,sla,-15.173003196716309,cm
+2019-10-01,Zona front pasut,sla,-7.401708602905273,cm
+2019-11-01,Zona front pasut,sla,1.9649581909179688,cm
+2019-12-01,Zona front pasut,sla,6.849268913269043,cm
+2020-01-01,Zona front pasut,sla,15.093324661254883,cm
+2020-02-01,Zona front pasut,sla,17.964235305786133,cm
+2020-03-01,Zona front pasut,sla,13.722532272338867,cm
+2020-04-01,Zona front pasut,sla,10.289429664611816,cm
+2020-05-01,Zona front pasut,sla,1.4307199716567993,cm
+2020-06-01,Zona front pasut,sla,-2.013629913330078,cm
+2020-07-01,Zona front pasut,sla,-5.782431125640869,cm
+2020-08-01,Zona front pasut,sla,-3.555208206176758,cm
+2020-09-01,Zona front pasut,sla,-2.3315813541412354,cm
+2020-10-01,Zona front pasut,sla,7.6203293800354,cm
+2020-11-01,Zona front pasut,sla,13.991764068603516,cm
+2020-12-01,Zona front pasut,sla,26.555400848388672,cm
+2021-01-01,Zona front pasut,sla,29.240373611450195,cm
+2021-02-01,Zona front pasut,sla,34.7708854675293,cm
+2021-03-01,Zona front pasut,sla,25.196561813354492,cm
+2021-04-01,Zona front pasut,sla,20.071989059448242,cm
+2021-05-01,Zona front pasut,sla,5.761782646179199,cm
+2021-06-01,Zona front pasut,sla,2.333692789077759,cm
+2021-07-01,Zona front pasut,sla,4.3268327713012695,cm
+2021-08-01,Zona front pasut,sla,-0.572971761226654,cm
+2021-09-01,Zona front pasut,sla,1.6058948040008545,cm
+2021-10-01,Zona front pasut,sla,13.656717300415039,cm
+2021-11-01,Zona front pasut,sla,20.5460205078125,cm
+2021-12-01,Zona front pasut,sla,31.77260398864746,cm
+2022-01-01,Zona front pasut,sla,29.080909729003906,cm
+2022-02-01,Zona front pasut,sla,27.832721710205078,cm
+2022-03-01,Zona front pasut,sla,27.693130493164062,cm
+2022-04-01,Zona front pasut,sla,23.40725326538086,cm
+2022-05-01,Zona front pasut,sla,17.894943237304688,cm
+2022-06-01,Zona front pasut,sla,14.815521240234375,cm
+2022-07-01,Zona front pasut,sla,5.871156692504883,cm
+2022-08-01,Zona front pasut,sla,4.866987705230713,cm
+2022-09-01,Zona front pasut,sla,12.821466445922852,cm
+2022-10-01,Zona front pasut,sla,20.108293533325195,cm
+2022-11-01,Zona front pasut,sla,23.3104248046875,cm
+2022-12-01,Zona front pasut,sla,28.347469329833984,cm
+2023-01-01,Zona front pasut,sla,34.244537353515625,cm
+2023-02-01,Zona front pasut,sla,34.715145111083984,cm
+2023-03-01,Zona front pasut,sla,29.516414642333984,cm
+2023-04-01,Zona front pasut,sla,20.9024658203125,cm
+2023-05-01,Zona front pasut,sla,6.606802463531494,cm
+2023-06-01,Zona front pasut,sla,1.9907383918762207,cm
+2023-07-01,Zona front pasut,sla,-5.442870140075684,cm
+2023-08-01,Zona front pasut,sla,-13.149872779846191,cm
+2023-09-01,Zona front pasut,sla,-10.469587326049805,cm
+2023-10-01,Zona front pasut,sla,-5.184970855712891,cm
+2023-11-01,Zona front pasut,sla,-2.743894338607788,cm
+2023-12-01,Zona front pasut,sla,8.958712577819824,cm
+2024-01-01,Zona front pasut,sla,16.87160301208496,cm
+2024-02-01,Zona front pasut,sla,20.394311904907227,cm
+2024-03-01,Zona front pasut,sla,21.37171173095703,cm
+2024-04-01,Zona front pasut,sla,12.346266746520996,cm
+2024-05-01,Zona front pasut,sla,2.879237651824951,cm
+2024-06-01,Zona front pasut,sla,-0.05033724382519722,cm
+2024-07-01,Zona front pasut,sla,-3.517505407333374,cm
+2024-08-01,Zona front pasut,sla,-4.043358325958252,cm
+2024-09-01,Zona front pasut,sla,-0.19867384433746338,cm
+2024-10-01,Zona front pasut,sla,7.680024147033691,cm
+2024-11-01,Zona front pasut,sla,13.48767375946045,cm
+2024-12-01,Zona front pasut,sla,28.486112594604492,cm
+2015-01-01,Zona berlapis (paparan),sla,17.583473205566406,cm
+2015-02-01,Zona berlapis (paparan),sla,15.03381633758545,cm
+2015-03-01,Zona berlapis (paparan),sla,11.889930725097656,cm
+2015-04-01,Zona berlapis (paparan),sla,4.44442081451416,cm
+2015-05-01,Zona berlapis (paparan),sla,-3.5538575649261475,cm
+2015-06-01,Zona berlapis (paparan),sla,-8.419454574584961,cm
+2015-07-01,Zona berlapis (paparan),sla,-14.708392143249512,cm
+2015-08-01,Zona berlapis (paparan),sla,-17.466325759887695,cm
+2015-09-01,Zona berlapis (paparan),sla,-14.716021537780762,cm
+2015-10-01,Zona berlapis (paparan),sla,-13.907577514648438,cm
+2015-11-01,Zona berlapis (paparan),sla,-7.901496887207031,cm
+2015-12-01,Zona berlapis (paparan),sla,0.24704253673553467,cm
+2016-01-01,Zona berlapis (paparan),sla,0.4423043429851532,cm
+2016-02-01,Zona berlapis (paparan),sla,5.87418794631958,cm
+2016-03-01,Zona berlapis (paparan),sla,5.726567268371582,cm
+2016-04-01,Zona berlapis (paparan),sla,1.6547119617462158,cm
+2016-05-01,Zona berlapis (paparan),sla,2.6275274753570557,cm
+2016-06-01,Zona berlapis (paparan),sla,4.078032493591309,cm
+2016-07-01,Zona berlapis (paparan),sla,-1.4215377569198608,cm
+2016-08-01,Zona berlapis (paparan),sla,-3.836171865463257,cm
+2016-09-01,Zona berlapis (paparan),sla,2.0545995235443115,cm
+2016-10-01,Zona berlapis (paparan),sla,7.100002288818359,cm
+2016-11-01,Zona berlapis (paparan),sla,12.994471549987793,cm
+2016-12-01,Zona berlapis (paparan),sla,16.132022857666016,cm
+2017-01-01,Zona berlapis (paparan),sla,18.44550323486328,cm
+2017-02-01,Zona berlapis (paparan),sla,17.91932487487793,cm
+2017-03-01,Zona berlapis (paparan),sla,13.957274436950684,cm
+2017-04-01,Zona berlapis (paparan),sla,12.28369426727295,cm
+2017-05-01,Zona berlapis (paparan),sla,6.355401992797852,cm
+2017-06-01,Zona berlapis (paparan),sla,2.87245774269104,cm
+2017-07-01,Zona berlapis (paparan),sla,-0.28980836272239685,cm
+2017-08-01,Zona berlapis (paparan),sla,-4.806969165802002,cm
+2017-09-01,Zona berlapis (paparan),sla,-2.001918077468872,cm
+2017-10-01,Zona berlapis (paparan),sla,7.719743251800537,cm
+2017-11-01,Zona berlapis (paparan),sla,12.470453262329102,cm
+2017-12-01,Zona berlapis (paparan),sla,17.70423698425293,cm
+2018-01-01,Zona berlapis (paparan),sla,20.85953140258789,cm
+2018-02-01,Zona berlapis (paparan),sla,21.49225616455078,cm
+2018-03-01,Zona berlapis (paparan),sla,18.301870346069336,cm
+2018-04-01,Zona berlapis (paparan),sla,10.11361312866211,cm
+2018-05-01,Zona berlapis (paparan),sla,3.1631124019622803,cm
+2018-06-01,Zona berlapis (paparan),sla,0.7946979999542236,cm
+2018-07-01,Zona berlapis (paparan),sla,-1.9149036407470703,cm
+2018-08-01,Zona berlapis (paparan),sla,-3.185842752456665,cm
+2018-09-01,Zona berlapis (paparan),sla,-3.4168221950531006,cm
+2018-10-01,Zona berlapis (paparan),sla,-0.026322148740291595,cm
+2018-11-01,Zona berlapis (paparan),sla,3.694126605987549,cm
+2018-12-01,Zona berlapis (paparan),sla,11.786538124084473,cm
+2019-01-01,Zona berlapis (paparan),sla,12.76309585571289,cm
+2019-02-01,Zona berlapis (paparan),sla,15.058260917663574,cm
+2019-03-01,Zona berlapis (paparan),sla,13.474302291870117,cm
+2019-04-01,Zona berlapis (paparan),sla,7.591426372528076,cm
+2019-05-01,Zona berlapis (paparan),sla,1.8485774993896484,cm
+2019-06-01,Zona berlapis (paparan),sla,-6.369524955749512,cm
+2019-07-01,Zona berlapis (paparan),sla,-10.394852638244629,cm
+2019-08-01,Zona berlapis (paparan),sla,-12.553027153015137,cm
+2019-09-01,Zona berlapis (paparan),sla,-12.166789054870605,cm
+2019-10-01,Zona berlapis (paparan),sla,-6.124401092529297,cm
+2019-11-01,Zona berlapis (paparan),sla,2.3331339359283447,cm
+2019-12-01,Zona berlapis (paparan),sla,5.289995193481445,cm
+2020-01-01,Zona berlapis (paparan),sla,9.585343360900879,cm
+2020-02-01,Zona berlapis (paparan),sla,11.545950889587402,cm
+2020-03-01,Zona berlapis (paparan),sla,9.19350814819336,cm
+2020-04-01,Zona berlapis (paparan),sla,8.329903602600098,cm
+2020-05-01,Zona berlapis (paparan),sla,4.146880626678467,cm
+2020-06-01,Zona berlapis (paparan),sla,2.5431432723999023,cm
+2020-07-01,Zona berlapis (paparan),sla,-1.592520833015442,cm
+2020-08-01,Zona berlapis (paparan),sla,-1.517543077468872,cm
+2020-09-01,Zona berlapis (paparan),sla,0.419331431388855,cm
+2020-10-01,Zona berlapis (paparan),sla,8.245118141174316,cm
+2020-11-01,Zona berlapis (paparan),sla,13.920158386230469,cm
+2020-12-01,Zona berlapis (paparan),sla,22.60284996032715,cm
+2021-01-01,Zona berlapis (paparan),sla,23.920534133911133,cm
+2021-02-01,Zona berlapis (paparan),sla,28.1343994140625,cm
+2021-03-01,Zona berlapis (paparan),sla,21.893085479736328,cm
+2021-04-01,Zona berlapis (paparan),sla,16.759904861450195,cm
+2021-05-01,Zona berlapis (paparan),sla,8.331093788146973,cm
+2021-06-01,Zona berlapis (paparan),sla,4.823846817016602,cm
+2021-07-01,Zona berlapis (paparan),sla,5.578312873840332,cm
+2021-08-01,Zona berlapis (paparan),sla,0.9863289594650269,cm
+2021-09-01,Zona berlapis (paparan),sla,4.652912139892578,cm
+2021-10-01,Zona berlapis (paparan),sla,12.981451988220215,cm
+2021-11-01,Zona berlapis (paparan),sla,19.157711029052734,cm
+2021-12-01,Zona berlapis (paparan),sla,27.032201766967773,cm
+2022-01-01,Zona berlapis (paparan),sla,22.88953399658203,cm
+2022-02-01,Zona berlapis (paparan),sla,22.552047729492188,cm
+2022-03-01,Zona berlapis (paparan),sla,22.93498992919922,cm
+2022-04-01,Zona berlapis (paparan),sla,20.577621459960938,cm
+2022-05-01,Zona berlapis (paparan),sla,17.902721405029297,cm
+2022-06-01,Zona berlapis (paparan),sla,16.0789794921875,cm
+2022-07-01,Zona berlapis (paparan),sla,8.974187850952148,cm
+2022-08-01,Zona berlapis (paparan),sla,7.699649810791016,cm
+2022-09-01,Zona berlapis (paparan),sla,13.033279418945312,cm
+2022-10-01,Zona berlapis (paparan),sla,19.960371017456055,cm
+2022-11-01,Zona berlapis (paparan),sla,22.712892532348633,cm
+2022-12-01,Zona berlapis (paparan),sla,24.567453384399414,cm
+2023-01-01,Zona berlapis (paparan),sla,28.641250610351562,cm
+2023-02-01,Zona berlapis (paparan),sla,28.863035202026367,cm
+2023-03-01,Zona berlapis (paparan),sla,24.71808624267578,cm
+2023-04-01,Zona berlapis (paparan),sla,18.351600646972656,cm
+2023-05-01,Zona berlapis (paparan),sla,8.606863021850586,cm
+2023-06-01,Zona berlapis (paparan),sla,5.2383832931518555,cm
+2023-07-01,Zona berlapis (paparan),sla,-0.7517500519752502,cm
+2023-08-01,Zona berlapis (paparan),sla,-7.567922592163086,cm
+2023-09-01,Zona berlapis (paparan),sla,-6.088648319244385,cm
+2023-10-01,Zona berlapis (paparan),sla,-3.1807684898376465,cm
+2023-11-01,Zona berlapis (paparan),sla,-1.0560044050216675,cm
+2023-12-01,Zona berlapis (paparan),sla,3.4970381259918213,cm
+2024-01-01,Zona berlapis (paparan),sla,11.006872177124023,cm
+2024-02-01,Zona berlapis (paparan),sla,15.682180404663086,cm
+2024-03-01,Zona berlapis (paparan),sla,15.790533065795898,cm
+2024-04-01,Zona berlapis (paparan),sla,10.783729553222656,cm
+2024-05-01,Zona berlapis (paparan),sla,5.828098297119141,cm
+2024-06-01,Zona berlapis (paparan),sla,4.1006622314453125,cm
+2024-07-01,Zona berlapis (paparan),sla,0.07144346088171005,cm
+2024-08-01,Zona berlapis (paparan),sla,-1.3990672826766968,cm
+2024-09-01,Zona berlapis (paparan),sla,1.4592446088790894,cm
+2024-10-01,Zona berlapis (paparan),sla,7.649849891662598,cm
+2024-11-01,Zona berlapis (paparan),sla,13.719026565551758,cm
+2024-12-01,Zona berlapis (paparan),sla,23.746929168701172,cm
+2015-01-01,Tepi paparan/laut dalam (>200 m),sla,17.897642135620117,cm
+2015-02-01,Tepi paparan/laut dalam (>200 m),sla,13.976325988769531,cm
+2015-03-01,Tepi paparan/laut dalam (>200 m),sla,11.630892753601074,cm
+2015-04-01,Tepi paparan/laut dalam (>200 m),sla,5.067052364349365,cm
+2015-05-01,Tepi paparan/laut dalam (>200 m),sla,-2.504136800765991,cm
+2015-06-01,Tepi paparan/laut dalam (>200 m),sla,-6.9949822425842285,cm
+2015-07-01,Tepi paparan/laut dalam (>200 m),sla,-12.489508628845215,cm
+2015-08-01,Tepi paparan/laut dalam (>200 m),sla,-17.009563446044922,cm
+2015-09-01,Tepi paparan/laut dalam (>200 m),sla,-15.576399803161621,cm
+2015-10-01,Tepi paparan/laut dalam (>200 m),sla,-13.076120376586914,cm
+2015-11-01,Tepi paparan/laut dalam (>200 m),sla,-7.316896915435791,cm
+2015-12-01,Tepi paparan/laut dalam (>200 m),sla,-0.9255158305168152,cm
+2016-01-01,Tepi paparan/laut dalam (>200 m),sla,1.6541309356689453,cm
+2016-02-01,Tepi paparan/laut dalam (>200 m),sla,5.240092754364014,cm
+2016-03-01,Tepi paparan/laut dalam (>200 m),sla,4.913498878479004,cm
+2016-04-01,Tepi paparan/laut dalam (>200 m),sla,2.0998456478118896,cm
+2016-05-01,Tepi paparan/laut dalam (>200 m),sla,2.1958837509155273,cm
+2016-06-01,Tepi paparan/laut dalam (>200 m),sla,4.3339972496032715,cm
+2016-07-01,Tepi paparan/laut dalam (>200 m),sla,-0.03768279403448105,cm
+2016-08-01,Tepi paparan/laut dalam (>200 m),sla,-1.107985019683838,cm
+2016-09-01,Tepi paparan/laut dalam (>200 m),sla,3.7174365520477295,cm
+2016-10-01,Tepi paparan/laut dalam (>200 m),sla,7.798154354095459,cm
+2016-11-01,Tepi paparan/laut dalam (>200 m),sla,14.112424850463867,cm
+2016-12-01,Tepi paparan/laut dalam (>200 m),sla,16.791912078857422,cm
+2017-01-01,Tepi paparan/laut dalam (>200 m),sla,17.911476135253906,cm
+2017-02-01,Tepi paparan/laut dalam (>200 m),sla,17.082441329956055,cm
+2017-03-01,Tepi paparan/laut dalam (>200 m),sla,13.965136528015137,cm
+2017-04-01,Tepi paparan/laut dalam (>200 m),sla,12.6847505569458,cm
+2017-05-01,Tepi paparan/laut dalam (>200 m),sla,7.661286354064941,cm
+2017-06-01,Tepi paparan/laut dalam (>200 m),sla,4.403036594390869,cm
+2017-07-01,Tepi paparan/laut dalam (>200 m),sla,1.1991007328033447,cm
+2017-08-01,Tepi paparan/laut dalam (>200 m),sla,-3.1978185176849365,cm
+2017-09-01,Tepi paparan/laut dalam (>200 m),sla,-1.390704870223999,cm
+2017-10-01,Tepi paparan/laut dalam (>200 m),sla,8.584010124206543,cm
+2017-11-01,Tepi paparan/laut dalam (>200 m),sla,13.934229850769043,cm
+2017-12-01,Tepi paparan/laut dalam (>200 m),sla,17.67897605895996,cm
+2018-01-01,Tepi paparan/laut dalam (>200 m),sla,20.656070709228516,cm
+2018-02-01,Tepi paparan/laut dalam (>200 m),sla,19.917863845825195,cm
+2018-03-01,Tepi paparan/laut dalam (>200 m),sla,16.778650283813477,cm
+2018-04-01,Tepi paparan/laut dalam (>200 m),sla,11.4888916015625,cm
+2018-05-01,Tepi paparan/laut dalam (>200 m),sla,5.661688327789307,cm
+2018-06-01,Tepi paparan/laut dalam (>200 m),sla,2.9936721324920654,cm
+2018-07-01,Tepi paparan/laut dalam (>200 m),sla,0.04102699086070061,cm
+2018-08-01,Tepi paparan/laut dalam (>200 m),sla,-0.5751897692680359,cm
+2018-09-01,Tepi paparan/laut dalam (>200 m),sla,-1.7637364864349365,cm
+2018-10-01,Tepi paparan/laut dalam (>200 m),sla,1.2538362741470337,cm
+2018-11-01,Tepi paparan/laut dalam (>200 m),sla,4.781753063201904,cm
+2018-12-01,Tepi paparan/laut dalam (>200 m),sla,11.279495239257812,cm
+2019-01-01,Tepi paparan/laut dalam (>200 m),sla,11.918808937072754,cm
+2019-02-01,Tepi paparan/laut dalam (>200 m),sla,14.892656326293945,cm
+2019-03-01,Tepi paparan/laut dalam (>200 m),sla,14.3956298828125,cm
+2019-04-01,Tepi paparan/laut dalam (>200 m),sla,10.268269538879395,cm
+2019-05-01,Tepi paparan/laut dalam (>200 m),sla,3.0743589401245117,cm
+2019-06-01,Tepi paparan/laut dalam (>200 m),sla,-4.891101360321045,cm
+2019-07-01,Tepi paparan/laut dalam (>200 m),sla,-7.984437942504883,cm
+2019-08-01,Tepi paparan/laut dalam (>200 m),sla,-9.644747734069824,cm
+2019-09-01,Tepi paparan/laut dalam (>200 m),sla,-9.806341171264648,cm
+2019-10-01,Tepi paparan/laut dalam (>200 m),sla,-5.6055073738098145,cm
+2019-11-01,Tepi paparan/laut dalam (>200 m),sla,3.6134274005889893,cm
+2019-12-01,Tepi paparan/laut dalam (>200 m),sla,5.870917797088623,cm
+2020-01-01,Tepi paparan/laut dalam (>200 m),sla,9.324963569641113,cm
+2020-02-01,Tepi paparan/laut dalam (>200 m),sla,11.151459693908691,cm
+2020-03-01,Tepi paparan/laut dalam (>200 m),sla,10.344627380371094,cm
+2020-04-01,Tepi paparan/laut dalam (>200 m),sla,9.993598937988281,cm
+2020-05-01,Tepi paparan/laut dalam (>200 m),sla,5.989443778991699,cm
+2020-06-01,Tepi paparan/laut dalam (>200 m),sla,3.981313943862915,cm
+2020-07-01,Tepi paparan/laut dalam (>200 m),sla,1.7156131267547607,cm
+2020-08-01,Tepi paparan/laut dalam (>200 m),sla,0.9531672596931458,cm
+2020-09-01,Tepi paparan/laut dalam (>200 m),sla,3.15791654586792,cm
+2020-10-01,Tepi paparan/laut dalam (>200 m),sla,10.546845436096191,cm
+2020-11-01,Tepi paparan/laut dalam (>200 m),sla,14.669901847839355,cm
+2020-12-01,Tepi paparan/laut dalam (>200 m),sla,22.989171981811523,cm
+2021-01-01,Tepi paparan/laut dalam (>200 m),sla,23.839311599731445,cm
+2021-02-01,Tepi paparan/laut dalam (>200 m),sla,26.95648956298828,cm
+2021-03-01,Tepi paparan/laut dalam (>200 m),sla,22.30641746520996,cm
+2021-04-01,Tepi paparan/laut dalam (>200 m),sla,19.146604537963867,cm
+2021-05-01,Tepi paparan/laut dalam (>200 m),sla,10.544332504272461,cm
+2021-06-01,Tepi paparan/laut dalam (>200 m),sla,5.674726963043213,cm
+2021-07-01,Tepi paparan/laut dalam (>200 m),sla,6.620692729949951,cm
+2021-08-01,Tepi paparan/laut dalam (>200 m),sla,3.858793020248413,cm
+2021-09-01,Tepi paparan/laut dalam (>200 m),sla,5.765852451324463,cm
+2021-10-01,Tepi paparan/laut dalam (>200 m),sla,14.19272232055664,cm
+2021-11-01,Tepi paparan/laut dalam (>200 m),sla,20.529050827026367,cm
+2021-12-01,Tepi paparan/laut dalam (>200 m),sla,26.00860023498535,cm
+2022-01-01,Tepi paparan/laut dalam (>200 m),sla,21.858808517456055,cm
+2022-02-01,Tepi paparan/laut dalam (>200 m),sla,22.83661651611328,cm
+2022-03-01,Tepi paparan/laut dalam (>200 m),sla,23.063636779785156,cm
+2022-04-01,Tepi paparan/laut dalam (>200 m),sla,21.508594512939453,cm
+2022-05-01,Tepi paparan/laut dalam (>200 m),sla,18.905054092407227,cm
+2022-06-01,Tepi paparan/laut dalam (>200 m),sla,17.469621658325195,cm
+2022-07-01,Tepi paparan/laut dalam (>200 m),sla,11.207165718078613,cm
+2022-08-01,Tepi paparan/laut dalam (>200 m),sla,9.98388957977295,cm
+2022-09-01,Tepi paparan/laut dalam (>200 m),sla,14.168347358703613,cm
+2022-10-01,Tepi paparan/laut dalam (>200 m),sla,19.64205551147461,cm
+2022-11-01,Tepi paparan/laut dalam (>200 m),sla,21.5266170501709,cm
+2022-12-01,Tepi paparan/laut dalam (>200 m),sla,22.025726318359375,cm
+2023-01-01,Tepi paparan/laut dalam (>200 m),sla,26.40055274963379,cm
+2023-02-01,Tepi paparan/laut dalam (>200 m),sla,27.98501205444336,cm
+2023-03-01,Tepi paparan/laut dalam (>200 m),sla,24.671232223510742,cm
+2023-04-01,Tepi paparan/laut dalam (>200 m),sla,19.2820987701416,cm
+2023-05-01,Tepi paparan/laut dalam (>200 m),sla,9.681206703186035,cm
+2023-06-01,Tepi paparan/laut dalam (>200 m),sla,5.912473201751709,cm
+2023-07-01,Tepi paparan/laut dalam (>200 m),sla,1.8776397705078125,cm
+2023-08-01,Tepi paparan/laut dalam (>200 m),sla,-6.27280330657959,cm
+2023-09-01,Tepi paparan/laut dalam (>200 m),sla,-5.963233947753906,cm
+2023-10-01,Tepi paparan/laut dalam (>200 m),sla,-3.0580177307128906,cm
+2023-11-01,Tepi paparan/laut dalam (>200 m),sla,0.15951506793498993,cm
+2023-12-01,Tepi paparan/laut dalam (>200 m),sla,2.51759934425354,cm
+2024-01-01,Tepi paparan/laut dalam (>200 m),sla,9.894131660461426,cm
+2024-02-01,Tepi paparan/laut dalam (>200 m),sla,14.595805168151855,cm
+2024-03-01,Tepi paparan/laut dalam (>200 m),sla,14.913814544677734,cm
+2024-04-01,Tepi paparan/laut dalam (>200 m),sla,11.789257049560547,cm
+2024-05-01,Tepi paparan/laut dalam (>200 m),sla,6.282744884490967,cm
+2024-06-01,Tepi paparan/laut dalam (>200 m),sla,5.619908809661865,cm
+2024-07-01,Tepi paparan/laut dalam (>200 m),sla,2.26167893409729,cm
+2024-08-01,Tepi paparan/laut dalam (>200 m),sla,-0.5168105363845825,cm
+2024-09-01,Tepi paparan/laut dalam (>200 m),sla,2.1990339756011963,cm
+2024-10-01,Tepi paparan/laut dalam (>200 m),sla,7.943943500518799,cm
+2024-11-01,Tepi paparan/laut dalam (>200 m),sla,13.176091194152832,cm
+2024-12-01,Tepi paparan/laut dalam (>200 m),sla,23.031591415405273,cm
+2015-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,33.864036560058594,cm
+2015-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,31.65818214416504,cm
+2015-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,25.606258392333984,cm
+2015-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,8.707364082336426,cm
+2015-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-8.573494911193848,cm
+2015-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-19.21405601501465,cm
+2015-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-25.43808937072754,cm
+2015-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-26.197799682617188,cm
+2015-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-22.969350814819336,cm
+2015-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-21.49271583557129,cm
+2015-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-6.966792583465576,cm
+2015-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.338610649108887,cm
+2016-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.689841270446777,cm
+2016-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,16.230743408203125,cm
+2016-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,17.90341567993164,cm
+2016-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,4.198660850524902,cm
+2016-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,1.2513818740844727,cm
+2016-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-1.968613862991333,cm
+2016-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-11.833928108215332,cm
+2016-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-13.040287971496582,cm
+2016-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-1.8351011276245117,cm
+2016-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,3.135434627532959,cm
+2016-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,13.133357048034668,cm
+2016-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,22.799854278564453,cm
+2017-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.151779174804688,cm
+2017-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.394126892089844,cm
+2017-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,24.976430892944336,cm
+2017-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,18.34759521484375,cm
+2017-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-0.8825170397758484,cm
+2017-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-8.560774803161621,cm
+2017-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-11.933393478393555,cm
+2017-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-14.370182037353516,cm
+2017-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-9.864038467407227,cm
+2017-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,6.183411598205566,cm
+2017-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.75199031829834,cm
+2017-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,19.799724578857422,cm
+2018-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.665119171142578,cm
+2018-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,33.241634368896484,cm
+2018-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.18935203552246,cm
+2018-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.488626480102539,cm
+2018-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-7.049712657928467,cm
+2018-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-10.66053581237793,cm
+2018-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-13.070158958435059,cm
+2018-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-12.115652084350586,cm
+2018-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-10.36523723602295,cm
+2018-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-5.645444869995117,cm
+2018-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,1.546648621559143,cm
+2018-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,23.818822860717773,cm
+2019-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,30.178754806518555,cm
+2019-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,32.0097770690918,cm
+2019-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,26.506303787231445,cm
+2019-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,10.790884971618652,cm
+2019-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-6.174602031707764,cm
+2019-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-16.93800926208496,cm
+2019-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-18.112428665161133,cm
+2019-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-20.680313110351562,cm
+2019-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-20.528369903564453,cm
+2019-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-9.298765182495117,cm
+2019-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,3.2607200145721436,cm
+2019-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,7.188185691833496,cm
+2020-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,23.529748916625977,cm
+2020-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,30.209884643554688,cm
+2020-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,18.409809112548828,cm
+2020-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.551385879516602,cm
+2020-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-3.6991658210754395,cm
+2020-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-10.08846378326416,cm
+2020-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-15.264278411865234,cm
+2020-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-8.690362930297852,cm
+2020-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-7.564876079559326,cm
+2020-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,5.123763561248779,cm
+2020-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.951583862304688,cm
+2020-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.79580307006836,cm
+2021-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,37.80668640136719,cm
+2021-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,46.59183883666992,cm
+2021-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,32.607078552246094,cm
+2021-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,21.97043800354004,cm
+2021-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,1.0788087844848633,cm
+2021-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-3.082144260406494,cm
+2021-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-0.8540074229240417,cm
+2021-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-5.561379432678223,cm
+2021-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-6.5115885734558105,cm
+2021-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.730088233947754,cm
+2021-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,20.806550979614258,cm
+2021-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,39.62314224243164,cm
+2022-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,40.68585205078125,cm
+2022-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,35.99039077758789,cm
+2022-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,33.30692672729492,cm
+2022-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,24.282737731933594,cm
+2022-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,14.245745658874512,cm
+2022-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,8.58045768737793,cm
+2022-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,1.2370188236236572,cm
+2022-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-1.382975697517395,cm
+2022-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,9.99951171875,cm
+2022-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,15.73978042602539,cm
+2022-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,24.090600967407227,cm
+2022-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,34.64250564575195,cm
+2023-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,45.18922805786133,cm
+2023-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,45.432861328125,cm
+2023-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,36.3777961730957,cm
+2023-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,23.95684051513672,cm
+2023-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,0.3732624650001526,cm
+2023-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-0.8974666595458984,cm
+2023-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-12.579923629760742,cm
+2023-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-21.337329864501953,cm
+2023-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-16.132312774658203,cm
+2023-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-7.938415050506592,cm
+2023-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-4.2130937576293945,cm
+2023-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,15.13652515411377,cm
+2024-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,29.903276443481445,cm
+2024-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,30.27338218688965,cm
+2024-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,30.903501510620117,cm
+2024-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,13.491373062133789,cm
+2024-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-5.471834659576416,cm
+2024-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-8.163697242736816,cm
+2024-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-10.45949935913086,cm
+2024-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-10.307984352111816,cm
+2024-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,-6.403871536254883,cm
+2024-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,3.8479411602020264,cm
+2024-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,11.69626522064209,cm
+2024-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla,33.373043060302734,cm
+2015-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.331153869628906,cm
+2015-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,15.047345161437988,cm
+2015-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,12.24912166595459,cm
+2015-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.417937755584717,cm
+2015-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-3.808027505874634,cm
+2015-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-8.224987030029297,cm
+2015-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-14.507881164550781,cm
+2015-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-17.60590362548828,cm
+2015-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-14.922135353088379,cm
+2015-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-14.02092456817627,cm
+2015-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-7.5688958168029785,cm
+2015-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.3872089385986328,cm
+2016-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.7932761907577515,cm
+2016-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,6.344340801239014,cm
+2016-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,6.073164463043213,cm
+2016-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,1.6690982580184937,cm
+2016-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,2.505434274673462,cm
+2016-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.116569519042969,cm
+2016-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-0.9782600402832031,cm
+2016-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-3.0276129245758057,cm
+2016-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,2.550699472427368,cm
+2016-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,7.2543463706970215,cm
+2016-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.50024127960205,cm
+2016-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,16.73402214050293,cm
+2017-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.840068817138672,cm
+2017-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,17.965877532958984,cm
+2017-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,14.243788719177246,cm
+2017-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,12.869956970214844,cm
+2017-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,6.9150896072387695,cm
+2017-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,3.442627429962158,cm
+2017-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.1103782206773758,cm
+2017-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-4.830447673797607,cm
+2017-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-2.1102402210235596,cm
+2017-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,7.81851863861084,cm
+2017-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.23156452178955,cm
+2017-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.31830596923828,cm
+2018-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,21.136507034301758,cm
+2018-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,21.46632194519043,cm
+2018-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.634511947631836,cm
+2018-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,10.58903980255127,cm
+2018-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,3.4526846408843994,cm
+2018-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,1.1718136072158813,cm
+2018-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-1.781646490097046,cm
+2018-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-3.1738250255584717,cm
+2018-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-3.365424394607544,cm
+2018-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.383826345205307,cm
+2018-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.179566383361816,cm
+2018-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,12.400789260864258,cm
+2019-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.11989688873291,cm
+2019-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,14.762624740600586,cm
+2019-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.875618934631348,cm
+2019-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,7.867212772369385,cm
+2019-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,1.9222214221954346,cm
+2019-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-6.048282146453857,cm
+2019-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-10.093375205993652,cm
+2019-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-12.305026054382324,cm
+2019-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-11.768880844116211,cm
+2019-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-5.7335591316223145,cm
+2019-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,2.5118308067321777,cm
+2019-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,5.569491863250732,cm
+2020-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,10.06128978729248,cm
+2020-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,12.020967483520508,cm
+2020-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,9.542805671691895,cm
+2020-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.666254997253418,cm
+2020-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.291771411895752,cm
+2020-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,2.679659366607666,cm
+2020-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-0.8390540480613708,cm
+2020-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-1.0964857339859009,cm
+2020-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.8684191107749939,cm
+2020-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.7749605178833,cm
+2020-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,14.406926155090332,cm
+2020-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,23.296796798706055,cm
+2021-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,24.423572540283203,cm
+2021-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,28.372745513916016,cm
+2021-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,22.42059898376465,cm
+2021-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,17.443849563598633,cm
+2021-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.567359924316406,cm
+2021-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.806384086608887,cm
+2021-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,5.921457290649414,cm
+2021-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,1.5725739002227783,cm
+2021-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,5.0247392654418945,cm
+2021-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.433720588684082,cm
+2021-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,19.586761474609375,cm
+2021-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,26.988691329956055,cm
+2022-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,22.66562843322754,cm
+2022-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,22.651784896850586,cm
+2022-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,23.378753662109375,cm
+2022-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,21.001819610595703,cm
+2022-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.15525245666504,cm
+2022-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,16.425817489624023,cm
+2022-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,9.552188873291016,cm
+2022-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.12885570526123,cm
+2022-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.389505386352539,cm
+2022-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,20.241357803344727,cm
+2022-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,22.825870513916016,cm
+2022-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,24.49927520751953,cm
+2023-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,28.20328140258789,cm
+2023-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,28.90306854248047,cm
+2023-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,24.677200317382812,cm
+2023-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,18.573183059692383,cm
+2023-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.699568748474121,cm
+2023-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.979775905609131,cm
+2023-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-0.24181635677814484,cm
+2023-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-7.5425896644592285,cm
+2023-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-6.366787910461426,cm
+2023-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-3.4260013103485107,cm
+2023-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-1.3463736772537231,cm
+2023-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,3.7341465950012207,cm
+2024-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,10.872538566589355,cm
+2024-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,15.540994644165039,cm
+2024-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,15.406652450561523,cm
+2024-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,11.080904006958008,cm
+2024-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,5.663936138153076,cm
+2024-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,4.147026062011719,cm
+2024-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,0.5208673477172852,cm
+2024-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,-1.0120866298675537,cm
+2024-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,1.7340505123138428,cm
+2024-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,8.01309871673584,cm
+2024-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,13.99606990814209,cm
+2024-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla,23.914031982421875,cm
+2015-01-01,Domain Arafura,sla_anom_nonseasonal,1.82964026927948,cm
+2015-02-01,Domain Arafura,sla_anom_nonseasonal,-2.462934970855713,cm
+2015-03-01,Domain Arafura,sla_anom_nonseasonal,-3.6872270107269287,cm
+2015-04-01,Domain Arafura,sla_anom_nonseasonal,-6.979637622833252,cm
+2015-05-01,Domain Arafura,sla_anom_nonseasonal,-9.768227577209473,cm
+2015-06-01,Domain Arafura,sla_anom_nonseasonal,-11.656868934631348,cm
+2015-07-01,Domain Arafura,sla_anom_nonseasonal,-13.724637031555176,cm
+2015-08-01,Domain Arafura,sla_anom_nonseasonal,-13.683111190795898,cm
+2015-09-01,Domain Arafura,sla_anom_nonseasonal,-13.825778007507324,cm
+2015-10-01,Domain Arafura,sla_anom_nonseasonal,-19.38519859313965,cm
+2015-11-01,Domain Arafura,sla_anom_nonseasonal,-16.80774688720703,cm
+2015-12-01,Domain Arafura,sla_anom_nonseasonal,-14.576242446899414,cm
+2016-01-01,Domain Arafura,sla_anom_nonseasonal,-17.250585556030273,cm
+2016-02-01,Domain Arafura,sla_anom_nonseasonal,-12.945486068725586,cm
+2016-03-01,Domain Arafura,sla_anom_nonseasonal,-10.20742416381836,cm
+2016-04-01,Domain Arafura,sla_anom_nonseasonal,-10.16858196258545,cm
+2016-05-01,Domain Arafura,sla_anom_nonseasonal,-1.673862099647522,cm
+2016-06-01,Domain Arafura,sla_anom_nonseasonal,3.038430690765381,cm
+2016-07-01,Domain Arafura,sla_anom_nonseasonal,0.7620883584022522,cm
+2016-08-01,Domain Arafura,sla_anom_nonseasonal,1.2334930896759033,cm
+2016-09-01,Domain Arafura,sla_anom_nonseasonal,5.954254150390625,cm
+2016-10-01,Domain Arafura,sla_anom_nonseasonal,3.594186544418335,cm
+2016-11-01,Domain Arafura,sla_anom_nonseasonal,4.5342183113098145,cm
+2016-12-01,Domain Arafura,sla_anom_nonseasonal,0.6848265528678894,cm
+2017-01-01,Domain Arafura,sla_anom_nonseasonal,0.8762587904930115,cm
+2017-02-01,Domain Arafura,sla_anom_nonseasonal,-1.0277966260910034,cm
+2017-03-01,Domain Arafura,sla_anom_nonseasonal,-1.721372365951538,cm
+2017-04-01,Domain Arafura,sla_anom_nonseasonal,3.131287097930908,cm
+2017-05-01,Domain Arafura,sla_anom_nonseasonal,1.5455857515335083,cm
+2017-06-01,Domain Arafura,sla_anom_nonseasonal,0.48313647508621216,cm
+2017-07-01,Domain Arafura,sla_anom_nonseasonal,1.0868905782699585,cm
+2017-08-01,Domain Arafura,sla_anom_nonseasonal,-1.2634704113006592,cm
+2017-09-01,Domain Arafura,sla_anom_nonseasonal,-0.9352361559867859,cm
+2017-10-01,Domain Arafura,sla_anom_nonseasonal,4.685551166534424,cm
+2017-11-01,Domain Arafura,sla_anom_nonseasonal,4.321803569793701,cm
+2017-12-01,Domain Arafura,sla_anom_nonseasonal,1.1497528553009033,cm
+2018-01-01,Domain Arafura,sla_anom_nonseasonal,2.954066038131714,cm
+2018-02-01,Domain Arafura,sla_anom_nonseasonal,2.0192031860351562,cm
+2018-03-01,Domain Arafura,sla_anom_nonseasonal,2.910263776779175,cm
+2018-04-01,Domain Arafura,sla_anom_nonseasonal,-1.7911514043807983,cm
+2018-05-01,Domain Arafura,sla_anom_nonseasonal,-2.4952969551086426,cm
+2018-06-01,Domain Arafura,sla_anom_nonseasonal,-2.184675693511963,cm
+2018-07-01,Domain Arafura,sla_anom_nonseasonal,-0.45338112115859985,cm
+2018-08-01,Domain Arafura,sla_anom_nonseasonal,1.2954832315444946,cm
+2018-09-01,Domain Arafura,sla_anom_nonseasonal,-2.0482842922210693,cm
+2018-10-01,Domain Arafura,sla_anom_nonseasonal,-4.671700477600098,cm
+2018-11-01,Domain Arafura,sla_anom_nonseasonal,-5.2775797843933105,cm
+2018-12-01,Domain Arafura,sla_anom_nonseasonal,-2.223360061645508,cm
+2019-01-01,Domain Arafura,sla_anom_nonseasonal,-2.3202366828918457,cm
+2019-02-01,Domain Arafura,sla_anom_nonseasonal,-2.7694315910339355,cm
+2019-03-01,Domain Arafura,sla_anom_nonseasonal,-2.278212070465088,cm
+2019-04-01,Domain Arafura,sla_anom_nonseasonal,-4.0696940422058105,cm
+2019-05-01,Domain Arafura,sla_anom_nonseasonal,-3.970198631286621,cm
+2019-06-01,Domain Arafura,sla_anom_nonseasonal,-9.568273544311523,cm
+2019-07-01,Domain Arafura,sla_anom_nonseasonal,-9.001863479614258,cm
+2019-08-01,Domain Arafura,sla_anom_nonseasonal,-8.58279037475586,cm
+2019-09-01,Domain Arafura,sla_anom_nonseasonal,-10.975090026855469,cm
+2019-10-01,Domain Arafura,sla_anom_nonseasonal,-10.644728660583496,cm
+2019-11-01,Domain Arafura,sla_anom_nonseasonal,-7.3331522941589355,cm
+2019-12-01,Domain Arafura,sla_anom_nonseasonal,-12.28829288482666,cm
+2020-01-01,Domain Arafura,sla_anom_nonseasonal,-7.1877055168151855,cm
+2020-02-01,Domain Arafura,sla_anom_nonseasonal,-5.69678258895874,cm
+2020-03-01,Domain Arafura,sla_anom_nonseasonal,-6.963350772857666,cm
+2020-04-01,Domain Arafura,sla_anom_nonseasonal,-3.3037116527557373,cm
+2020-05-01,Domain Arafura,sla_anom_nonseasonal,-1.8743064403533936,cm
+2020-06-01,Domain Arafura,sla_anom_nonseasonal,-1.263961911201477,cm
+2020-07-01,Domain Arafura,sla_anom_nonseasonal,-0.671441912651062,cm
+2020-08-01,Domain Arafura,sla_anom_nonseasonal,3.918078899383545,cm
+2020-09-01,Domain Arafura,sla_anom_nonseasonal,2.0038580894470215,cm
+2020-10-01,Domain Arafura,sla_anom_nonseasonal,4.549239635467529,cm
+2020-11-01,Domain Arafura,sla_anom_nonseasonal,4.38209867477417,cm
+2020-12-01,Domain Arafura,sla_anom_nonseasonal,7.332543849945068,cm
+2021-01-01,Domain Arafura,sla_anom_nonseasonal,7.393374443054199,cm
+2021-02-01,Domain Arafura,sla_anom_nonseasonal,11.016109466552734,cm
+2021-03-01,Domain Arafura,sla_anom_nonseasonal,5.251829624176025,cm
+2021-04-01,Domain Arafura,sla_anom_nonseasonal,6.779990196228027,cm
+2021-05-01,Domain Arafura,sla_anom_nonseasonal,2.470588445663452,cm
+2021-06-01,Domain Arafura,sla_anom_nonseasonal,2.8145980834960938,cm
+2021-07-01,Domain Arafura,sla_anom_nonseasonal,9.040989875793457,cm
+2021-08-01,Domain Arafura,sla_anom_nonseasonal,6.870677947998047,cm
+2021-09-01,Domain Arafura,sla_anom_nonseasonal,5.708845138549805,cm
+2021-10-01,Domain Arafura,sla_anom_nonseasonal,10.184800148010254,cm
+2021-11-01,Domain Arafura,sla_anom_nonseasonal,10.743141174316406,cm
+2021-12-01,Domain Arafura,sla_anom_nonseasonal,12.510428428649902,cm
+2022-01-01,Domain Arafura,sla_anom_nonseasonal,6.98000955581665,cm
+2022-02-01,Domain Arafura,sla_anom_nonseasonal,4.185360908508301,cm
+2022-03-01,Domain Arafura,sla_anom_nonseasonal,7.1844916343688965,cm
+2022-04-01,Domain Arafura,sla_anom_nonseasonal,9.721043586730957,cm
+2022-05-01,Domain Arafura,sla_anom_nonseasonal,13.971796989440918,cm
+2022-06-01,Domain Arafura,sla_anom_nonseasonal,15.07003116607666,cm
+2022-07-01,Domain Arafura,sla_anom_nonseasonal,11.459668159484863,cm
+2022-08-01,Domain Arafura,sla_anom_nonseasonal,12.570383071899414,cm
+2022-09-01,Domain Arafura,sla_anom_nonseasonal,16.802230834960938,cm
+2022-10-01,Domain Arafura,sla_anom_nonseasonal,16.22962760925293,cm
+2022-11-01,Domain Arafura,sla_anom_nonseasonal,13.700912475585938,cm
+2022-12-01,Domain Arafura,sla_anom_nonseasonal,8.99630355834961,cm
+2023-01-01,Domain Arafura,sla_anom_nonseasonal,11.878631591796875,cm
+2023-02-01,Domain Arafura,sla_anom_nonseasonal,11.01024341583252,cm
+2023-03-01,Domain Arafura,sla_anom_nonseasonal,8.89681339263916,cm
+2023-04-01,Domain Arafura,sla_anom_nonseasonal,7.43017578125,cm
+2023-05-01,Domain Arafura,sla_anom_nonseasonal,2.7660248279571533,cm
+2023-06-01,Domain Arafura,sla_anom_nonseasonal,2.794654130935669,cm
+2023-07-01,Domain Arafura,sla_anom_nonseasonal,-0.0516059510409832,cm
+2023-08-01,Domain Arafura,sla_anom_nonseasonal,-5.437680721282959,cm
+2023-09-01,Domain Arafura,sla_anom_nonseasonal,-6.197495460510254,cm
+2023-10-01,Domain Arafura,sla_anom_nonseasonal,-8.323934555053711,cm
+2023-11-01,Domain Arafura,sla_anom_nonseasonal,-11.949258804321289,cm
+2023-12-01,Domain Arafura,sla_anom_nonseasonal,-10.668401718139648,cm
+2024-01-01,Domain Arafura,sla_anom_nonseasonal,-5.153451919555664,cm
+2024-02-01,Domain Arafura,sla_anom_nonseasonal,-3.3284859657287598,cm
+2024-03-01,Domain Arafura,sla_anom_nonseasonal,0.6141893267631531,cm
+2024-04-01,Domain Arafura,sla_anom_nonseasonal,-0.7497201561927795,cm
+2024-05-01,Domain Arafura,sla_anom_nonseasonal,-0.9721051454544067,cm
+2024-06-01,Domain Arafura,sla_anom_nonseasonal,0.4729293882846832,cm
+2024-07-01,Domain Arafura,sla_anom_nonseasonal,1.553291916847229,cm
+2024-08-01,Domain Arafura,sla_anom_nonseasonal,3.0789358615875244,cm
+2024-09-01,Domain Arafura,sla_anom_nonseasonal,3.5126960277557373,cm
+2024-10-01,Domain Arafura,sla_anom_nonseasonal,3.782156229019165,cm
+2024-11-01,Domain Arafura,sla_anom_nonseasonal,3.685563325881958,cm
+2024-12-01,Domain Arafura,sla_anom_nonseasonal,9.082443237304688,cm
+2015-01-01,Zona teraduk pasut,sla_anom_nonseasonal,2.2605860233306885,cm
+2015-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.6906179189682007,cm
+2015-03-01,Zona teraduk pasut,sla_anom_nonseasonal,-3.286519765853882,cm
+2015-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-6.761686325073242,cm
+2015-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-9.716487884521484,cm
+2015-06-01,Zona teraduk pasut,sla_anom_nonseasonal,-12.199200630187988,cm
+2015-07-01,Zona teraduk pasut,sla_anom_nonseasonal,-13.899462699890137,cm
+2015-08-01,Zona teraduk pasut,sla_anom_nonseasonal,-13.947675704956055,cm
+2015-09-01,Zona teraduk pasut,sla_anom_nonseasonal,-14.352591514587402,cm
+2015-10-01,Zona teraduk pasut,sla_anom_nonseasonal,-20.596187591552734,cm
+2015-11-01,Zona teraduk pasut,sla_anom_nonseasonal,-16.5706787109375,cm
+2015-12-01,Zona teraduk pasut,sla_anom_nonseasonal,-14.356527328491211,cm
+2016-01-01,Zona teraduk pasut,sla_anom_nonseasonal,-18.365854263305664,cm
+2016-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-13.883488655090332,cm
+2016-03-01,Zona teraduk pasut,sla_anom_nonseasonal,-10.612762451171875,cm
+2016-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-10.699304580688477,cm
+2016-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.3662680685520172,cm
+2016-06-01,Zona teraduk pasut,sla_anom_nonseasonal,4.2923479080200195,cm
+2016-07-01,Zona teraduk pasut,sla_anom_nonseasonal,1.1785069704055786,cm
+2016-08-01,Zona teraduk pasut,sla_anom_nonseasonal,1.3525772094726562,cm
+2016-09-01,Zona teraduk pasut,sla_anom_nonseasonal,7.116326808929443,cm
+2016-10-01,Zona teraduk pasut,sla_anom_nonseasonal,3.957967519760132,cm
+2016-11-01,Zona teraduk pasut,sla_anom_nonseasonal,4.8886003494262695,cm
+2016-12-01,Zona teraduk pasut,sla_anom_nonseasonal,0.22635433077812195,cm
+2017-01-01,Zona teraduk pasut,sla_anom_nonseasonal,0.16424477100372314,cm
+2017-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.5592316389083862,cm
+2017-03-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.7810511589050293,cm
+2017-04-01,Zona teraduk pasut,sla_anom_nonseasonal,3.897674560546875,cm
+2017-05-01,Zona teraduk pasut,sla_anom_nonseasonal,1.5717097520828247,cm
+2017-06-01,Zona teraduk pasut,sla_anom_nonseasonal,0.4244728684425354,cm
+2017-07-01,Zona teraduk pasut,sla_anom_nonseasonal,0.8416603207588196,cm
+2017-08-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.4118478298187256,cm
+2017-09-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.9328500628471375,cm
+2017-10-01,Zona teraduk pasut,sla_anom_nonseasonal,5.500165939331055,cm
+2017-11-01,Zona teraduk pasut,sla_anom_nonseasonal,4.5987091064453125,cm
+2017-12-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.12376963347196579,cm
+2018-01-01,Zona teraduk pasut,sla_anom_nonseasonal,1.655846357345581,cm
+2018-02-01,Zona teraduk pasut,sla_anom_nonseasonal,1.1289188861846924,cm
+2018-03-01,Zona teraduk pasut,sla_anom_nonseasonal,3.2809829711914062,cm
+2018-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.460190534591675,cm
+2018-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.942614793777466,cm
+2018-06-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.6126532554626465,cm
+2018-07-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.8139780759811401,cm
+2018-08-01,Zona teraduk pasut,sla_anom_nonseasonal,1.3912951946258545,cm
+2018-09-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.1402249336242676,cm
+2018-10-01,Zona teraduk pasut,sla_anom_nonseasonal,-5.0036163330078125,cm
+2018-11-01,Zona teraduk pasut,sla_anom_nonseasonal,-5.3291015625,cm
+2018-12-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.0111910104751587,cm
+2019-01-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.147307276725769,cm
+2019-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.3893725872039795,cm
+2019-03-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.094625949859619,cm
+2019-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-4.424243450164795,cm
+2019-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-4.132089614868164,cm
+2019-06-01,Zona teraduk pasut,sla_anom_nonseasonal,-9.979069709777832,cm
+2019-07-01,Zona teraduk pasut,sla_anom_nonseasonal,-8.753714561462402,cm
+2019-08-01,Zona teraduk pasut,sla_anom_nonseasonal,-8.51849365234375,cm
+2019-09-01,Zona teraduk pasut,sla_anom_nonseasonal,-11.486202239990234,cm
+2019-10-01,Zona teraduk pasut,sla_anom_nonseasonal,-10.790453910827637,cm
+2019-11-01,Zona teraduk pasut,sla_anom_nonseasonal,-7.441601276397705,cm
+2019-12-01,Zona teraduk pasut,sla_anom_nonseasonal,-14.125219345092773,cm
+2020-01-01,Zona teraduk pasut,sla_anom_nonseasonal,-7.434629440307617,cm
+2020-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-4.936089038848877,cm
+2020-03-01,Zona teraduk pasut,sla_anom_nonseasonal,-7.593270301818848,cm
+2020-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-3.860027551651001,cm
+2020-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.105578660964966,cm
+2020-06-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.11063814163208,cm
+2020-07-01,Zona teraduk pasut,sla_anom_nonseasonal,-1.5958205461502075,cm
+2020-08-01,Zona teraduk pasut,sla_anom_nonseasonal,4.528225421905518,cm
+2020-09-01,Zona teraduk pasut,sla_anom_nonseasonal,1.8574552536010742,cm
+2020-10-01,Zona teraduk pasut,sla_anom_nonseasonal,4.796850204467773,cm
+2020-11-01,Zona teraduk pasut,sla_anom_nonseasonal,4.163846492767334,cm
+2020-12-01,Zona teraduk pasut,sla_anom_nonseasonal,7.265440940856934,cm
+2021-01-01,Zona teraduk pasut,sla_anom_nonseasonal,7.680413246154785,cm
+2021-02-01,Zona teraduk pasut,sla_anom_nonseasonal,11.910355567932129,cm
+2021-03-01,Zona teraduk pasut,sla_anom_nonseasonal,4.981088638305664,cm
+2021-04-01,Zona teraduk pasut,sla_anom_nonseasonal,7.578960418701172,cm
+2021-05-01,Zona teraduk pasut,sla_anom_nonseasonal,2.303950309753418,cm
+2021-06-01,Zona teraduk pasut,sla_anom_nonseasonal,3.32605242729187,cm
+2021-07-01,Zona teraduk pasut,sla_anom_nonseasonal,10.173727989196777,cm
+2021-08-01,Zona teraduk pasut,sla_anom_nonseasonal,7.705846309661865,cm
+2021-09-01,Zona teraduk pasut,sla_anom_nonseasonal,5.2652740478515625,cm
+2021-10-01,Zona teraduk pasut,sla_anom_nonseasonal,11.045538902282715,cm
+2021-11-01,Zona teraduk pasut,sla_anom_nonseasonal,11.137198448181152,cm
+2021-12-01,Zona teraduk pasut,sla_anom_nonseasonal,13.324759483337402,cm
+2022-01-01,Zona teraduk pasut,sla_anom_nonseasonal,7.740637302398682,cm
+2022-02-01,Zona teraduk pasut,sla_anom_nonseasonal,3.9741666316986084,cm
+2022-03-01,Zona teraduk pasut,sla_anom_nonseasonal,7.210339069366455,cm
+2022-04-01,Zona teraduk pasut,sla_anom_nonseasonal,9.82132625579834,cm
+2022-05-01,Zona teraduk pasut,sla_anom_nonseasonal,15.018808364868164,cm
+2022-06-01,Zona teraduk pasut,sla_anom_nonseasonal,16.025787353515625,cm
+2022-07-01,Zona teraduk pasut,sla_anom_nonseasonal,12.398895263671875,cm
+2022-08-01,Zona teraduk pasut,sla_anom_nonseasonal,12.942500114440918,cm
+2022-09-01,Zona teraduk pasut,sla_anom_nonseasonal,18.324771881103516,cm
+2022-10-01,Zona teraduk pasut,sla_anom_nonseasonal,16.27659797668457,cm
+2022-11-01,Zona teraduk pasut,sla_anom_nonseasonal,14.310401916503906,cm
+2022-12-01,Zona teraduk pasut,sla_anom_nonseasonal,9.152076721191406,cm
+2023-01-01,Zona teraduk pasut,sla_anom_nonseasonal,11.94294548034668,cm
+2023-02-01,Zona teraduk pasut,sla_anom_nonseasonal,11.343633651733398,cm
+2023-03-01,Zona teraduk pasut,sla_anom_nonseasonal,8.828420639038086,cm
+2023-04-01,Zona teraduk pasut,sla_anom_nonseasonal,7.633674621582031,cm
+2023-05-01,Zona teraduk pasut,sla_anom_nonseasonal,2.3788135051727295,cm
+2023-06-01,Zona teraduk pasut,sla_anom_nonseasonal,3.2416369915008545,cm
+2023-07-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.775050163269043,cm
+2023-08-01,Zona teraduk pasut,sla_anom_nonseasonal,-7.001314163208008,cm
+2023-09-01,Zona teraduk pasut,sla_anom_nonseasonal,-7.219422340393066,cm
+2023-10-01,Zona teraduk pasut,sla_anom_nonseasonal,-8.816118240356445,cm
+2023-11-01,Zona teraduk pasut,sla_anom_nonseasonal,-12.985235214233398,cm
+2023-12-01,Zona teraduk pasut,sla_anom_nonseasonal,-9.924601554870605,cm
+2024-01-01,Zona teraduk pasut,sla_anom_nonseasonal,-4.496882438659668,cm
+2024-02-01,Zona teraduk pasut,sla_anom_nonseasonal,-3.8982784748077393,cm
+2024-03-01,Zona teraduk pasut,sla_anom_nonseasonal,1.0674006938934326,cm
+2024-04-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.7261849641799927,cm
+2024-05-01,Zona teraduk pasut,sla_anom_nonseasonal,-2.010242223739624,cm
+2024-06-01,Zona teraduk pasut,sla_anom_nonseasonal,-0.4087368845939636,cm
+2024-07-01,Zona teraduk pasut,sla_anom_nonseasonal,1.2452363967895508,cm
+2024-08-01,Zona teraduk pasut,sla_anom_nonseasonal,2.9588866233825684,cm
+2024-09-01,Zona teraduk pasut,sla_anom_nonseasonal,3.5674636363983154,cm
+2024-10-01,Zona teraduk pasut,sla_anom_nonseasonal,3.6292552947998047,cm
+2024-11-01,Zona teraduk pasut,sla_anom_nonseasonal,3.2278635501861572,cm
+2024-12-01,Zona teraduk pasut,sla_anom_nonseasonal,9.57267951965332,cm
+2015-01-01,Zona front pasut,sla_anom_nonseasonal,1.9237422943115234,cm
+2015-02-01,Zona front pasut,sla_anom_nonseasonal,-2.6230533123016357,cm
+2015-03-01,Zona front pasut,sla_anom_nonseasonal,-3.8706295490264893,cm
+2015-04-01,Zona front pasut,sla_anom_nonseasonal,-7.400208473205566,cm
+2015-05-01,Zona front pasut,sla_anom_nonseasonal,-10.46457290649414,cm
+2015-06-01,Zona front pasut,sla_anom_nonseasonal,-11.707521438598633,cm
+2015-07-01,Zona front pasut,sla_anom_nonseasonal,-14.198249816894531,cm
+2015-08-01,Zona front pasut,sla_anom_nonseasonal,-13.537466049194336,cm
+2015-09-01,Zona front pasut,sla_anom_nonseasonal,-13.44825267791748,cm
+2015-10-01,Zona front pasut,sla_anom_nonseasonal,-19.281206130981445,cm
+2015-11-01,Zona front pasut,sla_anom_nonseasonal,-16.77544403076172,cm
+2015-12-01,Zona front pasut,sla_anom_nonseasonal,-14.244855880737305,cm
+2016-01-01,Zona front pasut,sla_anom_nonseasonal,-17.317737579345703,cm
+2016-02-01,Zona front pasut,sla_anom_nonseasonal,-12.467567443847656,cm
+2016-03-01,Zona front pasut,sla_anom_nonseasonal,-9.680026054382324,cm
+2016-04-01,Zona front pasut,sla_anom_nonseasonal,-10.012808799743652,cm
+2016-05-01,Zona front pasut,sla_anom_nonseasonal,-1.7079215049743652,cm
+2016-06-01,Zona front pasut,sla_anom_nonseasonal,3.2066738605499268,cm
+2016-07-01,Zona front pasut,sla_anom_nonseasonal,0.940484344959259,cm
+2016-08-01,Zona front pasut,sla_anom_nonseasonal,1.576991319656372,cm
+2016-09-01,Zona front pasut,sla_anom_nonseasonal,6.4742255210876465,cm
+2016-10-01,Zona front pasut,sla_anom_nonseasonal,3.715548038482666,cm
+2016-11-01,Zona front pasut,sla_anom_nonseasonal,4.700212478637695,cm
+2016-12-01,Zona front pasut,sla_anom_nonseasonal,0.6775426864624023,cm
+2017-01-01,Zona front pasut,sla_anom_nonseasonal,0.8138633370399475,cm
+2017-02-01,Zona front pasut,sla_anom_nonseasonal,-1.0915539264678955,cm
+2017-03-01,Zona front pasut,sla_anom_nonseasonal,-1.5924149751663208,cm
+2017-04-01,Zona front pasut,sla_anom_nonseasonal,4.211189270019531,cm
+2017-05-01,Zona front pasut,sla_anom_nonseasonal,2.1857004165649414,cm
+2017-06-01,Zona front pasut,sla_anom_nonseasonal,0.6734480261802673,cm
+2017-07-01,Zona front pasut,sla_anom_nonseasonal,1.2293415069580078,cm
+2017-08-01,Zona front pasut,sla_anom_nonseasonal,-1.7257550954818726,cm
+2017-09-01,Zona front pasut,sla_anom_nonseasonal,-1.3993237018585205,cm
+2017-10-01,Zona front pasut,sla_anom_nonseasonal,4.631388187408447,cm
+2017-11-01,Zona front pasut,sla_anom_nonseasonal,4.767033576965332,cm
+2017-12-01,Zona front pasut,sla_anom_nonseasonal,1.3043574094772339,cm
+2018-01-01,Zona front pasut,sla_anom_nonseasonal,3.2209815979003906,cm
+2018-02-01,Zona front pasut,sla_anom_nonseasonal,2.0986132621765137,cm
+2018-03-01,Zona front pasut,sla_anom_nonseasonal,3.13200044631958,cm
+2018-04-01,Zona front pasut,sla_anom_nonseasonal,-1.7643280029296875,cm
+2018-05-01,Zona front pasut,sla_anom_nonseasonal,-2.369847297668457,cm
+2018-06-01,Zona front pasut,sla_anom_nonseasonal,-2.2759697437286377,cm
+2018-07-01,Zona front pasut,sla_anom_nonseasonal,-0.15334321558475494,cm
+2018-08-01,Zona front pasut,sla_anom_nonseasonal,1.1805452108383179,cm
+2018-09-01,Zona front pasut,sla_anom_nonseasonal,-2.2936654090881348,cm
+2018-10-01,Zona front pasut,sla_anom_nonseasonal,-4.950403690338135,cm
+2018-11-01,Zona front pasut,sla_anom_nonseasonal,-5.053710460662842,cm
+2018-12-01,Zona front pasut,sla_anom_nonseasonal,-2.467942714691162,cm
+2019-01-01,Zona front pasut,sla_anom_nonseasonal,-2.235691785812378,cm
+2019-02-01,Zona front pasut,sla_anom_nonseasonal,-2.9660613536834717,cm
+2019-03-01,Zona front pasut,sla_anom_nonseasonal,-2.7074224948883057,cm
+2019-04-01,Zona front pasut,sla_anom_nonseasonal,-4.489283561706543,cm
+2019-05-01,Zona front pasut,sla_anom_nonseasonal,-4.0896315574646,cm
+2019-06-01,Zona front pasut,sla_anom_nonseasonal,-9.741006851196289,cm
+2019-07-01,Zona front pasut,sla_anom_nonseasonal,-9.619390487670898,cm
+2019-08-01,Zona front pasut,sla_anom_nonseasonal,-9.250628471374512,cm
+2019-09-01,Zona front pasut,sla_anom_nonseasonal,-11.104253768920898,cm
+2019-10-01,Zona front pasut,sla_anom_nonseasonal,-10.834043502807617,cm
+2019-11-01,Zona front pasut,sla_anom_nonseasonal,-7.734214782714844,cm
+2019-12-01,Zona front pasut,sla_anom_nonseasonal,-12.523842811584473,cm
+2020-01-01,Zona front pasut,sla_anom_nonseasonal,-7.093857765197754,cm
+2020-02-01,Zona front pasut,sla_anom_nonseasonal,-5.761299133300781,cm
+2020-03-01,Zona front pasut,sla_anom_nonseasonal,-6.833838939666748,cm
+2020-04-01,Zona front pasut,sla_anom_nonseasonal,-3.2229623794555664,cm
+2020-05-01,Zona front pasut,sla_anom_nonseasonal,-2.1947226524353027,cm
+2020-06-01,Zona front pasut,sla_anom_nonseasonal,-1.459951400756836,cm
+2020-07-01,Zona front pasut,sla_anom_nonseasonal,-0.5132357478141785,cm
+2020-08-01,Zona front pasut,sla_anom_nonseasonal,4.086939811706543,cm
+2020-09-01,Zona front pasut,sla_anom_nonseasonal,1.7371686697006226,cm
+2020-10-01,Zona front pasut,sla_anom_nonseasonal,4.187994480133057,cm
+2020-11-01,Zona front pasut,sla_anom_nonseasonal,4.2925920486450195,cm
+2020-12-01,Zona front pasut,sla_anom_nonseasonal,7.18228816986084,cm
+2021-01-01,Zona front pasut,sla_anom_nonseasonal,7.053194999694824,cm
+2021-02-01,Zona front pasut,sla_anom_nonseasonal,11.045348167419434,cm
+2021-03-01,Zona front pasut,sla_anom_nonseasonal,4.640190124511719,cm
+2021-04-01,Zona front pasut,sla_anom_nonseasonal,6.559595108032227,cm
+2021-05-01,Zona front pasut,sla_anom_nonseasonal,2.1363396644592285,cm
+2021-06-01,Zona front pasut,sla_anom_nonseasonal,2.887371301651001,cm
+2021-07-01,Zona front pasut,sla_anom_nonseasonal,9.596028327941895,cm
+2021-08-01,Zona front pasut,sla_anom_nonseasonal,7.06917667388916,cm
+2021-09-01,Zona front pasut,sla_anom_nonseasonal,5.674644947052002,cm
+2021-10-01,Zona front pasut,sla_anom_nonseasonal,10.224382400512695,cm
+2021-11-01,Zona front pasut,sla_anom_nonseasonal,10.846846580505371,cm
+2021-12-01,Zona front pasut,sla_anom_nonseasonal,12.399493217468262,cm
+2022-01-01,Zona front pasut,sla_anom_nonseasonal,6.893727779388428,cm
+2022-02-01,Zona front pasut,sla_anom_nonseasonal,4.107185363769531,cm
+2022-03-01,Zona front pasut,sla_anom_nonseasonal,7.1367573738098145,cm
+2022-04-01,Zona front pasut,sla_anom_nonseasonal,9.894859313964844,cm
+2022-05-01,Zona front pasut,sla_anom_nonseasonal,14.269500732421875,cm
+2022-06-01,Zona front pasut,sla_anom_nonseasonal,15.3691987991333,cm
+2022-07-01,Zona front pasut,sla_anom_nonseasonal,11.140352249145508,cm
+2022-08-01,Zona front pasut,sla_anom_nonseasonal,12.509135246276855,cm
+2022-09-01,Zona front pasut,sla_anom_nonseasonal,16.890216827392578,cm
+2022-10-01,Zona front pasut,sla_anom_nonseasonal,16.67595863342285,cm
+2022-11-01,Zona front pasut,sla_anom_nonseasonal,13.611251831054688,cm
+2022-12-01,Zona front pasut,sla_anom_nonseasonal,8.974358558654785,cm
+2023-01-01,Zona front pasut,sla_anom_nonseasonal,12.057354927062988,cm
+2023-02-01,Zona front pasut,sla_anom_nonseasonal,10.98961067199707,cm
+2023-03-01,Zona front pasut,sla_anom_nonseasonal,8.960042953491211,cm
+2023-04-01,Zona front pasut,sla_anom_nonseasonal,7.390073776245117,cm
+2023-05-01,Zona front pasut,sla_anom_nonseasonal,2.9813601970672607,cm
+2023-06-01,Zona front pasut,sla_anom_nonseasonal,2.544416666030884,cm
+2023-07-01,Zona front pasut,sla_anom_nonseasonal,-0.17367438971996307,cm
+2023-08-01,Zona front pasut,sla_anom_nonseasonal,-5.507726192474365,cm
+2023-09-01,Zona front pasut,sla_anom_nonseasonal,-6.400836944580078,cm
+2023-10-01,Zona front pasut,sla_anom_nonseasonal,-8.61730670928955,cm
+2023-11-01,Zona front pasut,sla_anom_nonseasonal,-12.443066596984863,cm
+2023-12-01,Zona front pasut,sla_anom_nonseasonal,-10.414399147033691,cm
+2024-01-01,Zona front pasut,sla_anom_nonseasonal,-5.315577030181885,cm
+2024-02-01,Zona front pasut,sla_anom_nonseasonal,-3.3312225341796875,cm
+2024-03-01,Zona front pasut,sla_anom_nonseasonal,0.8153418302536011,cm
+2024-04-01,Zona front pasut,sla_anom_nonseasonal,-1.1661264896392822,cm
+2024-05-01,Zona front pasut,sla_anom_nonseasonal,-0.7462047338485718,cm
+2024-06-01,Zona front pasut,sla_anom_nonseasonal,0.5033411383628845,cm
+2024-07-01,Zona front pasut,sla_anom_nonseasonal,1.7516895532608032,cm
+2024-08-01,Zona front pasut,sla_anom_nonseasonal,3.5987892150878906,cm
+2024-09-01,Zona front pasut,sla_anom_nonseasonal,3.8700761795043945,cm
+2024-10-01,Zona front pasut,sla_anom_nonseasonal,4.247688293457031,cm
+2024-11-01,Zona front pasut,sla_anom_nonseasonal,3.7885007858276367,cm
+2024-12-01,Zona front pasut,sla_anom_nonseasonal,9.11300277709961,cm
+2015-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.969729483127594,cm
+2015-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.181730031967163,cm
+2015-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.898084878921509,cm
+2015-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-6.644641399383545,cm
+2015-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,-9.079499244689941,cm
+2015-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,-10.993577003479004,cm
+2015-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,-13.063408851623535,cm
+2015-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,-13.10163402557373,cm
+2015-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,-13.038938522338867,cm
+2015-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,-17.949323654174805,cm
+2015-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,-17.105945587158203,cm
+2015-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,-15.013588905334473,cm
+2016-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,-16.17144012451172,cm
+2016-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-12.341357231140137,cm
+2016-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,-10.061447143554688,cm
+2016-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-9.43435001373291,cm
+2016-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,-2.8981142044067383,cm
+2016-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.5039098262786865,cm
+2016-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.2234441637992859,cm
+2016-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.5285170078277588,cm
+2016-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.7316830158233643,cm
+2016-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.058255672454834,cm
+2016-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.7900240421295166,cm
+2016-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.8713931441307068,cm
+2017-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.8317583799362183,cm
+2017-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.29622095823287964,cm
+2017-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,-1.8307397365570068,cm
+2017-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.194631576538086,cm
+2017-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.8297598361968994,cm
+2017-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.29833555221557617,cm
+2017-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.3551738262176514,cm
+2017-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.44227996468544006,cm
+2017-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.32483479380607605,cm
+2017-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.677996873855591,cm
+2017-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.266005277633667,cm
+2017-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.443605422973633,cm
+2018-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,4.245786666870117,cm
+2018-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.2767105102539062,cm
+2018-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.5138559341430664,cm
+2018-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.975449800491333,cm
+2018-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,-2.3625295162200928,cm
+2018-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,-1.7794241905212402,cm
+2018-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.2699214816093445,cm
+2018-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.1788463592529297,cm
+2018-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,-1.7397388219833374,cm
+2018-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,-4.068068981170654,cm
+2018-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,-5.510321140289307,cm
+2018-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.4740920066833496,cm
+2019-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.8506484031677246,cm
+2019-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.1572866439819336,cm
+2019-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,-2.3137125968933105,cm
+2019-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.497636556625366,cm
+2019-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.6770644187927246,cm
+2019-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,-8.943648338317871,cm
+2019-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,-8.749870300292969,cm
+2019-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,-8.188338279724121,cm
+2019-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,-10.489706039428711,cm
+2019-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,-10.16614818572998,cm
+2019-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,-6.871313571929932,cm
+2019-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,-9.970635414123535,cm
+2020-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,-7.028400421142578,cm
+2020-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-6.669593811035156,cm
+2020-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,-6.594506740570068,cm
+2020-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-2.7591590881347656,cm
+2020-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,-1.3787610530853271,cm
+2020-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.030978962779045105,cm
+2020-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.05246128514409065,cm
+2020-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.8471460342407227,cm
+2020-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.0964150428771973,cm
+2020-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,4.203371524810791,cm
+2020-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,4.715712070465088,cm
+2020-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,7.34221887588501,cm
+2021-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,7.306788921356201,cm
+2021-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,9.918853759765625,cm
+2021-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,6.105069160461426,cm
+2021-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,5.670840263366699,cm
+2021-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.8054518699645996,cm
+2021-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.2497243881225586,cm
+2021-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,7.223294734954834,cm
+2021-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,5.351017475128174,cm
+2021-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,6.329995155334473,cm
+2021-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,8.939705848693848,cm
+2021-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,9.953264236450195,cm
+2021-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,11.77156925201416,cm
+2022-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,6.275789260864258,cm
+2022-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,4.336501598358154,cm
+2022-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,7.146975517272949,cm
+2022-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,9.488558769226074,cm
+2022-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,12.377079010009766,cm
+2022-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,13.50485610961914,cm
+2022-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,10.619171142578125,cm
+2022-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,12.064339637756348,cm
+2022-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,14.710363388061523,cm
+2022-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,15.918625831604004,cm
+2022-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,13.508447647094727,cm
+2022-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,9.306822776794434,cm
+2023-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,12.027508735656738,cm
+2023-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,10.647489547729492,cm
+2023-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,8.930071830749512,cm
+2023-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,7.262538909912109,cm
+2023-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.081221103668213,cm
+2023-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.6642606258392334,cm
+2023-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.8932321071624756,cm
+2023-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,-3.203233242034912,cm
+2023-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,-4.41156530380249,cm
+2023-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,-7.222515106201172,cm
+2023-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,-10.260453224182129,cm
+2023-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,-11.763593673706055,cm
+2024-01-01,Zona berlapis (paparan),sla_anom_nonseasonal,-5.606872081756592,cm
+2024-02-01,Zona berlapis (paparan),sla_anom_nonseasonal,-2.53336501121521,cm
+2024-03-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.0025188305880874395,cm
+2024-04-01,Zona berlapis (paparan),sla_anom_nonseasonal,-0.3053325414657593,cm
+2024-05-01,Zona berlapis (paparan),sla_anom_nonseasonal,0.3024565577507019,cm
+2024-06-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.5265398025512695,cm
+2024-07-01,Zona berlapis (paparan),sla_anom_nonseasonal,1.7164255380630493,cm
+2024-08-01,Zona berlapis (paparan),sla_anom_nonseasonal,2.9656217098236084,cm
+2024-09-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.1363282203674316,cm
+2024-10-01,Zona berlapis (paparan),sla_anom_nonseasonal,3.608103036880493,cm
+2024-11-01,Zona berlapis (paparan),sla_anom_nonseasonal,4.514578819274902,cm
+2024-12-01,Zona berlapis (paparan),sla_anom_nonseasonal,8.486298561096191,cm
+2015-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.7620530128479004,cm
+2015-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-3.4871504306793213,cm
+2015-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-4.067460536956787,cm
+2015-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-7.265844345092773,cm
+2015-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-9.253323554992676,cm
+2015-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-10.84524917602539,cm
+2015-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-12.93063735961914,cm
+2015-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-14.656657218933105,cm
+2015-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-15.027215957641602,cm
+2015-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-17.898311614990234,cm
+2015-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-17.23550796508789,cm
+2015-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-15.652363777160645,cm
+2016-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-14.48145866394043,cm
+2016-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-12.223382949829102,cm
+2016-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-10.784854888916016,cm
+2016-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-10.233050346374512,cm
+2016-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-4.55330228805542,cm
+2016-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.48373058438301086,cm
+2016-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.47881174087524414,cm
+2016-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.2449222803115845,cm
+2016-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,4.2666192054748535,cm
+2016-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.9759621620178223,cm
+2016-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,4.193814277648926,cm
+2016-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.065063714981079,cm
+2017-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.7758876085281372,cm
+2017-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.38103505969047546,cm
+2017-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-1.7332162857055664,cm
+2017-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.3518524765968323,cm
+2017-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.9121004343032837,cm
+2017-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.5527698397636414,cm
+2017-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.7579717040061951,cm
+2017-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.8449113965034485,cm
+2017-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.8415222764015198,cm
+2017-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.761817693710327,cm
+2017-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,4.015617847442627,cm
+2017-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.952130079269409,cm
+2018-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,4.520481109619141,cm
+2018-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.454387664794922,cm
+2018-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.0802958011627197,cm
+2018-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.8440033197402954,cm
+2018-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-1.0874979496002197,cm
+2018-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.8565946817398071,cm
+2018-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.40010201930999756,cm
+2018-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.7777174711227417,cm
+2018-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-1.2145538330078125,cm
+2018-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-3.5683560371398926,cm
+2018-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-5.136858940124512,cm
+2018-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-3.4473519325256348,cm
+2019-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-4.216781139373779,cm
+2019-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-2.570819139480591,cm
+2019-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-1.3027232885360718,cm
+2019-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-2.064627170562744,cm
+2019-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-3.6748275756835938,cm
+2019-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-8.741368293762207,cm
+2019-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-8.425567626953125,cm
+2019-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-7.29184103012085,cm
+2019-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-9.257158279418945,cm
+2019-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-10.427699089050293,cm
+2019-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-6.305183410644531,cm
+2019-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-8.855929374694824,cm
+2020-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-6.81062650680542,cm
+2020-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-6.312015533447266,cm
+2020-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-5.353726863861084,cm
+2020-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-2.339297294616699,cm
+2020-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.7597432136535645,cm
+2020-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,0.1310470551252365,cm
+2020-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.2744840383529663,cm
+2020-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.306074619293213,cm
+2020-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.707099437713623,cm
+2020-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,5.724653244018555,cm
+2020-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,4.751290321350098,cm
+2020-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,8.262325286865234,cm
+2021-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,7.703721523284912,cm
+2021-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,9.493013381958008,cm
+2021-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.608062744140625,cm
+2021-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.813708782196045,cm
+2021-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.7951462268829346,cm
+2021-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.8244603872299194,cm
+2021-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.179563999176025,cm
+2021-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.211699962615967,cm
+2021-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.315035343170166,cm
+2021-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,9.370529174804688,cm
+2021-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,10.610438346862793,cm
+2021-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,11.281752586364746,cm
+2022-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,5.723217010498047,cm
+2022-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,5.37313985824585,cm
+2022-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,7.365285396575928,cm
+2022-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,9.175698280334473,cm
+2022-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,12.155868530273438,cm
+2022-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,13.619356155395508,cm
+2022-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,10.766037940979004,cm
+2022-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,12.33679485321045,cm
+2022-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,14.717530250549316,cm
+2022-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,14.819865226745605,cm
+2022-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,11.60800552368164,cm
+2022-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,7.298879623413086,cm
+2023-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,10.26496410369873,cm
+2023-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,10.52153491973877,cm
+2023-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,8.972878456115723,cm
+2023-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,6.9492034912109375,cm
+2023-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.932020425796509,cm
+2023-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.062206506729126,cm
+2023-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.4365108013153076,cm
+2023-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-3.919896125793457,cm
+2023-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-5.414051055908203,cm
+2023-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-7.8802103996276855,cm
+2023-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-9.759096145629883,cm
+2023-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-12.209249496459961,cm
+2024-01-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-6.241457939147949,cm
+2024-02-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-2.8676717281341553,cm
+2024-03-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.7845402956008911,cm
+2024-04-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.5436394810676575,cm
+2024-05-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,-0.46644097566604614,cm
+2024-06-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.7696424722671509,cm
+2024-07-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.8205499649047852,cm
+2024-08-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,1.8360967636108398,cm
+2024-09-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,2.7482166290283203,cm
+2024-10-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.121750831604004,cm
+2024-11-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,3.2574801445007324,cm
+2024-12-01,Tepi paparan/laut dalam (>200 m),sla_anom_nonseasonal,8.304742813110352,cm
+2015-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.6976075172424316,cm
+2015-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.445098638534546,cm
+2015-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.9724302291870117,cm
+2015-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-6.171226501464844,cm
+2015-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-7.083281517028809,cm
+2015-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-12.114726066589355,cm
+2015-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-13.607220649719238,cm
+2015-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-12.82937240600586,cm
+2015-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-13.751827239990234,cm
+2015-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-21.631227493286133,cm
+2015-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-15.672575950622559,cm
+2015-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-12.413010597229004,cm
+2016-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-19.476593017578125,cm
+2016-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-16.872539520263672,cm
+2016-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-9.675272941589355,cm
+2016-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-10.67992877960205,cm
+2016-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.7415947914123535,cm
+2016-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,5.130716323852539,cm
+2016-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.0030591904651373625,cm
+2016-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,0.32813912630081177,cm
+2016-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,7.382421970367432,cm
+2016-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.996926784515381,cm
+2016-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,4.427573204040527,cm
+2016-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.9517649412155151,cm
+2017-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.014652967453003,cm
+2017-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.709153413772583,cm
+2017-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.6022558212280273,cm
+2017-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.4690043926239014,cm
+2017-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,0.6076956987380981,cm
+2017-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.4614440202713013,cm
+2017-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.10252541303634644,cm
+2017-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.0017554759979248,cm
+2017-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.6465150713920593,cm
+2017-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,6.044903755187988,cm
+2017-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.0462067127227783,cm
+2017-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.9518983364105225,cm
+2018-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.501313328742981,cm
+2018-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,0.13835470378398895,cm
+2018-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,1.6106663942337036,cm
+2018-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.3899624347686768,cm
+2018-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-5.559499740600586,cm
+2018-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.5612049102783203,cm
+2018-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.2392909526824951,cm
+2018-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,1.2527745962142944,cm
+2018-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.1477140188217163,cm
+2018-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-5.783952713012695,cm
+2018-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-7.159134387969971,cm
+2018-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,0.06720269471406937,cm
+2019-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.9876772165298462,cm
+2019-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.093503475189209,cm
+2019-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.0723857879638672,cm
+2019-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-4.087705135345459,cm
+2019-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-4.684389114379883,cm
+2019-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-9.838678359985352,cm
+2019-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-6.281559944152832,cm
+2019-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-7.311885833740234,cm
+2019-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-11.310845375061035,cm
+2019-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-9.437271118164062,cm
+2019-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-5.44506311416626,cm
+2019-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-16.563434600830078,cm
+2020-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-7.636683464050293,cm
+2020-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.893397331237793,cm
+2020-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-9.168877601623535,cm
+2020-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.3272054195404053,cm
+2020-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.2089531421661377,cm
+2020-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.9891345500946045,cm
+2020-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.4334092140197754,cm
+2020-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,4.678062915802002,cm
+2020-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,1.6526471376419067,cm
+2020-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,4.985255718231201,cm
+2020-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.245800495147705,cm
+2020-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,6.044183254241943,cm
+2021-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,6.640257358551025,cm
+2021-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,13.48855209350586,cm
+2021-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,5.028390407562256,cm
+2021-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,7.0918450355529785,cm
+2021-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.569021463394165,cm
+2021-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,4.017186164855957,cm
+2021-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,10.976861000061035,cm
+2021-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,7.807046413421631,cm
+2021-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.70593523979187,cm
+2021-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,11.591580390930176,cm
+2021-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,12.100768089294434,cm
+2021-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,15.871520042419434,cm
+2022-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,9.519417762756348,cm
+2022-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.8871090412139893,cm
+2022-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,5.728238105773926,cm
+2022-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,9.404146194458008,cm
+2022-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,15.735960006713867,cm
+2022-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,15.679787635803223,cm
+2022-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,13.067887306213379,cm
+2022-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,11.985450744628906,cm
+2022-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,19.217037200927734,cm
+2022-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,15.601271629333496,cm
+2022-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,15.384820938110352,cm
+2022-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,10.890881538391113,cm
+2023-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,14.022795677185059,cm
+2023-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,12.329574584960938,cm
+2023-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,8.799110412597656,cm
+2023-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,9.078248977661133,cm
+2023-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,1.8634752035140991,cm
+2023-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,6.201863765716553,cm
+2023-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-0.7490545511245728,cm
+2023-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-7.968903064727783,cm
+2023-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-6.914789199829102,cm
+2023-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-8.076922416687012,cm
+2023-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-12.918876647949219,cm
+2023-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-8.615096092224121,cm
+2024-01-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.2631562948226929,cm
+2024-02-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-2.8299009799957275,cm
+2024-03-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.324815511703491,cm
+2024-04-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.387217402458191,cm
+2024-05-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-3.9816224575042725,cm
+2024-06-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,-1.0643665790557861,cm
+2024-07-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,1.3713690042495728,cm
+2024-08-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.0604424476623535,cm
+2024-09-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.8136518001556396,cm
+2024-10-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,3.7094335556030273,cm
+2024-11-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,2.9904818534851074,cm
+2024-12-01,"Kotak paparan timur (hulu angin, >138,5 BT)",sla_anom_nonseasonal,9.621419906616211,cm
+2015-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.4864314794540405,cm
+2015-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.2602617740631104,cm
+2015-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.801100492477417,cm
+2015-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-6.999988079071045,cm
+2015-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-9.44455623626709,cm
+2015-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-10.974627494812012,cm
+2015-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-13.27416706085205,cm
+2015-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-13.51664924621582,cm
+2015-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-13.425529479980469,cm
+2015-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-18.294858932495117,cm
+2015-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-17.101253509521484,cm
+2015-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-15.197067260742188,cm
+2016-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-16.05144691467285,cm
+2016-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-11.963265419006348,cm
+2016-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-9.977057456970215,cm
+2016-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-9.748827934265137,cm
+2016-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.1310946941375732,cm
+2016-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.366929292678833,cm
+2016-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.2554541826248169,cm
+2016-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.0616419315338135,cm
+2016-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.047304630279541,cm
+2016-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.980412244796753,cm
+2016-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.9678852558135986,cm
+2016-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.1497464179992676,cm
+2017-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.9953480958938599,cm
+2017-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.3417291045188904,cm
+2017-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-1.8064337968826294,cm
+2017-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.4520314931869507,cm
+2017-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.2785606384277344,cm
+2017-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.6929872035980225,cm
+2017-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.3440924882888794,cm
+2017-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.7411927580833435,cm
+2017-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.6136347055435181,cm
+2017-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.544584035873413,cm
+2017-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.6992084980010986,cm
+2017-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.7340288162231445,cm
+2018-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.291784763336182,cm
+2018-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.1587142944335938,cm
+2018-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.5842909812927246,cm
+2018-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.8288865685462952,cm
+2018-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-2.1838443279266357,cm
+2018-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-1.577826738357544,cm
+2018-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.5479322075843811,cm
+2018-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.9154298901557922,cm
+2018-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-1.868818998336792,cm
+2018-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.890108108520508,cm
+2018-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-5.352790355682373,cm
+2018-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.183485269546509,cm
+2019-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.7248244285583496,cm
+2019-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.544983148574829,cm
+2019-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-2.1746017932891846,cm
+2019-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.550712823867798,cm
+2019-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.7143073081970215,cm
+2019-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-8.797922134399414,cm
+2019-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-8.859661102294922,cm
+2019-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-8.215770721435547,cm
+2019-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-10.2722749710083,cm
+2019-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-10.00749397277832,cm
+2019-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-7.0205254554748535,cm
+2019-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-10.01478385925293,cm
+2020-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-6.783431529998779,cm
+2020-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-6.28663969039917,cm
+2020-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-6.507416725158691,cm
+2020-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-2.7516705989837646,cm
+2020-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-1.3447574377059937,cm
+2020-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.06998095661401749,cm
+2020-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.39466020464897156,cm
+2020-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.9927690029144287,cm
+2020-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.3650245666503906,cm
+2020-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.5010271072387695,cm
+2020-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.874569892883301,cm
+2020-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,7.712519645690918,cm
+2021-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,7.578850269317627,cm
+2021-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,10.065135955810547,cm
+2021-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,6.370378017425537,cm
+2021-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,6.025925159454346,cm
+2021-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.9308316707611084,cm
+2021-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.056743860244751,cm
+2021-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,7.1551713943481445,cm
+2021-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,5.661828517913818,cm
+2021-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,6.5213446617126465,cm
+2021-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,9.159786224365234,cm
+2021-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,10.054405212402344,cm
+2021-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,11.404415130615234,cm
+2022-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,5.820908546447754,cm
+2022-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.34417724609375,cm
+2022-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,7.3285322189331055,cm
+2022-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,9.583893775939941,cm
+2022-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,12.518722534179688,cm
+2022-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,13.676176071166992,cm
+2022-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,10.78590202331543,cm
+2022-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,12.218110084533691,cm
+2022-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,14.886112213134766,cm
+2022-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,15.967422485351562,cm
+2022-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,13.293516159057617,cm
+2022-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,8.914998054504395,cm
+2023-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,11.358562469482422,cm
+2023-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,10.595462799072266,cm
+2023-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,8.626977920532227,cm
+2023-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,7.155257225036621,cm
+2023-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.0630390644073486,cm
+2023-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,2.230135679244995,cm
+2023-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.9918980002403259,cm
+2023-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-3.4533352851867676,cm
+2023-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-4.870182037353516,cm
+2023-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-7.699936389923096,cm
+2023-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-10.878729820251465,cm
+2023-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-11.850130081176758,cm
+2024-01-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-5.972182750701904,cm
+2024-02-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-2.7666120529174805,cm
+2024-03-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.64356929063797,cm
+2024-04-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,-0.3370218276977539,cm
+2024-05-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,0.027406934648752213,cm
+2024-06-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.397385597229004,cm
+2024-07-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,1.7545816898345947,cm
+2024-08-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.0771682262420654,cm
+2024-09-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.230656147003174,cm
+2024-10-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,3.739164352416992,cm
+2024-11-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,4.463712692260742,cm
+2024-12-01,"Kotak paparan barat (hilir angin, <135,5 BT)",sla_anom_nonseasonal,8.329756736755371,cm
+2008-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6925.0,mm
+2008-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6981.0,mm
+2008-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7047.0,mm
+2009-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7073.0,mm
+2009-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7091.0,mm
+2009-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7063.0,mm
+2009-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7022.0,mm
+2009-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6966.0,mm
+2009-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6939.0,mm
+2009-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6886.0,mm
+2009-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6860.0,mm
+2009-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6884.0,mm
+2009-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6880.0,mm
+2009-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6921.0,mm
+2009-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,6935.0,mm
+2010-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,6937.0,mm
+2010-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,6941.0,mm
+2010-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,6975.0,mm
+2010-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,6961.0,mm
+2010-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6964.0,mm
+2010-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6920.0,mm
+2010-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6925.0,mm
+2010-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6943.0,mm
+2010-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6977.0,mm
+2010-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,7049.0,mm
+2010-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,7093.0,mm
+2010-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7149.0,mm
+2011-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7171.0,mm
+2011-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7167.0,mm
+2011-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7173.0,mm
+2011-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7106.0,mm
+2011-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,7010.0,mm
+2011-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6938.0,mm
+2011-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6886.0,mm
+2011-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6874.0,mm
+2011-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6876.0,mm
+2011-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6960.0,mm
+2011-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6992.0,mm
+2011-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7085.0,mm
+2012-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7087.0,mm
+2012-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7118.0,mm
+2012-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7167.0,mm
+2012-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7085.0,mm
+2012-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,7007.0,mm
+2012-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6933.0,mm
+2012-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6911.0,mm
+2012-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6896.0,mm
+2012-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6921.0,mm
+2012-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6946.0,mm
+2012-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6976.0,mm
+2012-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7000.0,mm
+2013-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7035.0,mm
+2013-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7044.0,mm
+2013-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7082.0,mm
+2013-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7068.0,mm
+2013-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,7059.0,mm
+2013-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,7026.0,mm
+2013-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6954.0,mm
+2013-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6930.0,mm
+2013-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6945.0,mm
+2013-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6985.0,mm
+2013-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7028.0,mm
+2014-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7062.0,mm
+2014-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7097.0,mm
+2014-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7061.0,mm
+2014-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7002.0,mm
+2014-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6943.0,mm
+2014-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6896.0,mm
+2014-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6853.0,mm
+2014-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6849.0,mm
+2014-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6886.0,mm
+2014-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6881.0,mm
+2014-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6947.0,mm
+2014-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7004.0,mm
+2015-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7074.0,mm
+2015-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7064.0,mm
+2015-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7006.0,mm
+2015-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,6971.0,mm
+2015-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6879.0,mm
+2015-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6818.0,mm
+2015-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6765.0,mm
+2015-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6751.0,mm
+2015-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6778.0,mm
+2015-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6771.0,mm
+2015-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6849.0,mm
+2015-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,6890.0,mm
+2016-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,6892.0,mm
+2016-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,6949.0,mm
+2016-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,6959.0,mm
+2016-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,6915.0,mm
+2016-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6933.0,mm
+2016-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6946.0,mm
+2016-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6893.0,mm
+2016-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6905.0,mm
+2016-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6957.0,mm
+2016-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6989.0,mm
+2016-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,7051.0,mm
+2016-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7063.0,mm
+2017-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7077.0,mm
+2017-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7090.0,mm
+2017-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7087.0,mm
+2017-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7026.0,mm
+2017-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6970.0,mm
+2017-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6944.0,mm
+2017-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6940.0,mm
+2017-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6918.0,mm
+2017-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6920.0,mm
+2017-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,7011.0,mm
+2017-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,7057.0,mm
+2017-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7072.0,mm
+2018-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7124.0,mm
+2018-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7129.0,mm
+2018-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7102.0,mm
+2018-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7051.0,mm
+2018-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6961.0,mm
+2018-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6933.0,mm
+2018-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6922.0,mm
+2018-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6927.0,mm
+2018-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6913.0,mm
+2018-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6934.0,mm
+2018-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6962.0,mm
+2018-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7004.0,mm
+2019-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7024.0,mm
+2019-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7032.0,mm
+2019-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7055.0,mm
+2019-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6918.0,mm
+2019-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6853.0,mm
+2019-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6844.0,mm
+2019-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6825.0,mm
+2019-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6809.0,mm
+2019-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,6862.0,mm
+2019-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,6912.0,mm
+2019-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,6968.0,mm
+2020-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,6987.0,mm
+2020-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7017.0,mm
+2020-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7027.0,mm
+2020-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,6995.0,mm
+2020-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,6960.0,mm
+2020-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6925.0,mm
+2020-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6916.0,mm
+2020-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6930.0,mm
+2020-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6933.0,mm
+2020-10-01,Saumlaki (PSMSL 2274),psmsl_rlr,7023.0,mm
+2020-11-01,Saumlaki (PSMSL 2274),psmsl_rlr,7053.0,mm
+2020-12-01,Saumlaki (PSMSL 2274),psmsl_rlr,7132.0,mm
+2021-01-01,Saumlaki (PSMSL 2274),psmsl_rlr,7167.0,mm
+2021-02-01,Saumlaki (PSMSL 2274),psmsl_rlr,7176.0,mm
+2021-03-01,Saumlaki (PSMSL 2274),psmsl_rlr,7148.0,mm
+2021-04-01,Saumlaki (PSMSL 2274),psmsl_rlr,7115.0,mm
+2021-05-01,Saumlaki (PSMSL 2274),psmsl_rlr,7026.0,mm
+2021-06-01,Saumlaki (PSMSL 2274),psmsl_rlr,6966.0,mm
+2021-07-01,Saumlaki (PSMSL 2274),psmsl_rlr,6997.0,mm
+2021-08-01,Saumlaki (PSMSL 2274),psmsl_rlr,6976.0,mm
+2021-09-01,Saumlaki (PSMSL 2274),psmsl_rlr,6997.0,mm

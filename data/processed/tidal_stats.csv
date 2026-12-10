@@ -1,0 +1,14 @@
+variable,value,unit
+luas_teraduk_pasut_m2,4.836e+04,km2
+fraksi_teraduk_pasut_m2,0.132,1
+panjang_front_m2,2606,km
+luas_teraduk_pasut_spring,8.525e+04,km2
+fraksi_teraduk_pasut_spring,0.2327,1
+panjang_front_spring,4102,km
+luas_teraduk_pasut_neap,1.584e+04,km2
+fraksi_teraduk_pasut_neap,0.04324,1
+panjang_front_neap,1134,km
+geser_front_perbani_ke_purnama_median,12.56,km
+geser_front_perbani_ke_purnama_p90,48.69,km
+luas_perairan_domain,3.663e+05,km2
+hu3_kritis_dipakai,2.7,log10(m-2 s3)

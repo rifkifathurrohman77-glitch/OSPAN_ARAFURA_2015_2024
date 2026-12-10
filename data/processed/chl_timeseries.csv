@@ -1,0 +1,1801 @@
+date,region,variable,value,unit
+2015-01-01,Domain Arafura,chl,0.7728994,mg m-3
+2015-02-01,Domain Arafura,chl,0.91094166,mg m-3
+2015-03-01,Domain Arafura,chl,0.9128838,mg m-3
+2015-04-01,Domain Arafura,chl,0.8148437,mg m-3
+2015-05-01,Domain Arafura,chl,0.7731667,mg m-3
+2015-06-01,Domain Arafura,chl,0.9309602,mg m-3
+2015-07-01,Domain Arafura,chl,1.0102053,mg m-3
+2015-08-01,Domain Arafura,chl,1.2491244,mg m-3
+2015-09-01,Domain Arafura,chl,1.4044766,mg m-3
+2015-10-01,Domain Arafura,chl,1.1904998,mg m-3
+2015-11-01,Domain Arafura,chl,0.7186377,mg m-3
+2015-12-01,Domain Arafura,chl,0.7383278,mg m-3
+2016-01-01,Domain Arafura,chl,0.6834536,mg m-3
+2016-02-01,Domain Arafura,chl,0.86020297,mg m-3
+2016-03-01,Domain Arafura,chl,0.77364874,mg m-3
+2016-04-01,Domain Arafura,chl,1.0752103,mg m-3
+2016-05-01,Domain Arafura,chl,0.89708126,mg m-3
+2016-06-01,Domain Arafura,chl,1.0585676,mg m-3
+2016-07-01,Domain Arafura,chl,1.2506567,mg m-3
+2016-08-01,Domain Arafura,chl,1.3775885,mg m-3
+2016-09-01,Domain Arafura,chl,1.3765727,mg m-3
+2016-10-01,Domain Arafura,chl,1.3707095,mg m-3
+2016-11-01,Domain Arafura,chl,0.925347,mg m-3
+2016-12-01,Domain Arafura,chl,0.724831,mg m-3
+2017-01-01,Domain Arafura,chl,0.9131425,mg m-3
+2017-02-01,Domain Arafura,chl,0.98012024,mg m-3
+2017-03-01,Domain Arafura,chl,0.9749857,mg m-3
+2017-04-01,Domain Arafura,chl,1.1080856,mg m-3
+2017-05-01,Domain Arafura,chl,0.826053,mg m-3
+2017-06-01,Domain Arafura,chl,1.0370904,mg m-3
+2017-07-01,Domain Arafura,chl,1.0157223,mg m-3
+2017-08-01,Domain Arafura,chl,1.3735152,mg m-3
+2017-09-01,Domain Arafura,chl,1.3026255,mg m-3
+2017-10-01,Domain Arafura,chl,1.0627433,mg m-3
+2017-11-01,Domain Arafura,chl,0.7452962,mg m-3
+2017-12-01,Domain Arafura,chl,0.705998,mg m-3
+2018-01-01,Domain Arafura,chl,0.78651273,mg m-3
+2018-02-01,Domain Arafura,chl,0.79499584,mg m-3
+2018-03-01,Domain Arafura,chl,0.91703314,mg m-3
+2018-04-01,Domain Arafura,chl,0.86629087,mg m-3
+2018-05-01,Domain Arafura,chl,0.85795873,mg m-3
+2018-06-01,Domain Arafura,chl,0.98826915,mg m-3
+2018-07-01,Domain Arafura,chl,1.1753765,mg m-3
+2018-08-01,Domain Arafura,chl,1.2464232,mg m-3
+2018-09-01,Domain Arafura,chl,1.2751507,mg m-3
+2018-10-01,Domain Arafura,chl,0.9823321,mg m-3
+2018-11-01,Domain Arafura,chl,0.7917075,mg m-3
+2018-12-01,Domain Arafura,chl,0.61848134,mg m-3
+2019-01-01,Domain Arafura,chl,0.7976964,mg m-3
+2019-02-01,Domain Arafura,chl,0.8747781,mg m-3
+2019-03-01,Domain Arafura,chl,0.9225116,mg m-3
+2019-04-01,Domain Arafura,chl,1.0592185,mg m-3
+2019-05-01,Domain Arafura,chl,0.9270596,mg m-3
+2019-06-01,Domain Arafura,chl,1.1350259,mg m-3
+2019-07-01,Domain Arafura,chl,1.1355629,mg m-3
+2019-08-01,Domain Arafura,chl,1.2805837,mg m-3
+2019-09-01,Domain Arafura,chl,1.37351,mg m-3
+2019-10-01,Domain Arafura,chl,1.329507,mg m-3
+2019-11-01,Domain Arafura,chl,1.0943993,mg m-3
+2019-12-01,Domain Arafura,chl,0.7576711,mg m-3
+2020-01-01,Domain Arafura,chl,0.7360972,mg m-3
+2020-02-01,Domain Arafura,chl,0.8917133,mg m-3
+2020-03-01,Domain Arafura,chl,0.9587328,mg m-3
+2020-04-01,Domain Arafura,chl,1.0863245,mg m-3
+2020-05-01,Domain Arafura,chl,0.98976547,mg m-3
+2020-06-01,Domain Arafura,chl,1.0636982,mg m-3
+2020-07-01,Domain Arafura,chl,1.1172404,mg m-3
+2020-08-01,Domain Arafura,chl,1.428445,mg m-3
+2020-09-01,Domain Arafura,chl,1.3249762,mg m-3
+2020-10-01,Domain Arafura,chl,1.2082837,mg m-3
+2020-11-01,Domain Arafura,chl,0.9560284,mg m-3
+2020-12-01,Domain Arafura,chl,0.8679188,mg m-3
+2021-01-01,Domain Arafura,chl,0.98475826,mg m-3
+2021-02-01,Domain Arafura,chl,1.1172547,mg m-3
+2021-03-01,Domain Arafura,chl,1.0930744,mg m-3
+2021-04-01,Domain Arafura,chl,1.0608193,mg m-3
+2021-05-01,Domain Arafura,chl,1.05827,mg m-3
+2021-06-01,Domain Arafura,chl,0.9757889,mg m-3
+2021-07-01,Domain Arafura,chl,1.0546451,mg m-3
+2021-08-01,Domain Arafura,chl,1.2076037,mg m-3
+2021-09-01,Domain Arafura,chl,1.4490919,mg m-3
+2021-10-01,Domain Arafura,chl,1.0108528,mg m-3
+2021-11-01,Domain Arafura,chl,0.91827565,mg m-3
+2021-12-01,Domain Arafura,chl,0.9294906,mg m-3
+2022-01-01,Domain Arafura,chl,0.9515104,mg m-3
+2022-02-01,Domain Arafura,chl,0.9344727,mg m-3
+2022-03-01,Domain Arafura,chl,0.9495804,mg m-3
+2022-04-01,Domain Arafura,chl,0.9216223,mg m-3
+2022-05-01,Domain Arafura,chl,0.79520506,mg m-3
+2022-06-01,Domain Arafura,chl,0.8842159,mg m-3
+2022-07-01,Domain Arafura,chl,1.1639384,mg m-3
+2022-08-01,Domain Arafura,chl,1.0852253,mg m-3
+2022-09-01,Domain Arafura,chl,1.1610715,mg m-3
+2022-10-01,Domain Arafura,chl,1.0716505,mg m-3
+2022-11-01,Domain Arafura,chl,0.8031351,mg m-3
+2022-12-01,Domain Arafura,chl,0.82737994,mg m-3
+2023-01-01,Domain Arafura,chl,0.900565,mg m-3
+2023-02-01,Domain Arafura,chl,0.96118826,mg m-3
+2023-03-01,Domain Arafura,chl,0.9078715,mg m-3
+2023-04-01,Domain Arafura,chl,0.8661569,mg m-3
+2023-05-01,Domain Arafura,chl,0.95264983,mg m-3
+2023-06-01,Domain Arafura,chl,0.89634246,mg m-3
+2023-07-01,Domain Arafura,chl,1.0444484,mg m-3
+2023-08-01,Domain Arafura,chl,1.0969743,mg m-3
+2023-09-01,Domain Arafura,chl,1.213546,mg m-3
+2023-10-01,Domain Arafura,chl,1.1523015,mg m-3
+2023-11-01,Domain Arafura,chl,0.88947743,mg m-3
+2023-12-01,Domain Arafura,chl,0.8440551,mg m-3
+2024-01-01,Domain Arafura,chl,0.8682786,mg m-3
+2024-02-01,Domain Arafura,chl,0.92962605,mg m-3
+2024-03-01,Domain Arafura,chl,1.1066048,mg m-3
+2024-04-01,Domain Arafura,chl,1.1949245,mg m-3
+2024-05-01,Domain Arafura,chl,1.1224731,mg m-3
+2024-06-01,Domain Arafura,chl,0.9917159,mg m-3
+2024-07-01,Domain Arafura,chl,1.0456817,mg m-3
+2024-08-01,Domain Arafura,chl,1.1150516,mg m-3
+2024-09-01,Domain Arafura,chl,1.2396336,mg m-3
+2024-10-01,Domain Arafura,chl,1.2020282,mg m-3
+2024-11-01,Domain Arafura,chl,1.0259687,mg m-3
+2024-12-01,Domain Arafura,chl,0.8966085,mg m-3
+2015-01-01,Zona teraduk pasut,chl,1.124228,mg m-3
+2015-02-01,Zona teraduk pasut,chl,1.3650533,mg m-3
+2015-03-01,Zona teraduk pasut,chl,1.4530405,mg m-3
+2015-04-01,Zona teraduk pasut,chl,1.2237535,mg m-3
+2015-05-01,Zona teraduk pasut,chl,0.9246457,mg m-3
+2015-06-01,Zona teraduk pasut,chl,0.9898809,mg m-3
+2015-07-01,Zona teraduk pasut,chl,1.1528382,mg m-3
+2015-08-01,Zona teraduk pasut,chl,1.4054025,mg m-3
+2015-09-01,Zona teraduk pasut,chl,1.7194083,mg m-3
+2015-10-01,Zona teraduk pasut,chl,1.3514045,mg m-3
+2015-11-01,Zona teraduk pasut,chl,1.0150433,mg m-3
+2015-12-01,Zona teraduk pasut,chl,1.0592897,mg m-3
+2016-01-01,Zona teraduk pasut,chl,1.001316,mg m-3
+2016-02-01,Zona teraduk pasut,chl,1.3627948,mg m-3
+2016-03-01,Zona teraduk pasut,chl,1.2151757,mg m-3
+2016-04-01,Zona teraduk pasut,chl,1.6299419,mg m-3
+2016-05-01,Zona teraduk pasut,chl,1.152936,mg m-3
+2016-06-01,Zona teraduk pasut,chl,1.2322419,mg m-3
+2016-07-01,Zona teraduk pasut,chl,1.3207809,mg m-3
+2016-08-01,Zona teraduk pasut,chl,1.629048,mg m-3
+2016-09-01,Zona teraduk pasut,chl,1.9065362,mg m-3
+2016-10-01,Zona teraduk pasut,chl,1.9990711,mg m-3
+2016-11-01,Zona teraduk pasut,chl,1.3026005,mg m-3
+2016-12-01,Zona teraduk pasut,chl,1.0243652,mg m-3
+2017-01-01,Zona teraduk pasut,chl,1.3324561,mg m-3
+2017-02-01,Zona teraduk pasut,chl,1.3881856,mg m-3
+2017-03-01,Zona teraduk pasut,chl,1.5317118,mg m-3
+2017-04-01,Zona teraduk pasut,chl,1.721417,mg m-3
+2017-05-01,Zona teraduk pasut,chl,1.1567835,mg m-3
+2017-06-01,Zona teraduk pasut,chl,1.2153451,mg m-3
+2017-07-01,Zona teraduk pasut,chl,1.1671845,mg m-3
+2017-08-01,Zona teraduk pasut,chl,1.6766834,mg m-3
+2017-09-01,Zona teraduk pasut,chl,1.645933,mg m-3
+2017-10-01,Zona teraduk pasut,chl,1.591454,mg m-3
+2017-11-01,Zona teraduk pasut,chl,1.0324042,mg m-3
+2017-12-01,Zona teraduk pasut,chl,1.0339361,mg m-3
+2018-01-01,Zona teraduk pasut,chl,1.1576898,mg m-3
+2018-02-01,Zona teraduk pasut,chl,1.1892681,mg m-3
+2018-03-01,Zona teraduk pasut,chl,1.440721,mg m-3
+2018-04-01,Zona teraduk pasut,chl,1.4233946,mg m-3
+2018-05-01,Zona teraduk pasut,chl,1.0862064,mg m-3
+2018-06-01,Zona teraduk pasut,chl,1.1938612,mg m-3
+2018-07-01,Zona teraduk pasut,chl,1.333927,mg m-3
+2018-08-01,Zona teraduk pasut,chl,1.5968541,mg m-3
+2018-09-01,Zona teraduk pasut,chl,1.6883503,mg m-3
+2018-10-01,Zona teraduk pasut,chl,1.400286,mg m-3
+2018-11-01,Zona teraduk pasut,chl,1.2186284,mg m-3
+2018-12-01,Zona teraduk pasut,chl,0.91784596,mg m-3
+2019-01-01,Zona teraduk pasut,chl,1.1886965,mg m-3
+2019-02-01,Zona teraduk pasut,chl,1.2962427,mg m-3
+2019-03-01,Zona teraduk pasut,chl,1.5109981,mg m-3
+2019-04-01,Zona teraduk pasut,chl,1.6377269,mg m-3
+2019-05-01,Zona teraduk pasut,chl,1.2433585,mg m-3
+2019-06-01,Zona teraduk pasut,chl,1.3005193,mg m-3
+2019-07-01,Zona teraduk pasut,chl,1.3060257,mg m-3
+2019-08-01,Zona teraduk pasut,chl,1.5098323,mg m-3
+2019-09-01,Zona teraduk pasut,chl,1.7084563,mg m-3
+2019-10-01,Zona teraduk pasut,chl,1.8998997,mg m-3
+2019-11-01,Zona teraduk pasut,chl,1.6761367,mg m-3
+2019-12-01,Zona teraduk pasut,chl,1.1834706,mg m-3
+2020-01-01,Zona teraduk pasut,chl,1.1273211,mg m-3
+2020-02-01,Zona teraduk pasut,chl,1.2877849,mg m-3
+2020-03-01,Zona teraduk pasut,chl,1.5214348,mg m-3
+2020-04-01,Zona teraduk pasut,chl,1.627253,mg m-3
+2020-05-01,Zona teraduk pasut,chl,1.1580955,mg m-3
+2020-06-01,Zona teraduk pasut,chl,1.2116557,mg m-3
+2020-07-01,Zona teraduk pasut,chl,1.3077407,mg m-3
+2020-08-01,Zona teraduk pasut,chl,1.9289392,mg m-3
+2020-09-01,Zona teraduk pasut,chl,1.7630574,mg m-3
+2020-10-01,Zona teraduk pasut,chl,1.6959981,mg m-3
+2020-11-01,Zona teraduk pasut,chl,1.4330237,mg m-3
+2020-12-01,Zona teraduk pasut,chl,1.2639658,mg m-3
+2021-01-01,Zona teraduk pasut,chl,1.484717,mg m-3
+2021-02-01,Zona teraduk pasut,chl,1.588077,mg m-3
+2021-03-01,Zona teraduk pasut,chl,1.8816125,mg m-3
+2021-04-01,Zona teraduk pasut,chl,1.7170615,mg m-3
+2021-05-01,Zona teraduk pasut,chl,1.3849012,mg m-3
+2021-06-01,Zona teraduk pasut,chl,1.2275301,mg m-3
+2021-07-01,Zona teraduk pasut,chl,1.2203515,mg m-3
+2021-08-01,Zona teraduk pasut,chl,1.3989145,mg m-3
+2021-09-01,Zona teraduk pasut,chl,1.6412411,mg m-3
+2021-10-01,Zona teraduk pasut,chl,1.5053335,mg m-3
+2021-11-01,Zona teraduk pasut,chl,1.3840806,mg m-3
+2021-12-01,Zona teraduk pasut,chl,1.3329407,mg m-3
+2022-01-01,Zona teraduk pasut,chl,1.4239281,mg m-3
+2022-02-01,Zona teraduk pasut,chl,1.437014,mg m-3
+2022-03-01,Zona teraduk pasut,chl,1.5235083,mg m-3
+2022-04-01,Zona teraduk pasut,chl,1.5240098,mg m-3
+2022-05-01,Zona teraduk pasut,chl,1.1104503,mg m-3
+2022-06-01,Zona teraduk pasut,chl,1.1306274,mg m-3
+2022-07-01,Zona teraduk pasut,chl,1.2779641,mg m-3
+2022-08-01,Zona teraduk pasut,chl,1.2505893,mg m-3
+2022-09-01,Zona teraduk pasut,chl,1.6619921,mg m-3
+2022-10-01,Zona teraduk pasut,chl,1.647011,mg m-3
+2022-11-01,Zona teraduk pasut,chl,1.1934873,mg m-3
+2022-12-01,Zona teraduk pasut,chl,1.291917,mg m-3
+2023-01-01,Zona teraduk pasut,chl,1.2986674,mg m-3
+2023-02-01,Zona teraduk pasut,chl,1.3731713,mg m-3
+2023-03-01,Zona teraduk pasut,chl,1.4597942,mg m-3
+2023-04-01,Zona teraduk pasut,chl,1.3925782,mg m-3
+2023-05-01,Zona teraduk pasut,chl,1.2751848,mg m-3
+2023-06-01,Zona teraduk pasut,chl,1.1600984,mg m-3
+2023-07-01,Zona teraduk pasut,chl,1.2314546,mg m-3
+2023-08-01,Zona teraduk pasut,chl,1.2101877,mg m-3
+2023-09-01,Zona teraduk pasut,chl,1.4802573,mg m-3
+2023-10-01,Zona teraduk pasut,chl,1.619237,mg m-3
+2023-11-01,Zona teraduk pasut,chl,1.3658661,mg m-3
+2023-12-01,Zona teraduk pasut,chl,1.2656959,mg m-3
+2024-01-01,Zona teraduk pasut,chl,1.2259969,mg m-3
+2024-02-01,Zona teraduk pasut,chl,1.3800918,mg m-3
+2024-03-01,Zona teraduk pasut,chl,1.7326669,mg m-3
+2024-04-01,Zona teraduk pasut,chl,1.9042826,mg m-3
+2024-05-01,Zona teraduk pasut,chl,1.3612986,mg m-3
+2024-06-01,Zona teraduk pasut,chl,1.1807985,mg m-3
+2024-07-01,Zona teraduk pasut,chl,1.2148205,mg m-3
+2024-08-01,Zona teraduk pasut,chl,1.2719642,mg m-3
+2024-09-01,Zona teraduk pasut,chl,1.6541834,mg m-3
+2024-10-01,Zona teraduk pasut,chl,1.6802325,mg m-3
+2024-11-01,Zona teraduk pasut,chl,1.5579145,mg m-3
+2024-12-01,Zona teraduk pasut,chl,1.3738164,mg m-3
+2015-01-01,Zona front pasut,chl,0.7058704,mg m-3
+2015-02-01,Zona front pasut,chl,0.78868145,mg m-3
+2015-03-01,Zona front pasut,chl,0.7499714,mg m-3
+2015-04-01,Zona front pasut,chl,0.70893997,mg m-3
+2015-05-01,Zona front pasut,chl,0.83015585,mg m-3
+2015-06-01,Zona front pasut,chl,1.1058679,mg m-3
+2015-07-01,Zona front pasut,chl,1.1742196,mg m-3
+2015-08-01,Zona front pasut,chl,1.4716519,mg m-3
+2015-09-01,Zona front pasut,chl,1.5674262,mg m-3
+2015-10-01,Zona front pasut,chl,1.4010671,mg m-3
+2015-11-01,Zona front pasut,chl,0.6228712,mg m-3
+2015-12-01,Zona front pasut,chl,0.65033257,mg m-3
+2016-01-01,Zona front pasut,chl,0.58932996,mg m-3
+2016-02-01,Zona front pasut,chl,0.7207936,mg m-3
+2016-03-01,Zona front pasut,chl,0.63431007,mg m-3
+2016-04-01,Zona front pasut,chl,0.99335283,mg m-3
+2016-05-01,Zona front pasut,chl,0.9349681,mg m-3
+2016-06-01,Zona front pasut,chl,1.2266892,mg m-3
+2016-07-01,Zona front pasut,chl,1.3962816,mg m-3
+2016-08-01,Zona front pasut,chl,1.5929996,mg m-3
+2016-09-01,Zona front pasut,chl,1.3763163,mg m-3
+2016-10-01,Zona front pasut,chl,1.2701344,mg m-3
+2016-11-01,Zona front pasut,chl,0.82646984,mg m-3
+2016-12-01,Zona front pasut,chl,0.62385863,mg m-3
+2017-01-01,Zona front pasut,chl,0.82314265,mg m-3
+2017-02-01,Zona front pasut,chl,0.90495914,mg m-3
+2017-03-01,Zona front pasut,chl,0.7692568,mg m-3
+2017-04-01,Zona front pasut,chl,0.9786463,mg m-3
+2017-05-01,Zona front pasut,chl,0.82198364,mg m-3
+2017-06-01,Zona front pasut,chl,1.2155786,mg m-3
+2017-07-01,Zona front pasut,chl,1.0861334,mg m-3
+2017-08-01,Zona front pasut,chl,1.4379195,mg m-3
+2017-09-01,Zona front pasut,chl,1.4432842,mg m-3
+2017-10-01,Zona front pasut,chl,0.9512719,mg m-3
+2017-11-01,Zona front pasut,chl,0.69022155,mg m-3
+2017-12-01,Zona front pasut,chl,0.601163,mg m-3
+2018-01-01,Zona front pasut,chl,0.7102769,mg m-3
+2018-02-01,Zona front pasut,chl,0.68728256,mg m-3
+2018-03-01,Zona front pasut,chl,0.7371456,mg m-3
+2018-04-01,Zona front pasut,chl,0.66277564,mg m-3
+2018-05-01,Zona front pasut,chl,0.9358814,mg m-3
+2018-06-01,Zona front pasut,chl,1.1068922,mg m-3
+2018-07-01,Zona front pasut,chl,1.346463,mg m-3
+2018-08-01,Zona front pasut,chl,1.3247762,mg m-3
+2018-09-01,Zona front pasut,chl,1.3949083,mg m-3
+2018-10-01,Zona front pasut,chl,0.9165707,mg m-3
+2018-11-01,Zona front pasut,chl,0.64542437,mg m-3
+2018-12-01,Zona front pasut,chl,0.5034626,mg m-3
+2019-01-01,Zona front pasut,chl,0.6978663,mg m-3
+2019-02-01,Zona front pasut,chl,0.76346165,mg m-3
+2019-03-01,Zona front pasut,chl,0.72265714,mg m-3
+2019-04-01,Zona front pasut,chl,0.92967117,mg m-3
+2019-05-01,Zona front pasut,chl,0.94092166,mg m-3
+2019-06-01,Zona front pasut,chl,1.2574381,mg m-3
+2019-07-01,Zona front pasut,chl,1.311675,mg m-3
+2019-08-01,Zona front pasut,chl,1.4385744,mg m-3
+2019-09-01,Zona front pasut,chl,1.5758811,mg m-3
+2019-10-01,Zona front pasut,chl,1.3198149,mg m-3
+2019-11-01,Zona front pasut,chl,0.9274884,mg m-3
+2019-12-01,Zona front pasut,chl,0.550718,mg m-3
+2020-01-01,Zona front pasut,chl,0.573485,mg m-3
+2020-02-01,Zona front pasut,chl,0.8435214,mg m-3
+2020-03-01,Zona front pasut,chl,0.7784828,mg m-3
+2020-04-01,Zona front pasut,chl,1.015622,mg m-3
+2020-05-01,Zona front pasut,chl,1.1022625,mg m-3
+2020-06-01,Zona front pasut,chl,1.1824478,mg m-3
+2020-07-01,Zona front pasut,chl,1.2222213,mg m-3
+2020-08-01,Zona front pasut,chl,1.4977878,mg m-3
+2020-09-01,Zona front pasut,chl,1.3742312,mg m-3
+2020-10-01,Zona front pasut,chl,1.1459574,mg m-3
+2020-11-01,Zona front pasut,chl,0.8149846,mg m-3
+2020-12-01,Zona front pasut,chl,0.76972485,mg m-3
+2021-01-01,Zona front pasut,chl,0.88248885,mg m-3
+2021-02-01,Zona front pasut,chl,1.0744886,mg m-3
+2021-03-01,Zona front pasut,chl,0.7662014,mg m-3
+2021-04-01,Zona front pasut,chl,0.8490152,mg m-3
+2021-05-01,Zona front pasut,chl,1.0745467,mg m-3
+2021-06-01,Zona front pasut,chl,1.0126944,mg m-3
+2021-07-01,Zona front pasut,chl,1.194355,mg m-3
+2021-08-01,Zona front pasut,chl,1.4412814,mg m-3
+2021-09-01,Zona front pasut,chl,1.6539985,mg m-3
+2021-10-01,Zona front pasut,chl,0.8575283,mg m-3
+2021-11-01,Zona front pasut,chl,0.7695114,mg m-3
+2021-12-01,Zona front pasut,chl,0.84016126,mg m-3
+2022-01-01,Zona front pasut,chl,0.83061063,mg m-3
+2022-02-01,Zona front pasut,chl,0.7730053,mg m-3
+2022-03-01,Zona front pasut,chl,0.734689,mg m-3
+2022-04-01,Zona front pasut,chl,0.666778,mg m-3
+2022-05-01,Zona front pasut,chl,0.75842804,mg m-3
+2022-06-01,Zona front pasut,chl,0.8973536,mg m-3
+2022-07-01,Zona front pasut,chl,1.2893194,mg m-3
+2022-08-01,Zona front pasut,chl,1.226106,mg m-3
+2022-09-01,Zona front pasut,chl,1.1374038,mg m-3
+2022-10-01,Zona front pasut,chl,0.88288057,mg m-3
+2022-11-01,Zona front pasut,chl,0.66800106,mg m-3
+2022-12-01,Zona front pasut,chl,0.65078104,mg m-3
+2023-01-01,Zona front pasut,chl,0.8529394,mg m-3
+2023-02-01,Zona front pasut,chl,0.8934078,mg m-3
+2023-03-01,Zona front pasut,chl,0.6886278,mg m-3
+2023-04-01,Zona front pasut,chl,0.67344105,mg m-3
+2023-05-01,Zona front pasut,chl,0.895538,mg m-3
+2023-06-01,Zona front pasut,chl,0.93931985,mg m-3
+2023-07-01,Zona front pasut,chl,1.177185,mg m-3
+2023-08-01,Zona front pasut,chl,1.2801527,mg m-3
+2023-09-01,Zona front pasut,chl,1.3689691,mg m-3
+2023-10-01,Zona front pasut,chl,1.1684883,mg m-3
+2023-11-01,Zona front pasut,chl,0.75602967,mg m-3
+2023-12-01,Zona front pasut,chl,0.7232962,mg m-3
+2024-01-01,Zona front pasut,chl,0.8268221,mg m-3
+2024-02-01,Zona front pasut,chl,0.8449866,mg m-3
+2024-03-01,Zona front pasut,chl,0.9237959,mg m-3
+2024-04-01,Zona front pasut,chl,1.0201262,mg m-3
+2024-05-01,Zona front pasut,chl,1.2194115,mg m-3
+2024-06-01,Zona front pasut,chl,1.0710007,mg m-3
+2024-07-01,Zona front pasut,chl,1.2108686,mg m-3
+2024-08-01,Zona front pasut,chl,1.3061472,mg m-3
+2024-09-01,Zona front pasut,chl,1.2853408,mg m-3
+2024-10-01,Zona front pasut,chl,1.1692479,mg m-3
+2024-11-01,Zona front pasut,chl,0.85198295,mg m-3
+2024-12-01,Zona front pasut,chl,0.7285934,mg m-3
+2015-01-01,Zona berlapis (paparan),chl,0.33948144,mg m-3
+2015-02-01,Zona berlapis (paparan),chl,0.3797412,mg m-3
+2015-03-01,Zona berlapis (paparan),chl,0.34506297,mg m-3
+2015-04-01,Zona berlapis (paparan),chl,0.38709378,mg m-3
+2015-05-01,Zona berlapis (paparan),chl,0.53115374,mg m-3
+2015-06-01,Zona berlapis (paparan),chl,0.689737,mg m-3
+2015-07-01,Zona berlapis (paparan),chl,0.630299,mg m-3
+2015-08-01,Zona berlapis (paparan),chl,0.7978637,mg m-3
+2015-09-01,Zona berlapis (paparan),chl,0.83682585,mg m-3
+2015-10-01,Zona berlapis (paparan),chl,0.7917282,mg m-3
+2015-11-01,Zona berlapis (paparan),chl,0.39700177,mg m-3
+2015-12-01,Zona berlapis (paparan),chl,0.39532998,mg m-3
+2016-01-01,Zona berlapis (paparan),chl,0.334504,mg m-3
+2016-02-01,Zona berlapis (paparan),chl,0.30980363,mg m-3
+2016-03-01,Zona berlapis (paparan),chl,0.29602087,mg m-3
+2016-04-01,Zona berlapis (paparan),chl,0.4116132,mg m-3
+2016-05-01,Zona berlapis (paparan),chl,0.5250744,mg m-3
+2016-06-01,Zona berlapis (paparan),chl,0.6892371,mg m-3
+2016-07-01,Zona berlapis (paparan),chl,1.1043487,mg m-3
+2016-08-01,Zona berlapis (paparan),chl,0.83351636,mg m-3
+2016-09-01,Zona berlapis (paparan),chl,0.667913,mg m-3
+2016-10-01,Zona berlapis (paparan),chl,0.6827888,mg m-3
+2016-11-01,Zona berlapis (paparan),chl,0.48995483,mg m-3
+2016-12-01,Zona berlapis (paparan),chl,0.3644302,mg m-3
+2017-01-01,Zona berlapis (paparan),chl,0.38975108,mg m-3
+2017-02-01,Zona berlapis (paparan),chl,0.48153126,mg m-3
+2017-03-01,Zona berlapis (paparan),chl,0.38749704,mg m-3
+2017-04-01,Zona berlapis (paparan),chl,0.39696807,mg m-3
+2017-05-01,Zona berlapis (paparan),chl,0.4038466,mg m-3
+2017-06-01,Zona berlapis (paparan),chl,0.643156,mg m-3
+2017-07-01,Zona berlapis (paparan),chl,0.7839701,mg m-3
+2017-08-01,Zona berlapis (paparan),chl,0.95439166,mg m-3
+2017-09-01,Zona berlapis (paparan),chl,0.7318607,mg m-3
+2017-10-01,Zona berlapis (paparan),chl,0.4684481,mg m-3
+2017-11-01,Zona berlapis (paparan),chl,0.38204873,mg m-3
+2017-12-01,Zona berlapis (paparan),chl,0.30759153,mg m-3
+2018-01-01,Zona berlapis (paparan),chl,0.32420817,mg m-3
+2018-02-01,Zona berlapis (paparan),chl,0.3268172,mg m-3
+2018-03-01,Zona berlapis (paparan),chl,0.34215143,mg m-3
+2018-04-01,Zona berlapis (paparan),chl,0.31717828,mg m-3
+2018-05-01,Zona berlapis (paparan),chl,0.49722633,mg m-3
+2018-06-01,Zona berlapis (paparan),chl,0.6103691,mg m-3
+2018-07-01,Zona berlapis (paparan),chl,0.81468034,mg m-3
+2018-08-01,Zona berlapis (paparan),chl,0.6777264,mg m-3
+2018-09-01,Zona berlapis (paparan),chl,0.625585,mg m-3
+2018-10-01,Zona berlapis (paparan),chl,0.48197195,mg m-3
+2018-11-01,Zona berlapis (paparan),chl,0.34723285,mg m-3
+2018-12-01,Zona berlapis (paparan),chl,0.29301542,mg m-3
+2019-01-01,Zona berlapis (paparan),chl,0.3571978,mg m-3
+2019-02-01,Zona berlapis (paparan),chl,0.42143038,mg m-3
+2019-03-01,Zona berlapis (paparan),chl,0.32038072,mg m-3
+2019-04-01,Zona berlapis (paparan),chl,0.41160884,mg m-3
+2019-05-01,Zona berlapis (paparan),chl,0.49741006,mg m-3
+2019-06-01,Zona berlapis (paparan),chl,0.82921034,mg m-3
+2019-07-01,Zona berlapis (paparan),chl,0.6995177,mg m-3
+2019-08-01,Zona berlapis (paparan),chl,0.7903474,mg m-3
+2019-09-01,Zona berlapis (paparan),chl,0.72206146,mg m-3
+2019-10-01,Zona berlapis (paparan),chl,0.55818486,mg m-3
+2019-11-01,Zona berlapis (paparan),chl,0.47779104,mg m-3
+2019-12-01,Zona berlapis (paparan),chl,0.32940394,mg m-3
+2020-01-01,Zona berlapis (paparan),chl,0.32342163,mg m-3
+2020-02-01,Zona berlapis (paparan),chl,0.39723414,mg m-3
+2020-03-01,Zona berlapis (paparan),chl,0.36768103,mg m-3
+2020-04-01,Zona berlapis (paparan),chl,0.40080696,mg m-3
+2020-05-01,Zona berlapis (paparan),chl,0.6840314,mg m-3
+2020-06-01,Zona berlapis (paparan),chl,0.7683022,mg m-3
+2020-07-01,Zona berlapis (paparan),chl,0.77797186,mg m-3
+2020-08-01,Zona berlapis (paparan),chl,0.68045276,mg m-3
+2020-09-01,Zona berlapis (paparan),chl,0.69022423,mg m-3
+2020-10-01,Zona berlapis (paparan),chl,0.6739567,mg m-3
+2020-11-01,Zona berlapis (paparan),chl,0.43186834,mg m-3
+2020-12-01,Zona berlapis (paparan),chl,0.36401656,mg m-3
+2021-01-01,Zona berlapis (paparan),chl,0.38467252,mg m-3
+2021-02-01,Zona berlapis (paparan),chl,0.5417679,mg m-3
+2021-03-01,Zona berlapis (paparan),chl,0.3438647,mg m-3
+2021-04-01,Zona berlapis (paparan),chl,0.3808216,mg m-3
+2021-05-01,Zona berlapis (paparan),chl,0.6335663,mg m-3
+2021-06-01,Zona berlapis (paparan),chl,0.62910295,mg m-3
+2021-07-01,Zona berlapis (paparan),chl,0.73761994,mg m-3
+2021-08-01,Zona berlapis (paparan),chl,0.7445108,mg m-3
+2021-09-01,Zona berlapis (paparan),chl,1.1295143,mg m-3
+2021-10-01,Zona berlapis (paparan),chl,0.49459603,mg m-3
+2021-11-01,Zona berlapis (paparan),chl,0.40235266,mg m-3
+2021-12-01,Zona berlapis (paparan),chl,0.4138944,mg m-3
+2022-01-01,Zona berlapis (paparan),chl,0.41365758,mg m-3
+2022-02-01,Zona berlapis (paparan),chl,0.39738375,mg m-3
+2022-03-01,Zona berlapis (paparan),chl,0.36115512,mg m-3
+2022-04-01,Zona berlapis (paparan),chl,0.3418253,mg m-3
+2022-05-01,Zona berlapis (paparan),chl,0.3979458,mg m-3
+2022-06-01,Zona berlapis (paparan),chl,0.5618342,mg m-3
+2022-07-01,Zona berlapis (paparan),chl,0.9662829,mg m-3
+2022-08-01,Zona berlapis (paparan),chl,0.7112644,mg m-3
+2022-09-01,Zona berlapis (paparan),chl,0.5309909,mg m-3
+2022-10-01,Zona berlapis (paparan),chl,0.46386486,mg m-3
+2022-11-01,Zona berlapis (paparan),chl,0.36510155,mg m-3
+2022-12-01,Zona berlapis (paparan),chl,0.33442816,mg m-3
+2023-01-01,Zona berlapis (paparan),chl,0.38973227,mg m-3
+2023-02-01,Zona berlapis (paparan),chl,0.48631704,mg m-3
+2023-03-01,Zona berlapis (paparan),chl,0.38775542,mg m-3
+2023-04-01,Zona berlapis (paparan),chl,0.32573658,mg m-3
+2023-05-01,Zona berlapis (paparan),chl,0.6088329,mg m-3
+2023-06-01,Zona berlapis (paparan),chl,0.5140003,mg m-3
+2023-07-01,Zona berlapis (paparan),chl,0.68138486,mg m-3
+2023-08-01,Zona berlapis (paparan),chl,0.76378167,mg m-3
+2023-09-01,Zona berlapis (paparan),chl,0.7180881,mg m-3
+2023-10-01,Zona berlapis (paparan),chl,0.52185625,mg m-3
+2023-11-01,Zona berlapis (paparan),chl,0.36707863,mg m-3
+2023-12-01,Zona berlapis (paparan),chl,0.3709076,mg m-3
+2024-01-01,Zona berlapis (paparan),chl,0.41908294,mg m-3
+2024-02-01,Zona berlapis (paparan),chl,0.4124675,mg m-3
+2024-03-01,Zona berlapis (paparan),chl,0.44882372,mg m-3
+2024-04-01,Zona berlapis (paparan),chl,0.41971567,mg m-3
+2024-05-01,Zona berlapis (paparan),chl,0.762262,mg m-3
+2024-06-01,Zona berlapis (paparan),chl,0.66759145,mg m-3
+2024-07-01,Zona berlapis (paparan),chl,0.6470863,mg m-3
+2024-08-01,Zona berlapis (paparan),chl,0.6930411,mg m-3
+2024-09-01,Zona berlapis (paparan),chl,0.6953925,mg m-3
+2024-10-01,Zona berlapis (paparan),chl,0.61462605,mg m-3
+2024-11-01,Zona berlapis (paparan),chl,0.4654855,mg m-3
+2024-12-01,Zona berlapis (paparan),chl,0.36886942,mg m-3
+2015-01-01,Tepi paparan/laut dalam (>200 m),chl,0.16169496,mg m-3
+2015-02-01,Tepi paparan/laut dalam (>200 m),chl,0.15577051,mg m-3
+2015-03-01,Tepi paparan/laut dalam (>200 m),chl,0.13567485,mg m-3
+2015-04-01,Tepi paparan/laut dalam (>200 m),chl,0.116214834,mg m-3
+2015-05-01,Tepi paparan/laut dalam (>200 m),chl,0.21528767,mg m-3
+2015-06-01,Tepi paparan/laut dalam (>200 m),chl,0.47062498,mg m-3
+2015-07-01,Tepi paparan/laut dalam (>200 m),chl,0.64387476,mg m-3
+2015-08-01,Tepi paparan/laut dalam (>200 m),chl,0.7587355,mg m-3
+2015-09-01,Tepi paparan/laut dalam (>200 m),chl,0.68630844,mg m-3
+2015-10-01,Tepi paparan/laut dalam (>200 m),chl,0.5608657,mg m-3
+2015-11-01,Tepi paparan/laut dalam (>200 m),chl,0.28053853,mg m-3
+2015-12-01,Tepi paparan/laut dalam (>200 m),chl,0.21959162,mg m-3
+2016-01-01,Tepi paparan/laut dalam (>200 m),chl,0.17505471,mg m-3
+2016-02-01,Tepi paparan/laut dalam (>200 m),chl,0.14695185,mg m-3
+2016-03-01,Tepi paparan/laut dalam (>200 m),chl,0.12283487,mg m-3
+2016-04-01,Tepi paparan/laut dalam (>200 m),chl,0.13231517,mg m-3
+2016-05-01,Tepi paparan/laut dalam (>200 m),chl,0.15888308,mg m-3
+2016-06-01,Tepi paparan/laut dalam (>200 m),chl,0.24981524,mg m-3
+2016-07-01,Tepi paparan/laut dalam (>200 m),chl,0.50569046,mg m-3
+2016-08-01,Tepi paparan/laut dalam (>200 m),chl,0.62034297,mg m-3
+2016-09-01,Tepi paparan/laut dalam (>200 m),chl,0.4584567,mg m-3
+2016-10-01,Tepi paparan/laut dalam (>200 m),chl,0.2029606,mg m-3
+2016-11-01,Tepi paparan/laut dalam (>200 m),chl,0.18380745,mg m-3
+2016-12-01,Tepi paparan/laut dalam (>200 m),chl,0.16321693,mg m-3
+2017-01-01,Tepi paparan/laut dalam (>200 m),chl,0.18214172,mg m-3
+2017-02-01,Tepi paparan/laut dalam (>200 m),chl,0.17446518,mg m-3
+2017-03-01,Tepi paparan/laut dalam (>200 m),chl,0.15922238,mg m-3
+2017-04-01,Tepi paparan/laut dalam (>200 m),chl,0.16267215,mg m-3
+2017-05-01,Tepi paparan/laut dalam (>200 m),chl,0.1522994,mg m-3
+2017-06-01,Tepi paparan/laut dalam (>200 m),chl,0.34353635,mg m-3
+2017-07-01,Tepi paparan/laut dalam (>200 m),chl,0.41856092,mg m-3
+2017-08-01,Tepi paparan/laut dalam (>200 m),chl,0.617557,mg m-3
+2017-09-01,Tepi paparan/laut dalam (>200 m),chl,0.49401513,mg m-3
+2017-10-01,Tepi paparan/laut dalam (>200 m),chl,0.18910567,mg m-3
+2017-11-01,Tepi paparan/laut dalam (>200 m),chl,0.16982384,mg m-3
+2017-12-01,Tepi paparan/laut dalam (>200 m),chl,0.1469133,mg m-3
+2018-01-01,Tepi paparan/laut dalam (>200 m),chl,0.15198697,mg m-3
+2018-02-01,Tepi paparan/laut dalam (>200 m),chl,0.14909141,mg m-3
+2018-03-01,Tepi paparan/laut dalam (>200 m),chl,0.15433447,mg m-3
+2018-04-01,Tepi paparan/laut dalam (>200 m),chl,0.13235761,mg m-3
+2018-05-01,Tepi paparan/laut dalam (>200 m),chl,0.17907073,mg m-3
+2018-06-01,Tepi paparan/laut dalam (>200 m),chl,0.38391674,mg m-3
+2018-07-01,Tepi paparan/laut dalam (>200 m),chl,0.57458997,mg m-3
+2018-08-01,Tepi paparan/laut dalam (>200 m),chl,0.6406593,mg m-3
+2018-09-01,Tepi paparan/laut dalam (>200 m),chl,0.41774586,mg m-3
+2018-10-01,Tepi paparan/laut dalam (>200 m),chl,0.26280367,mg m-3
+2018-11-01,Tepi paparan/laut dalam (>200 m),chl,0.17348884,mg m-3
+2018-12-01,Tepi paparan/laut dalam (>200 m),chl,0.16016825,mg m-3
+2019-01-01,Tepi paparan/laut dalam (>200 m),chl,0.1845547,mg m-3
+2019-02-01,Tepi paparan/laut dalam (>200 m),chl,0.17006423,mg m-3
+2019-03-01,Tepi paparan/laut dalam (>200 m),chl,0.14059569,mg m-3
+2019-04-01,Tepi paparan/laut dalam (>200 m),chl,0.13605529,mg m-3
+2019-05-01,Tepi paparan/laut dalam (>200 m),chl,0.19253458,mg m-3
+2019-06-01,Tepi paparan/laut dalam (>200 m),chl,0.4852942,mg m-3
+2019-07-01,Tepi paparan/laut dalam (>200 m),chl,0.6482942,mg m-3
+2019-08-01,Tepi paparan/laut dalam (>200 m),chl,0.8058491,mg m-3
+2019-09-01,Tepi paparan/laut dalam (>200 m),chl,0.59239215,mg m-3
+2019-10-01,Tepi paparan/laut dalam (>200 m),chl,0.4456898,mg m-3
+2019-11-01,Tepi paparan/laut dalam (>200 m),chl,0.20477903,mg m-3
+2019-12-01,Tepi paparan/laut dalam (>200 m),chl,0.16428787,mg m-3
+2020-01-01,Tepi paparan/laut dalam (>200 m),chl,0.16087252,mg m-3
+2020-02-01,Tepi paparan/laut dalam (>200 m),chl,0.1818896,mg m-3
+2020-03-01,Tepi paparan/laut dalam (>200 m),chl,0.14625996,mg m-3
+2020-04-01,Tepi paparan/laut dalam (>200 m),chl,0.13129449,mg m-3
+2020-05-01,Tepi paparan/laut dalam (>200 m),chl,0.23072296,mg m-3
+2020-06-01,Tepi paparan/laut dalam (>200 m),chl,0.486325,mg m-3
+2020-07-01,Tepi paparan/laut dalam (>200 m),chl,0.6018543,mg m-3
+2020-08-01,Tepi paparan/laut dalam (>200 m),chl,0.6641507,mg m-3
+2020-09-01,Tepi paparan/laut dalam (>200 m),chl,0.6111574,mg m-3
+2020-10-01,Tepi paparan/laut dalam (>200 m),chl,0.22558162,mg m-3
+2020-11-01,Tepi paparan/laut dalam (>200 m),chl,0.17710365,mg m-3
+2020-12-01,Tepi paparan/laut dalam (>200 m),chl,0.15807247,mg m-3
+2021-01-01,Tepi paparan/laut dalam (>200 m),chl,0.15279216,mg m-3
+2021-02-01,Tepi paparan/laut dalam (>200 m),chl,0.1715776,mg m-3
+2021-03-01,Tepi paparan/laut dalam (>200 m),chl,0.12652034,mg m-3
+2021-04-01,Tepi paparan/laut dalam (>200 m),chl,0.12019278,mg m-3
+2021-05-01,Tepi paparan/laut dalam (>200 m),chl,0.2942872,mg m-3
+2021-06-01,Tepi paparan/laut dalam (>200 m),chl,0.33264524,mg m-3
+2021-07-01,Tepi paparan/laut dalam (>200 m),chl,0.36582908,mg m-3
+2021-08-01,Tepi paparan/laut dalam (>200 m),chl,0.4255007,mg m-3
+2021-09-01,Tepi paparan/laut dalam (>200 m),chl,0.38809615,mg m-3
+2021-10-01,Tepi paparan/laut dalam (>200 m),chl,0.20048118,mg m-3
+2021-11-01,Tepi paparan/laut dalam (>200 m),chl,0.16151853,mg m-3
+2021-12-01,Tepi paparan/laut dalam (>200 m),chl,0.14537352,mg m-3
+2022-01-01,Tepi paparan/laut dalam (>200 m),chl,0.15561396,mg m-3
+2022-02-01,Tepi paparan/laut dalam (>200 m),chl,0.13707402,mg m-3
+2022-03-01,Tepi paparan/laut dalam (>200 m),chl,0.13282676,mg m-3
+2022-04-01,Tepi paparan/laut dalam (>200 m),chl,0.12788355,mg m-3
+2022-05-01,Tepi paparan/laut dalam (>200 m),chl,0.14366978,mg m-3
+2022-06-01,Tepi paparan/laut dalam (>200 m),chl,0.22433445,mg m-3
+2022-07-01,Tepi paparan/laut dalam (>200 m),chl,0.46949494,mg m-3
+2022-08-01,Tepi paparan/laut dalam (>200 m),chl,0.5705795,mg m-3
+2022-09-01,Tepi paparan/laut dalam (>200 m),chl,0.28899714,mg m-3
+2022-10-01,Tepi paparan/laut dalam (>200 m),chl,0.15859097,mg m-3
+2022-11-01,Tepi paparan/laut dalam (>200 m),chl,0.15251121,mg m-3
+2022-12-01,Tepi paparan/laut dalam (>200 m),chl,0.15111017,mg m-3
+2023-01-01,Tepi paparan/laut dalam (>200 m),chl,0.15624957,mg m-3
+2023-02-01,Tepi paparan/laut dalam (>200 m),chl,0.16910544,mg m-3
+2023-03-01,Tepi paparan/laut dalam (>200 m),chl,0.13989808,mg m-3
+2023-04-01,Tepi paparan/laut dalam (>200 m),chl,0.117215775,mg m-3
+2023-05-01,Tepi paparan/laut dalam (>200 m),chl,0.21678308,mg m-3
+2023-06-01,Tepi paparan/laut dalam (>200 m),chl,0.30035248,mg m-3
+2023-07-01,Tepi paparan/laut dalam (>200 m),chl,0.44719672,mg m-3
+2023-08-01,Tepi paparan/laut dalam (>200 m),chl,0.5823188,mg m-3
+2023-09-01,Tepi paparan/laut dalam (>200 m),chl,0.48264658,mg m-3
+2023-10-01,Tepi paparan/laut dalam (>200 m),chl,0.3326793,mg m-3
+2023-11-01,Tepi paparan/laut dalam (>200 m),chl,0.21730785,mg m-3
+2023-12-01,Tepi paparan/laut dalam (>200 m),chl,0.17737383,mg m-3
+2024-01-01,Tepi paparan/laut dalam (>200 m),chl,0.168942,mg m-3
+2024-02-01,Tepi paparan/laut dalam (>200 m),chl,0.14683282,mg m-3
+2024-03-01,Tepi paparan/laut dalam (>200 m),chl,0.16707566,mg m-3
+2024-04-01,Tepi paparan/laut dalam (>200 m),chl,0.14366578,mg m-3
+2024-05-01,Tepi paparan/laut dalam (>200 m),chl,0.24972056,mg m-3
+2024-06-01,Tepi paparan/laut dalam (>200 m),chl,0.47975606,mg m-3
+2024-07-01,Tepi paparan/laut dalam (>200 m),chl,0.5178871,mg m-3
+2024-08-01,Tepi paparan/laut dalam (>200 m),chl,0.61712056,mg m-3
+2024-09-01,Tepi paparan/laut dalam (>200 m),chl,0.37247834,mg m-3
+2024-10-01,Tepi paparan/laut dalam (>200 m),chl,0.20903693,mg m-3
+2024-11-01,Tepi paparan/laut dalam (>200 m),chl,0.15281433,mg m-3
+2024-12-01,Tepi paparan/laut dalam (>200 m),chl,0.1497971,mg m-3
+2015-01-01,Domain Arafura,chl_log10,-0.315242,log10(mg m-3)
+2015-02-01,Domain Arafura,chl_log10,-0.27798772,log10(mg m-3)
+2015-03-01,Domain Arafura,chl_log10,-0.2868459,log10(mg m-3)
+2015-04-01,Domain Arafura,chl_log10,-0.2940312,log10(mg m-3)
+2015-05-01,Domain Arafura,chl_log10,-0.19798675,log10(mg m-3)
+2015-06-01,Domain Arafura,chl_log10,-0.13325119,log10(mg m-3)
+2015-07-01,Domain Arafura,chl_log10,-0.11392562,log10(mg m-3)
+2015-08-01,Domain Arafura,chl_log10,-0.05184278,log10(mg m-3)
+2015-09-01,Domain Arafura,chl_log10,-0.024795547,log10(mg m-3)
+2015-10-01,Domain Arafura,chl_log10,-0.04972442,log10(mg m-3)
+2015-11-01,Domain Arafura,chl_log10,-0.30227298,log10(mg m-3)
+2015-12-01,Domain Arafura,chl_log10,-0.2712617,log10(mg m-3)
+2016-01-01,Domain Arafura,chl_log10,-0.33358866,log10(mg m-3)
+2016-02-01,Domain Arafura,chl_log10,-0.32877508,log10(mg m-3)
+2016-03-01,Domain Arafura,chl_log10,-0.35889414,log10(mg m-3)
+2016-04-01,Domain Arafura,chl_log10,-0.23761879,log10(mg m-3)
+2016-05-01,Domain Arafura,chl_log10,-0.22994766,log10(mg m-3)
+2016-06-01,Domain Arafura,chl_log10,-0.104887456,log10(mg m-3)
+2016-07-01,Domain Arafura,chl_log10,0.007213802,log10(mg m-3)
+2016-08-01,Domain Arafura,chl_log10,0.013097941,log10(mg m-3)
+2016-09-01,Domain Arafura,chl_log10,-0.06560323,log10(mg m-3)
+2016-10-01,Domain Arafura,chl_log10,-0.09805114,log10(mg m-3)
+2016-11-01,Domain Arafura,chl_log10,-0.26906684,log10(mg m-3)
+2016-12-01,Domain Arafura,chl_log10,-0.36977094,log10(mg m-3)
+2017-01-01,Domain Arafura,chl_log10,-0.25796422,log10(mg m-3)
+2017-02-01,Domain Arafura,chl_log10,-0.20305343,log10(mg m-3)
+2017-03-01,Domain Arafura,chl_log10,-0.28550568,log10(mg m-3)
+2017-04-01,Domain Arafura,chl_log10,-0.22155014,log10(mg m-3)
+2017-05-01,Domain Arafura,chl_log10,-0.24022412,log10(mg m-3)
+2017-06-01,Domain Arafura,chl_log10,-0.08998369,log10(mg m-3)
+2017-07-01,Domain Arafura,chl_log10,-0.089807294,log10(mg m-3)
+2017-08-01,Domain Arafura,chl_log10,-0.017607642,log10(mg m-3)
+2017-09-01,Domain Arafura,chl_log10,-0.081273705,log10(mg m-3)
+2017-10-01,Domain Arafura,chl_log10,-0.21748994,log10(mg m-3)
+2017-11-01,Domain Arafura,chl_log10,-0.3652891,log10(mg m-3)
+2017-12-01,Domain Arafura,chl_log10,-0.42850506,log10(mg m-3)
+2018-01-01,Domain Arafura,chl_log10,-0.3261892,log10(mg m-3)
+2018-02-01,Domain Arafura,chl_log10,-0.32643947,log10(mg m-3)
+2018-03-01,Domain Arafura,chl_log10,-0.2824713,log10(mg m-3)
+2018-04-01,Domain Arafura,chl_log10,-0.3110601,log10(mg m-3)
+2018-05-01,Domain Arafura,chl_log10,-0.19037114,log10(mg m-3)
+2018-06-01,Domain Arafura,chl_log10,-0.115464054,log10(mg m-3)
+2018-07-01,Domain Arafura,chl_log10,-0.05353879,log10(mg m-3)
+2018-08-01,Domain Arafura,chl_log10,-0.06093519,log10(mg m-3)
+2018-09-01,Domain Arafura,chl_log10,-0.08244088,log10(mg m-3)
+2018-10-01,Domain Arafura,chl_log10,-0.198598,log10(mg m-3)
+2018-11-01,Domain Arafura,chl_log10,-0.322993,log10(mg m-3)
+2018-12-01,Domain Arafura,chl_log10,-0.38944975,log10(mg m-3)
+2019-01-01,Domain Arafura,chl_log10,-0.27587405,log10(mg m-3)
+2019-02-01,Domain Arafura,chl_log10,-0.23300101,log10(mg m-3)
+2019-03-01,Domain Arafura,chl_log10,-0.2842683,log10(mg m-3)
+2019-04-01,Domain Arafura,chl_log10,-0.20945053,log10(mg m-3)
+2019-05-01,Domain Arafura,chl_log10,-0.18310867,log10(mg m-3)
+2019-06-01,Domain Arafura,chl_log10,-0.041961826,log10(mg m-3)
+2019-07-01,Domain Arafura,chl_log10,-0.0643035,log10(mg m-3)
+2019-08-01,Domain Arafura,chl_log10,-0.034559317,log10(mg m-3)
+2019-09-01,Domain Arafura,chl_log10,-0.037823547,log10(mg m-3)
+2019-10-01,Domain Arafura,chl_log10,-0.107353255,log10(mg m-3)
+2019-11-01,Domain Arafura,chl_log10,-0.21218872,log10(mg m-3)
+2019-12-01,Domain Arafura,chl_log10,-0.39429188,log10(mg m-3)
+2020-01-01,Domain Arafura,chl_log10,-0.36981747,log10(mg m-3)
+2020-02-01,Domain Arafura,chl_log10,-0.22434779,log10(mg m-3)
+2020-03-01,Domain Arafura,chl_log10,-0.28302535,log10(mg m-3)
+2020-04-01,Domain Arafura,chl_log10,-0.24146517,log10(mg m-3)
+2020-05-01,Domain Arafura,chl_log10,-0.11294243,log10(mg m-3)
+2020-06-01,Domain Arafura,chl_log10,-0.070366114,log10(mg m-3)
+2020-07-01,Domain Arafura,chl_log10,-0.055244546,log10(mg m-3)
+2020-08-01,Domain Arafura,chl_log10,-0.021316467,log10(mg m-3)
+2020-09-01,Domain Arafura,chl_log10,-0.04658869,log10(mg m-3)
+2020-10-01,Domain Arafura,chl_log10,-0.11421831,log10(mg m-3)
+2020-11-01,Domain Arafura,chl_log10,-0.29443583,log10(mg m-3)
+2020-12-01,Domain Arafura,chl_log10,-0.33820328,log10(mg m-3)
+2021-01-01,Domain Arafura,chl_log10,-0.23428586,log10(mg m-3)
+2021-02-01,Domain Arafura,chl_log10,-0.13270329,log10(mg m-3)
+2021-03-01,Domain Arafura,chl_log10,-0.2889631,log10(mg m-3)
+2021-04-01,Domain Arafura,chl_log10,-0.24924104,log10(mg m-3)
+2021-05-01,Domain Arafura,chl_log10,-0.06666162,log10(mg m-3)
+2021-06-01,Domain Arafura,chl_log10,-0.10319359,log10(mg m-3)
+2021-07-01,Domain Arafura,chl_log10,-0.07026457,log10(mg m-3)
+2021-08-01,Domain Arafura,chl_log10,-0.038153276,log10(mg m-3)
+2021-09-01,Domain Arafura,chl_log10,0.02616104,log10(mg m-3)
+2021-10-01,Domain Arafura,chl_log10,-0.2248194,log10(mg m-3)
+2021-11-01,Domain Arafura,chl_log10,-0.30151752,log10(mg m-3)
+2021-12-01,Domain Arafura,chl_log10,-0.2717385,log10(mg m-3)
+2022-01-01,Domain Arafura,chl_log10,-0.22712459,log10(mg m-3)
+2022-02-01,Domain Arafura,chl_log10,-0.26233807,log10(mg m-3)
+2022-03-01,Domain Arafura,chl_log10,-0.29048598,log10(mg m-3)
+2022-04-01,Domain Arafura,chl_log10,-0.32184914,log10(mg m-3)
+2022-05-01,Domain Arafura,chl_log10,-0.26487157,log10(mg m-3)
+2022-06-01,Domain Arafura,chl_log10,-0.15156907,log10(mg m-3)
+2022-07-01,Domain Arafura,chl_log10,-0.0025188818,log10(mg m-3)
+2022-08-01,Domain Arafura,chl_log10,-0.06811521,log10(mg m-3)
+2022-09-01,Domain Arafura,chl_log10,-0.12756635,log10(mg m-3)
+2022-10-01,Domain Arafura,chl_log10,-0.22879283,log10(mg m-3)
+2022-11-01,Domain Arafura,chl_log10,-0.3569063,log10(mg m-3)
+2022-12-01,Domain Arafura,chl_log10,-0.35137305,log10(mg m-3)
+2023-01-01,Domain Arafura,chl_log10,-0.23296602,log10(mg m-3)
+2023-02-01,Domain Arafura,chl_log10,-0.19353388,log10(mg m-3)
+2023-03-01,Domain Arafura,chl_log10,-0.2901136,log10(mg m-3)
+2023-04-01,Domain Arafura,chl_log10,-0.34039906,log10(mg m-3)
+2023-05-01,Domain Arafura,chl_log10,-0.14256959,log10(mg m-3)
+2023-06-01,Domain Arafura,chl_log10,-0.15346803,log10(mg m-3)
+2023-07-01,Domain Arafura,chl_log10,-0.094087616,log10(mg m-3)
+2023-08-01,Domain Arafura,chl_log10,-0.08236025,log10(mg m-3)
+2023-09-01,Domain Arafura,chl_log10,-0.102034755,log10(mg m-3)
+2023-10-01,Domain Arafura,chl_log10,-0.15962416,log10(mg m-3)
+2023-11-01,Domain Arafura,chl_log10,-0.2664998,log10(mg m-3)
+2023-12-01,Domain Arafura,chl_log10,-0.31230915,log10(mg m-3)
+2024-01-01,Domain Arafura,chl_log10,-0.2341883,log10(mg m-3)
+2024-02-01,Domain Arafura,chl_log10,-0.21519816,log10(mg m-3)
+2024-03-01,Domain Arafura,chl_log10,-0.22043213,log10(mg m-3)
+2024-04-01,Domain Arafura,chl_log10,-0.17888436,log10(mg m-3)
+2024-05-01,Domain Arafura,chl_log10,-0.04424098,log10(mg m-3)
+2024-06-01,Domain Arafura,chl_log10,-0.08658174,log10(mg m-3)
+2024-07-01,Domain Arafura,chl_log10,-0.07770875,log10(mg m-3)
+2024-08-01,Domain Arafura,chl_log10,-0.06851387,log10(mg m-3)
+2024-09-01,Domain Arafura,chl_log10,-0.079216816,log10(mg m-3)
+2024-10-01,Domain Arafura,chl_log10,-0.14262593,log10(mg m-3)
+2024-11-01,Domain Arafura,chl_log10,-0.26309568,log10(mg m-3)
+2024-12-01,Domain Arafura,chl_log10,-0.30884582,log10(mg m-3)
+2015-01-01,Zona teraduk pasut,chl_log10,-0.097598694,log10(mg m-3)
+2015-02-01,Zona teraduk pasut,chl_log10,-0.035252612,log10(mg m-3)
+2015-03-01,Zona teraduk pasut,chl_log10,0.00053810136,log10(mg m-3)
+2015-04-01,Zona teraduk pasut,chl_log10,-0.06204689,log10(mg m-3)
+2015-05-01,Zona teraduk pasut,chl_log10,-0.09008952,log10(mg m-3)
+2015-06-01,Zona teraduk pasut,chl_log10,-0.0754759,log10(mg m-3)
+2015-07-01,Zona teraduk pasut,chl_log10,-0.038984086,log10(mg m-3)
+2015-08-01,Zona teraduk pasut,chl_log10,0.001866706,log10(mg m-3)
+2015-09-01,Zona teraduk pasut,chl_log10,0.07131482,log10(mg m-3)
+2015-10-01,Zona teraduk pasut,chl_log10,0.011072348,log10(mg m-3)
+2015-11-01,Zona teraduk pasut,chl_log10,-0.123897664,log10(mg m-3)
+2015-12-01,Zona teraduk pasut,chl_log10,-0.0759904,log10(mg m-3)
+2016-01-01,Zona teraduk pasut,chl_log10,-0.08842421,log10(mg m-3)
+2016-02-01,Zona teraduk pasut,chl_log10,-0.021719191,log10(mg m-3)
+2016-03-01,Zona teraduk pasut,chl_log10,-0.056773793,log10(mg m-3)
+2016-04-01,Zona teraduk pasut,chl_log10,0.020429108,log10(mg m-3)
+2016-05-01,Zona teraduk pasut,chl_log10,-0.102452,log10(mg m-3)
+2016-06-01,Zona teraduk pasut,chl_log10,-0.008263266,log10(mg m-3)
+2016-07-01,Zona teraduk pasut,chl_log10,0.032912858,log10(mg m-3)
+2016-08-01,Zona teraduk pasut,chl_log10,0.098210916,log10(mg m-3)
+2016-09-01,Zona teraduk pasut,chl_log10,0.105671026,log10(mg m-3)
+2016-10-01,Zona teraduk pasut,chl_log10,0.07977211,log10(mg m-3)
+2016-11-01,Zona teraduk pasut,chl_log10,-0.11123669,log10(mg m-3)
+2016-12-01,Zona teraduk pasut,chl_log10,-0.18808143,log10(mg m-3)
+2017-01-01,Zona teraduk pasut,chl_log10,-0.006909229,log10(mg m-3)
+2017-02-01,Zona teraduk pasut,chl_log10,0.014012305,log10(mg m-3)
+2017-03-01,Zona teraduk pasut,chl_log10,0.015933065,log10(mg m-3)
+2017-04-01,Zona teraduk pasut,chl_log10,0.0753383,log10(mg m-3)
+2017-05-01,Zona teraduk pasut,chl_log10,-0.010644948,log10(mg m-3)
+2017-06-01,Zona teraduk pasut,chl_log10,0.024672426,log10(mg m-3)
+2017-07-01,Zona teraduk pasut,chl_log10,-0.01170542,log10(mg m-3)
+2017-08-01,Zona teraduk pasut,chl_log10,0.08185607,log10(mg m-3)
+2017-09-01,Zona teraduk pasut,chl_log10,0.06368453,log10(mg m-3)
+2017-10-01,Zona teraduk pasut,chl_log10,-0.019938843,log10(mg m-3)
+2017-11-01,Zona teraduk pasut,chl_log10,-0.20175917,log10(mg m-3)
+2017-12-01,Zona teraduk pasut,chl_log10,-0.21464194,log10(mg m-3)
+2018-01-01,Zona teraduk pasut,chl_log10,-0.06469707,log10(mg m-3)
+2018-02-01,Zona teraduk pasut,chl_log10,-0.05688747,log10(mg m-3)
+2018-03-01,Zona teraduk pasut,chl_log10,0.01674228,log10(mg m-3)
+2018-04-01,Zona teraduk pasut,chl_log10,0.011855099,log10(mg m-3)
+2018-05-01,Zona teraduk pasut,chl_log10,-0.038495336,log10(mg m-3)
+2018-06-01,Zona teraduk pasut,chl_log10,-0.00365822,log10(mg m-3)
+2018-07-01,Zona teraduk pasut,chl_log10,0.025363054,log10(mg m-3)
+2018-08-01,Zona teraduk pasut,chl_log10,0.06763068,log10(mg m-3)
+2018-09-01,Zona teraduk pasut,chl_log10,0.06886128,log10(mg m-3)
+2018-10-01,Zona teraduk pasut,chl_log10,-0.018101724,log10(mg m-3)
+2018-11-01,Zona teraduk pasut,chl_log10,-0.089902535,log10(mg m-3)
+2018-12-01,Zona teraduk pasut,chl_log10,-0.13858168,log10(mg m-3)
+2019-01-01,Zona teraduk pasut,chl_log10,-0.023507675,log10(mg m-3)
+2019-02-01,Zona teraduk pasut,chl_log10,0.003950222,log10(mg m-3)
+2019-03-01,Zona teraduk pasut,chl_log10,0.04200227,log10(mg m-3)
+2019-04-01,Zona teraduk pasut,chl_log10,0.07965039,log10(mg m-3)
+2019-05-01,Zona teraduk pasut,chl_log10,-0.0020320588,log10(mg m-3)
+2019-06-01,Zona teraduk pasut,chl_log10,0.048448358,log10(mg m-3)
+2019-07-01,Zona teraduk pasut,chl_log10,0.03637076,log10(mg m-3)
+2019-08-01,Zona teraduk pasut,chl_log10,0.070243634,log10(mg m-3)
+2019-09-01,Zona teraduk pasut,chl_log10,0.08754304,log10(mg m-3)
+2019-10-01,Zona teraduk pasut,chl_log10,0.09266684,log10(mg m-3)
+2019-11-01,Zona teraduk pasut,chl_log10,0.033564556,log10(mg m-3)
+2019-12-01,Zona teraduk pasut,chl_log10,-0.12511554,log10(mg m-3)
+2020-01-01,Zona teraduk pasut,chl_log10,-0.09381984,log10(mg m-3)
+2020-02-01,Zona teraduk pasut,chl_log10,0.03122598,log10(mg m-3)
+2020-03-01,Zona teraduk pasut,chl_log10,0.021672156,log10(mg m-3)
+2020-04-01,Zona teraduk pasut,chl_log10,0.04044171,log10(mg m-3)
+2020-05-01,Zona teraduk pasut,chl_log10,-0.02127296,log10(mg m-3)
+2020-06-01,Zona teraduk pasut,chl_log10,0.0122918235,log10(mg m-3)
+2020-07-01,Zona teraduk pasut,chl_log10,0.030390535,log10(mg m-3)
+2020-08-01,Zona teraduk pasut,chl_log10,0.13423406,log10(mg m-3)
+2020-09-01,Zona teraduk pasut,chl_log10,0.09027898,log10(mg m-3)
+2020-10-01,Zona teraduk pasut,chl_log10,0.029451368,log10(mg m-3)
+2020-11-01,Zona teraduk pasut,chl_log10,-0.083156295,log10(mg m-3)
+2020-12-01,Zona teraduk pasut,chl_log10,-0.12359728,log10(mg m-3)
+2021-01-01,Zona teraduk pasut,chl_log10,0.052989844,log10(mg m-3)
+2021-02-01,Zona teraduk pasut,chl_log10,0.096759096,log10(mg m-3)
+2021-03-01,Zona teraduk pasut,chl_log10,0.0717895,log10(mg m-3)
+2021-04-01,Zona teraduk pasut,chl_log10,0.05623667,log10(mg m-3)
+2021-05-01,Zona teraduk pasut,chl_log10,0.089957386,log10(mg m-3)
+2021-06-01,Zona teraduk pasut,chl_log10,0.03445448,log10(mg m-3)
+2021-07-01,Zona teraduk pasut,chl_log10,0.013185746,log10(mg m-3)
+2021-08-01,Zona teraduk pasut,chl_log10,0.051836185,log10(mg m-3)
+2021-09-01,Zona teraduk pasut,chl_log10,0.089696296,log10(mg m-3)
+2021-10-01,Zona teraduk pasut,chl_log10,-0.02780309,log10(mg m-3)
+2021-11-01,Zona teraduk pasut,chl_log10,-0.0785184,log10(mg m-3)
+2021-12-01,Zona teraduk pasut,chl_log10,-0.036215227,log10(mg m-3)
+2022-01-01,Zona teraduk pasut,chl_log10,0.036250964,log10(mg m-3)
+2022-02-01,Zona teraduk pasut,chl_log10,0.018059216,log10(mg m-3)
+2022-03-01,Zona teraduk pasut,chl_log10,0.025914032,log10(mg m-3)
+2022-04-01,Zona teraduk pasut,chl_log10,0.003881983,log10(mg m-3)
+2022-05-01,Zona teraduk pasut,chl_log10,-0.049814418,log10(mg m-3)
+2022-06-01,Zona teraduk pasut,chl_log10,-0.0059894193,log10(mg m-3)
+2022-07-01,Zona teraduk pasut,chl_log10,0.060664825,log10(mg m-3)
+2022-08-01,Zona teraduk pasut,chl_log10,0.031652138,log10(mg m-3)
+2022-09-01,Zona teraduk pasut,chl_log10,0.08281303,log10(mg m-3)
+2022-10-01,Zona teraduk pasut,chl_log10,-0.0064767054,log10(mg m-3)
+2022-11-01,Zona teraduk pasut,chl_log10,-0.12078042,log10(mg m-3)
+2022-12-01,Zona teraduk pasut,chl_log10,-0.07449796,log10(mg m-3)
+2023-01-01,Zona teraduk pasut,chl_log10,0.016385678,log10(mg m-3)
+2023-02-01,Zona teraduk pasut,chl_log10,0.035928722,log10(mg m-3)
+2023-03-01,Zona teraduk pasut,chl_log10,0.0014340825,log10(mg m-3)
+2023-04-01,Zona teraduk pasut,chl_log10,-0.028877188,log10(mg m-3)
+2023-05-01,Zona teraduk pasut,chl_log10,0.022949038,log10(mg m-3)
+2023-06-01,Zona teraduk pasut,chl_log10,0.017015127,log10(mg m-3)
+2023-07-01,Zona teraduk pasut,chl_log10,0.025981424,log10(mg m-3)
+2023-08-01,Zona teraduk pasut,chl_log10,0.0058752955,log10(mg m-3)
+2023-09-01,Zona teraduk pasut,chl_log10,0.04575896,log10(mg m-3)
+2023-10-01,Zona teraduk pasut,chl_log10,0.06200818,log10(mg m-3)
+2023-11-01,Zona teraduk pasut,chl_log10,0.0030479115,log10(mg m-3)
+2023-12-01,Zona teraduk pasut,chl_log10,-0.028434042,log10(mg m-3)
+2024-01-01,Zona teraduk pasut,chl_log10,0.0011836446,log10(mg m-3)
+2024-02-01,Zona teraduk pasut,chl_log10,0.03576249,log10(mg m-3)
+2024-03-01,Zona teraduk pasut,chl_log10,0.049736902,log10(mg m-3)
+2024-04-01,Zona teraduk pasut,chl_log10,0.12853871,log10(mg m-3)
+2024-05-01,Zona teraduk pasut,chl_log10,0.06933399,log10(mg m-3)
+2024-06-01,Zona teraduk pasut,chl_log10,0.015624669,log10(mg m-3)
+2024-07-01,Zona teraduk pasut,chl_log10,0.01866838,log10(mg m-3)
+2024-08-01,Zona teraduk pasut,chl_log10,0.0054589347,log10(mg m-3)
+2024-09-01,Zona teraduk pasut,chl_log10,0.05857967,log10(mg m-3)
+2024-10-01,Zona teraduk pasut,chl_log10,0.016650068,log10(mg m-3)
+2024-11-01,Zona teraduk pasut,chl_log10,-0.06018604,log10(mg m-3)
+2024-12-01,Zona teraduk pasut,chl_log10,-0.03831021,log10(mg m-3)
+2015-01-01,Zona front pasut,chl_log10,-0.2790073,log10(mg m-3)
+2015-02-01,Zona front pasut,chl_log10,-0.26911673,log10(mg m-3)
+2015-03-01,Zona front pasut,chl_log10,-0.29848608,log10(mg m-3)
+2015-04-01,Zona front pasut,chl_log10,-0.2676477,log10(mg m-3)
+2015-05-01,Zona front pasut,chl_log10,-0.1278298,log10(mg m-3)
+2015-06-01,Zona front pasut,chl_log10,-0.0489249,log10(mg m-3)
+2015-07-01,Zona front pasut,chl_log10,-0.05002661,log10(mg m-3)
+2015-08-01,Zona front pasut,chl_log10,0.025244765,log10(mg m-3)
+2015-09-01,Zona front pasut,chl_log10,0.04729911,log10(mg m-3)
+2015-10-01,Zona front pasut,chl_log10,0.04229371,log10(mg m-3)
+2015-11-01,Zona front pasut,chl_log10,-0.31354415,log10(mg m-3)
+2015-12-01,Zona front pasut,chl_log10,-0.2680712,log10(mg m-3)
+2016-01-01,Zona front pasut,chl_log10,-0.33820915,log10(mg m-3)
+2016-02-01,Zona front pasut,chl_log10,-0.3222196,log10(mg m-3)
+2016-03-01,Zona front pasut,chl_log10,-0.35440376,log10(mg m-3)
+2016-04-01,Zona front pasut,chl_log10,-0.14727311,log10(mg m-3)
+2016-05-01,Zona front pasut,chl_log10,-0.14420857,log10(mg m-3)
+2016-06-01,Zona front pasut,chl_log10,0.012388466,log10(mg m-3)
+2016-07-01,Zona front pasut,chl_log10,0.07899007,log10(mg m-3)
+2016-08-01,Zona front pasut,chl_log10,0.09258569,log10(mg m-3)
+2016-09-01,Zona front pasut,chl_log10,-0.017028635,log10(mg m-3)
+2016-10-01,Zona front pasut,chl_log10,-0.045852102,log10(mg m-3)
+2016-11-01,Zona front pasut,chl_log10,-0.24679318,log10(mg m-3)
+2016-12-01,Zona front pasut,chl_log10,-0.37147304,log10(mg m-3)
+2017-01-01,Zona front pasut,chl_log10,-0.23881197,log10(mg m-3)
+2017-02-01,Zona front pasut,chl_log10,-0.15533634,log10(mg m-3)
+2017-03-01,Zona front pasut,chl_log10,-0.30905837,log10(mg m-3)
+2017-04-01,Zona front pasut,chl_log10,-0.17622602,log10(mg m-3)
+2017-05-01,Zona front pasut,chl_log10,-0.18391103,log10(mg m-3)
+2017-06-01,Zona front pasut,chl_log10,0.013848666,log10(mg m-3)
+2017-07-01,Zona front pasut,chl_log10,-0.03962241,log10(mg m-3)
+2017-08-01,Zona front pasut,chl_log10,0.014190228,log10(mg m-3)
+2017-09-01,Zona front pasut,chl_log10,-0.018814908,log10(mg m-3)
+2017-10-01,Zona front pasut,chl_log10,-0.16672598,log10(mg m-3)
+2017-11-01,Zona front pasut,chl_log10,-0.33422115,log10(mg m-3)
+2017-12-01,Zona front pasut,chl_log10,-0.42150387,log10(mg m-3)
+2018-01-01,Zona front pasut,chl_log10,-0.28697804,log10(mg m-3)
+2018-02-01,Zona front pasut,chl_log10,-0.30664355,log10(mg m-3)
+2018-03-01,Zona front pasut,chl_log10,-0.27018836,log10(mg m-3)
+2018-04-01,Zona front pasut,chl_log10,-0.3306119,log10(mg m-3)
+2018-05-01,Zona front pasut,chl_log10,-0.10523603,log10(mg m-3)
+2018-06-01,Zona front pasut,chl_log10,-0.036819357,log10(mg m-3)
+2018-07-01,Zona front pasut,chl_log10,0.010897897,log10(mg m-3)
+2018-08-01,Zona front pasut,chl_log10,-0.014840229,log10(mg m-3)
+2018-09-01,Zona front pasut,chl_log10,-0.008065943,log10(mg m-3)
+2018-10-01,Zona front pasut,chl_log10,-0.16293666,log10(mg m-3)
+2018-11-01,Zona front pasut,chl_log10,-0.3265825,log10(mg m-3)
+2018-12-01,Zona front pasut,chl_log10,-0.41920242,log10(mg m-3)
+2019-01-01,Zona front pasut,chl_log10,-0.27519792,log10(mg m-3)
+2019-02-01,Zona front pasut,chl_log10,-0.21863757,log10(mg m-3)
+2019-03-01,Zona front pasut,chl_log10,-0.29054457,log10(mg m-3)
+2019-04-01,Zona front pasut,chl_log10,-0.16595079,log10(mg m-3)
+2019-05-01,Zona front pasut,chl_log10,-0.12245911,log10(mg m-3)
+2019-06-01,Zona front pasut,chl_log10,0.005311088,log10(mg m-3)
+2019-07-01,Zona front pasut,chl_log10,0.004047566,log10(mg m-3)
+2019-08-01,Zona front pasut,chl_log10,0.019745396,log10(mg m-3)
+2019-09-01,Zona front pasut,chl_log10,0.0579497,log10(mg m-3)
+2019-10-01,Zona front pasut,chl_log10,-0.051743995,log10(mg m-3)
+2019-11-01,Zona front pasut,chl_log10,-0.21397932,log10(mg m-3)
+2019-12-01,Zona front pasut,chl_log10,-0.45319155,log10(mg m-3)
+2020-01-01,Zona front pasut,chl_log10,-0.4044853,log10(mg m-3)
+2020-02-01,Zona front pasut,chl_log10,-0.1848939,log10(mg m-3)
+2020-03-01,Zona front pasut,chl_log10,-0.28343582,log10(mg m-3)
+2020-04-01,Zona front pasut,chl_log10,-0.17994158,log10(mg m-3)
+2020-05-01,Zona front pasut,chl_log10,-0.018359888,log10(mg m-3)
+2020-06-01,Zona front pasut,chl_log10,-0.010877499,log10(mg m-3)
+2020-07-01,Zona front pasut,chl_log10,-0.008459059,log10(mg m-3)
+2020-08-01,Zona front pasut,chl_log10,0.018818898,log10(mg m-3)
+2020-09-01,Zona front pasut,chl_log10,0.010589344,log10(mg m-3)
+2020-10-01,Zona front pasut,chl_log10,-0.072394446,log10(mg m-3)
+2020-11-01,Zona front pasut,chl_log10,-0.29381457,log10(mg m-3)
+2020-12-01,Zona front pasut,chl_log10,-0.31430587,log10(mg m-3)
+2021-01-01,Zona front pasut,chl_log10,-0.19994566,log10(mg m-3)
+2021-02-01,Zona front pasut,chl_log10,-0.0665234,log10(mg m-3)
+2021-03-01,Zona front pasut,chl_log10,-0.33587694,log10(mg m-3)
+2021-04-01,Zona front pasut,chl_log10,-0.2313375,log10(mg m-3)
+2021-05-01,Zona front pasut,chl_log10,-0.013195646,log10(mg m-3)
+2021-06-01,Zona front pasut,chl_log10,-0.051318575,log10(mg m-3)
+2021-07-01,Zona front pasut,chl_log10,0.017606517,log10(mg m-3)
+2021-08-01,Zona front pasut,chl_log10,0.065090396,log10(mg m-3)
+2021-09-01,Zona front pasut,chl_log10,0.10591076,log10(mg m-3)
+2021-10-01,Zona front pasut,chl_log10,-0.23266827,log10(mg m-3)
+2021-11-01,Zona front pasut,chl_log10,-0.29354775,log10(mg m-3)
+2021-12-01,Zona front pasut,chl_log10,-0.23322171,log10(mg m-3)
+2022-01-01,Zona front pasut,chl_log10,-0.19639726,log10(mg m-3)
+2022-02-01,Zona front pasut,chl_log10,-0.25915596,log10(mg m-3)
+2022-03-01,Zona front pasut,chl_log10,-0.30576625,log10(mg m-3)
+2022-04-01,Zona front pasut,chl_log10,-0.36423132,log10(mg m-3)
+2022-05-01,Zona front pasut,chl_log10,-0.22115737,log10(mg m-3)
+2022-06-01,Zona front pasut,chl_log10,-0.10869468,log10(mg m-3)
+2022-07-01,Zona front pasut,chl_log10,0.05972188,log10(mg m-3)
+2022-08-01,Zona front pasut,chl_log10,0.0019886221,log10(mg m-3)
+2022-09-01,Zona front pasut,chl_log10,-0.069158286,log10(mg m-3)
+2022-10-01,Zona front pasut,chl_log10,-0.21939494,log10(mg m-3)
+2022-11-01,Zona front pasut,chl_log10,-0.38103807,log10(mg m-3)
+2022-12-01,Zona front pasut,chl_log10,-0.37750366,log10(mg m-3)
+2023-01-01,Zona front pasut,chl_log10,-0.18006131,log10(mg m-3)
+2023-02-01,Zona front pasut,chl_log10,-0.15395483,log10(mg m-3)
+2023-03-01,Zona front pasut,chl_log10,-0.32352474,log10(mg m-3)
+2023-04-01,Zona front pasut,chl_log10,-0.359637,log10(mg m-3)
+2023-05-01,Zona front pasut,chl_log10,-0.12242548,log10(mg m-3)
+2023-06-01,Zona front pasut,chl_log10,-0.10466626,log10(mg m-3)
+2023-07-01,Zona front pasut,chl_log10,-0.026900765,log10(mg m-3)
+2023-08-01,Zona front pasut,chl_log10,-0.016130768,log10(mg m-3)
+2023-09-01,Zona front pasut,chl_log10,-0.05808355,log10(mg m-3)
+2023-10-01,Zona front pasut,chl_log10,-0.12257733,log10(mg m-3)
+2023-11-01,Zona front pasut,chl_log10,-0.26759252,log10(mg m-3)
+2023-12-01,Zona front pasut,chl_log10,-0.33094516,log10(mg m-3)
+2024-01-01,Zona front pasut,chl_log10,-0.18958917,log10(mg m-3)
+2024-02-01,Zona front pasut,chl_log10,-0.17346738,log10(mg m-3)
+2024-03-01,Zona front pasut,chl_log10,-0.23728983,log10(mg m-3)
+2024-04-01,Zona front pasut,chl_log10,-0.14177391,log10(mg m-3)
+2024-05-01,Zona front pasut,chl_log10,0.040863518,log10(mg m-3)
+2024-06-01,Zona front pasut,chl_log10,-0.039784793,log10(mg m-3)
+2024-07-01,Zona front pasut,chl_log10,0.016356606,log10(mg m-3)
+2024-08-01,Zona front pasut,chl_log10,0.014376593,log10(mg m-3)
+2024-09-01,Zona front pasut,chl_log10,-0.019643795,log10(mg m-3)
+2024-10-01,Zona front pasut,chl_log10,-0.08822102,log10(mg m-3)
+2024-11-01,Zona front pasut,chl_log10,-0.23813075,log10(mg m-3)
+2024-12-01,Zona front pasut,chl_log10,-0.31929037,log10(mg m-3)
+2015-01-01,Zona berlapis (paparan),chl_log10,-0.6218507,log10(mg m-3)
+2015-02-01,Zona berlapis (paparan),chl_log10,-0.57620806,log10(mg m-3)
+2015-03-01,Zona berlapis (paparan),chl_log10,-0.60931325,log10(mg m-3)
+2015-04-01,Zona berlapis (paparan),chl_log10,-0.5550858,log10(mg m-3)
+2015-05-01,Zona berlapis (paparan),chl_log10,-0.3518668,log10(mg m-3)
+2015-06-01,Zona berlapis (paparan),chl_log10,-0.29790547,log10(mg m-3)
+2015-07-01,Zona berlapis (paparan),chl_log10,-0.3098842,log10(mg m-3)
+2015-08-01,Zona berlapis (paparan),chl_log10,-0.23412505,log10(mg m-3)
+2015-09-01,Zona berlapis (paparan),chl_log10,-0.25039184,log10(mg m-3)
+2015-10-01,Zona berlapis (paparan),chl_log10,-0.22263512,log10(mg m-3)
+2015-11-01,Zona berlapis (paparan),chl_log10,-0.5376471,log10(mg m-3)
+2015-12-01,Zona berlapis (paparan),chl_log10,-0.51177275,log10(mg m-3)
+2016-01-01,Zona berlapis (paparan),chl_log10,-0.64011383,log10(mg m-3)
+2016-02-01,Zona berlapis (paparan),chl_log10,-0.7293944,log10(mg m-3)
+2016-03-01,Zona berlapis (paparan),chl_log10,-0.7398881,log10(mg m-3)
+2016-04-01,Zona berlapis (paparan),chl_log10,-0.63588953,log10(mg m-3)
+2016-05-01,Zona berlapis (paparan),chl_log10,-0.42253274,log10(mg m-3)
+2016-06-01,Zona berlapis (paparan),chl_log10,-0.30132383,log10(mg m-3)
+2016-07-01,Zona berlapis (paparan),chl_log10,-0.055948913,log10(mg m-3)
+2016-08-01,Zona berlapis (paparan),chl_log10,-0.18307547,log10(mg m-3)
+2016-09-01,Zona berlapis (paparan),chl_log10,-0.35604763,log10(mg m-3)
+2016-10-01,Zona berlapis (paparan),chl_log10,-0.3137771,log10(mg m-3)
+2016-11-01,Zona berlapis (paparan),chl_log10,-0.46632862,log10(mg m-3)
+2016-12-01,Zona berlapis (paparan),chl_log10,-0.5938307,log10(mg m-3)
+2017-01-01,Zona berlapis (paparan),chl_log10,-0.5971841,log10(mg m-3)
+2017-02-01,Zona berlapis (paparan),chl_log10,-0.5021455,log10(mg m-3)
+2017-03-01,Zona berlapis (paparan),chl_log10,-0.6421296,log10(mg m-3)
+2017-04-01,Zona berlapis (paparan),chl_log10,-0.64430326,log10(mg m-3)
+2017-05-01,Zona berlapis (paparan),chl_log10,-0.55279607,log10(mg m-3)
+2017-06-01,Zona berlapis (paparan),chl_log10,-0.32717818,log10(mg m-3)
+2017-07-01,Zona berlapis (paparan),chl_log10,-0.21933068,log10(mg m-3)
+2017-08-01,Zona berlapis (paparan),chl_log10,-0.18657596,log10(mg m-3)
+2017-09-01,Zona berlapis (paparan),chl_log10,-0.35689494,log10(mg m-3)
+2017-10-01,Zona berlapis (paparan),chl_log10,-0.4988076,log10(mg m-3)
+2017-11-01,Zona berlapis (paparan),chl_log10,-0.60253125,log10(mg m-3)
+2017-12-01,Zona berlapis (paparan),chl_log10,-0.7242198,log10(mg m-3)
+2018-01-01,Zona berlapis (paparan),chl_log10,-0.7094121,log10(mg m-3)
+2018-02-01,Zona berlapis (paparan),chl_log10,-0.69539094,log10(mg m-3)
+2018-03-01,Zona berlapis (paparan),chl_log10,-0.6814043,log10(mg m-3)
+2018-04-01,Zona berlapis (paparan),chl_log10,-0.6854315,log10(mg m-3)
+2018-05-01,Zona berlapis (paparan),chl_log10,-0.41533014,log10(mg m-3)
+2018-06-01,Zona berlapis (paparan),chl_log10,-0.33614075,log10(mg m-3)
+2018-07-01,Zona berlapis (paparan),chl_log10,-0.22994964,log10(mg m-3)
+2018-08-01,Zona berlapis (paparan),chl_log10,-0.31416395,log10(mg m-3)
+2018-09-01,Zona berlapis (paparan),chl_log10,-0.36440262,log10(mg m-3)
+2018-10-01,Zona berlapis (paparan),chl_log10,-0.46440452,log10(mg m-3)
+2018-11-01,Zona berlapis (paparan),chl_log10,-0.6138614,log10(mg m-3)
+2018-12-01,Zona berlapis (paparan),chl_log10,-0.6846248,log10(mg m-3)
+2019-01-01,Zona berlapis (paparan),chl_log10,-0.5926624,log10(mg m-3)
+2019-02-01,Zona berlapis (paparan),chl_log10,-0.51771003,log10(mg m-3)
+2019-03-01,Zona berlapis (paparan),chl_log10,-0.6830594,log10(mg m-3)
+2019-04-01,Zona berlapis (paparan),chl_log10,-0.58959585,log10(mg m-3)
+2019-05-01,Zona berlapis (paparan),chl_log10,-0.43775913,log10(mg m-3)
+2019-06-01,Zona berlapis (paparan),chl_log10,-0.19001807,log10(mg m-3)
+2019-07-01,Zona berlapis (paparan),chl_log10,-0.30162132,log10(mg m-3)
+2019-08-01,Zona berlapis (paparan),chl_log10,-0.27197722,log10(mg m-3)
+2019-09-01,Zona berlapis (paparan),chl_log10,-0.3349802,log10(mg m-3)
+2019-10-01,Zona berlapis (paparan),chl_log10,-0.46310455,log10(mg m-3)
+2019-11-01,Zona berlapis (paparan),chl_log10,-0.50954163,log10(mg m-3)
+2019-12-01,Zona berlapis (paparan),chl_log10,-0.6908817,log10(mg m-3)
+2020-01-01,Zona berlapis (paparan),chl_log10,-0.69833314,log10(mg m-3)
+2020-02-01,Zona berlapis (paparan),chl_log10,-0.5805639,log10(mg m-3)
+2020-03-01,Zona berlapis (paparan),chl_log10,-0.66231537,log10(mg m-3)
+2020-04-01,Zona berlapis (paparan),chl_log10,-0.64546597,log10(mg m-3)
+2020-05-01,Zona berlapis (paparan),chl_log10,-0.25996965,log10(mg m-3)
+2020-06-01,Zona berlapis (paparan),chl_log10,-0.23253947,log10(mg m-3)
+2020-07-01,Zona berlapis (paparan),chl_log10,-0.22051974,log10(mg m-3)
+2020-08-01,Zona berlapis (paparan),chl_log10,-0.30386102,log10(mg m-3)
+2020-09-01,Zona berlapis (paparan),chl_log10,-0.3137012,log10(mg m-3)
+2020-10-01,Zona berlapis (paparan),chl_log10,-0.27593833,log10(mg m-3)
+2020-11-01,Zona berlapis (paparan),chl_log10,-0.551588,log10(mg m-3)
+2020-12-01,Zona berlapis (paparan),chl_log10,-0.6370031,log10(mg m-3)
+2021-01-01,Zona berlapis (paparan),chl_log10,-0.6217457,log10(mg m-3)
+2021-02-01,Zona berlapis (paparan),chl_log10,-0.44726187,log10(mg m-3)
+2021-03-01,Zona berlapis (paparan),chl_log10,-0.6835038,log10(mg m-3)
+2021-04-01,Zona berlapis (paparan),chl_log10,-0.6196128,log10(mg m-3)
+2021-05-01,Zona berlapis (paparan),chl_log10,-0.28012422,log10(mg m-3)
+2021-06-01,Zona berlapis (paparan),chl_log10,-0.30900404,log10(mg m-3)
+2021-07-01,Zona berlapis (paparan),chl_log10,-0.23447494,log10(mg m-3)
+2021-08-01,Zona berlapis (paparan),chl_log10,-0.24620147,log10(mg m-3)
+2021-09-01,Zona berlapis (paparan),chl_log10,-0.06461164,log10(mg m-3)
+2021-10-01,Zona berlapis (paparan),chl_log10,-0.4344469,log10(mg m-3)
+2021-11-01,Zona berlapis (paparan),chl_log10,-0.580307,log10(mg m-3)
+2021-12-01,Zona berlapis (paparan),chl_log10,-0.5939204,log10(mg m-3)
+2022-01-01,Zona berlapis (paparan),chl_log10,-0.5720757,log10(mg m-3)
+2022-02-01,Zona berlapis (paparan),chl_log10,-0.5932154,log10(mg m-3)
+2022-03-01,Zona berlapis (paparan),chl_log10,-0.66354823,log10(mg m-3)
+2022-04-01,Zona berlapis (paparan),chl_log10,-0.6765273,log10(mg m-3)
+2022-05-01,Zona berlapis (paparan),chl_log10,-0.5436915,log10(mg m-3)
+2022-06-01,Zona berlapis (paparan),chl_log10,-0.3252548,log10(mg m-3)
+2022-07-01,Zona berlapis (paparan),chl_log10,-0.10034868,log10(mg m-3)
+2022-08-01,Zona berlapis (paparan),chl_log10,-0.29255438,log10(mg m-3)
+2022-09-01,Zona berlapis (paparan),chl_log10,-0.45679042,log10(mg m-3)
+2022-10-01,Zona berlapis (paparan),chl_log10,-0.48083514,log10(mg m-3)
+2022-11-01,Zona berlapis (paparan),chl_log10,-0.62313735,log10(mg m-3)
+2022-12-01,Zona berlapis (paparan),chl_log10,-0.6802419,log10(mg m-3)
+2023-01-01,Zona berlapis (paparan),chl_log10,-0.5849423,log10(mg m-3)
+2023-02-01,Zona berlapis (paparan),chl_log10,-0.48921788,log10(mg m-3)
+2023-03-01,Zona berlapis (paparan),chl_log10,-0.59827024,log10(mg m-3)
+2023-04-01,Zona berlapis (paparan),chl_log10,-0.6981009,log10(mg m-3)
+2023-05-01,Zona berlapis (paparan),chl_log10,-0.3104837,log10(mg m-3)
+2023-06-01,Zona berlapis (paparan),chl_log10,-0.41304606,log10(mg m-3)
+2023-07-01,Zona berlapis (paparan),chl_log10,-0.31912675,log10(mg m-3)
+2023-08-01,Zona berlapis (paparan),chl_log10,-0.28453413,log10(mg m-3)
+2023-09-01,Zona berlapis (paparan),chl_log10,-0.35888138,log10(mg m-3)
+2023-10-01,Zona berlapis (paparan),chl_log10,-0.5043651,log10(mg m-3)
+2023-11-01,Zona berlapis (paparan),chl_log10,-0.6238125,log10(mg m-3)
+2023-12-01,Zona berlapis (paparan),chl_log10,-0.6659293,log10(mg m-3)
+2024-01-01,Zona berlapis (paparan),chl_log10,-0.56058604,log10(mg m-3)
+2024-02-01,Zona berlapis (paparan),chl_log10,-0.53712416,log10(mg m-3)
+2024-03-01,Zona berlapis (paparan),chl_log10,-0.5140398,log10(mg m-3)
+2024-04-01,Zona berlapis (paparan),chl_log10,-0.5787298,log10(mg m-3)
+2024-05-01,Zona berlapis (paparan),chl_log10,-0.20183113,log10(mg m-3)
+2024-06-01,Zona berlapis (paparan),chl_log10,-0.26798695,log10(mg m-3)
+2024-07-01,Zona berlapis (paparan),chl_log10,-0.31535757,log10(mg m-3)
+2024-08-01,Zona berlapis (paparan),chl_log10,-0.27701512,log10(mg m-3)
+2024-09-01,Zona berlapis (paparan),chl_log10,-0.2992887,log10(mg m-3)
+2024-10-01,Zona berlapis (paparan),chl_log10,-0.35111806,log10(mg m-3)
+2024-11-01,Zona berlapis (paparan),chl_log10,-0.5109717,log10(mg m-3)
+2024-12-01,Zona berlapis (paparan),chl_log10,-0.6346229,log10(mg m-3)
+2015-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.79760647,log10(mg m-3)
+2015-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.81623644,log10(mg m-3)
+2015-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.87467146,log10(mg m-3)
+2015-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.9416145,log10(mg m-3)
+2015-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.6883833,log10(mg m-3)
+2015-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.34605175,log10(mg m-3)
+2015-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.21610701,log10(mg m-3)
+2015-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.14234167,log10(mg m-3)
+2015-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.18561882,log10(mg m-3)
+2015-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.27249777,log10(mg m-3)
+2015-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.56480515,log10(mg m-3)
+2015-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.66378284,log10(mg m-3)
+2016-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.77175903,log10(mg m-3)
+2016-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8518686,log10(mg m-3)
+2016-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.92413914,log10(mg m-3)
+2016-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.88558334,log10(mg m-3)
+2016-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.80930996,log10(mg m-3)
+2016-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.61923295,log10(mg m-3)
+2016-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.31162807,log10(mg m-3)
+2016-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.22977509,log10(mg m-3)
+2016-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.36258513,log10(mg m-3)
+2016-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7009789,log10(mg m-3)
+2016-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.73806477,log10(mg m-3)
+2016-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7925876,log10(mg m-3)
+2017-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7539274,log10(mg m-3)
+2017-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7662085,log10(mg m-3)
+2017-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8117802,log10(mg m-3)
+2017-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7980252,log10(mg m-3)
+2017-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.82254404,log10(mg m-3)
+2017-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.47845823,log10(mg m-3)
+2017-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.39469233,log10(mg m-3)
+2017-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.22054744,log10(mg m-3)
+2017-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.3222811,log10(mg m-3)
+2017-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7247813,log10(mg m-3)
+2017-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7739968,log10(mg m-3)
+2017-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8402145,log10(mg m-3)
+2018-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8256914,log10(mg m-3)
+2018-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.83511466,log10(mg m-3)
+2018-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.82153696,log10(mg m-3)
+2018-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.88643616,log10(mg m-3)
+2018-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7585213,log10(mg m-3)
+2018-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.43269432,log10(mg m-3)
+2018-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.25936192,log10(mg m-3)
+2018-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.21689317,log10(mg m-3)
+2018-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.39721745,log10(mg m-3)
+2018-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.59018636,log10(mg m-3)
+2018-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.76483905,log10(mg m-3)
+2018-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7998703,log10(mg m-3)
+2019-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7396303,log10(mg m-3)
+2019-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7757621,log10(mg m-3)
+2019-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.85986024,log10(mg m-3)
+2019-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8707803,log10(mg m-3)
+2019-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7206451,log10(mg m-3)
+2019-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.3294921,log10(mg m-3)
+2019-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.2175744,log10(mg m-3)
+2019-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.12831838,log10(mg m-3)
+2019-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.24755827,log10(mg m-3)
+2019-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.3804792,log10(mg m-3)
+2019-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7004969,log10(mg m-3)
+2019-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7958523,log10(mg m-3)
+2020-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.80546343,log10(mg m-3)
+2020-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.751153,log10(mg m-3)
+2020-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.84857786,log10(mg m-3)
+2020-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8885266,log10(mg m-3)
+2020-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.6601636,log10(mg m-3)
+2020-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.3304051,log10(mg m-3)
+2020-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.24295372,log10(mg m-3)
+2020-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.19389625,log10(mg m-3)
+2020-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.24437685,log10(mg m-3)
+2020-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.66039085,log10(mg m-3)
+2020-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7571643,log10(mg m-3)
+2020-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8093804,log10(mg m-3)
+2021-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.82212335,log10(mg m-3)
+2021-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7728978,log10(mg m-3)
+2021-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.9041208,log10(mg m-3)
+2021-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.92836356,log10(mg m-3)
+2021-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.54864335,log10(mg m-3)
+2021-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.4949604,log10(mg m-3)
+2021-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.45385835,log10(mg m-3)
+2021-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.3841281,log10(mg m-3)
+2021-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.43500966,log10(mg m-3)
+2021-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7069512,log10(mg m-3)
+2021-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7959598,log10(mg m-3)
+2021-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.84421873,log10(mg m-3)
+2022-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8138911,log10(mg m-3)
+2022-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.87337834,log10(mg m-3)
+2022-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8827343,log10(mg m-3)
+2022-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.90146714,log10(mg m-3)
+2022-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8530198,log10(mg m-3)
+2022-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.66813624,log10(mg m-3)
+2022-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.35800987,log10(mg m-3)
+2022-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.26516122,log10(mg m-3)
+2022-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.5527118,log10(mg m-3)
+2022-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8072562,log10(mg m-3)
+2022-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8261175,log10(mg m-3)
+2022-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8283573,log10(mg m-3)
+2023-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8113733,log10(mg m-3)
+2023-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7797097,log10(mg m-3)
+2023-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.859434,log10(mg m-3)
+2023-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.9342842,log10(mg m-3)
+2023-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.69127953,log10(mg m-3)
+2023-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.53629124,log10(mg m-3)
+2023-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.38325948,log10(mg m-3)
+2023-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.26601395,log10(mg m-3)
+2023-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.34175676,log10(mg m-3)
+2023-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.49736145,log10(mg m-3)
+2023-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.6903454,log10(mg m-3)
+2023-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.76119554,log10(mg m-3)
+2024-01-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7819403,log10(mg m-3)
+2024-02-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8407081,log10(mg m-3)
+2024-03-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.7894803,log10(mg m-3)
+2024-04-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8478652,log10(mg m-3)
+2024-05-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.6203409,log10(mg m-3)
+2024-06-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.32790738,log10(mg m-3)
+2024-07-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.31606817,log10(mg m-3)
+2024-08-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.22795364,log10(mg m-3)
+2024-09-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.450986,log10(mg m-3)
+2024-10-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.68965423,log10(mg m-3)
+2024-11-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8194301,log10(mg m-3)
+2024-12-01,Tepi paparan/laut dalam (>200 m),chl_log10,-0.8307744,log10(mg m-3)
+2015-01-01,Domain Arafura,chl_anom,-0.06659204,mg m-3
+2015-02-01,Domain Arafura,chl_anom,-0.0145877665,mg m-3
+2015-03-01,Domain Arafura,chl_anom,-0.03880893,mg m-3
+2015-04-01,Domain Arafura,chl_anom,-0.19050589,mg m-3
+2015-05-01,Domain Arafura,chl_anom,-0.14680156,mg m-3
+2015-06-01,Domain Arafura,chl_anom,-0.06520728,mg m-3
+2015-07-01,Domain Arafura,chl_anom,-0.09114256,mg m-3
+2015-08-01,Domain Arafura,chl_anom,0.0030708485,mg m-3
+2015-09-01,Domain Arafura,chl_anom,0.09241113,mg m-3
+2015-10-01,Domain Arafura,chl_anom,0.032408882,mg m-3
+2015-11-01,Domain Arafura,chl_anom,-0.16818954,mg m-3
+2015-12-01,Domain Arafura,chl_anom,-0.05274841,mg m-3
+2016-01-01,Domain Arafura,chl_anom,-0.15603776,mg m-3
+2016-02-01,Domain Arafura,chl_anom,-0.06532647,mg m-3
+2016-03-01,Domain Arafura,chl_anom,-0.17804393,mg m-3
+2016-04-01,Domain Arafura,chl_anom,0.06986071,mg m-3
+2016-05-01,Domain Arafura,chl_anom,-0.022887027,mg m-3
+2016-06-01,Domain Arafura,chl_anom,0.062400144,mg m-3
+2016-07-01,Domain Arafura,chl_anom,0.14930904,mg m-3
+2016-08-01,Domain Arafura,chl_anom,0.13153501,mg m-3
+2016-09-01,Domain Arafura,chl_anom,0.06450721,mg m-3
+2016-10-01,Domain Arafura,chl_anom,0.21261868,mg m-3
+2016-11-01,Domain Arafura,chl_anom,0.03851965,mg m-3
+2016-12-01,Domain Arafura,chl_anom,-0.0662452,mg m-3
+2017-01-01,Domain Arafura,chl_anom,0.073651075,mg m-3
+2017-02-01,Domain Arafura,chl_anom,0.05459094,mg m-3
+2017-03-01,Domain Arafura,chl_anom,0.023293093,mg m-3
+2017-04-01,Domain Arafura,chl_anom,0.10273608,mg m-3
+2017-05-01,Domain Arafura,chl_anom,-0.093915254,mg m-3
+2017-06-01,Domain Arafura,chl_anom,0.040923048,mg m-3
+2017-07-01,Domain Arafura,chl_anom,-0.085625656,mg m-3
+2017-08-01,Domain Arafura,chl_anom,0.12746179,mg m-3
+2017-09-01,Domain Arafura,chl_anom,-0.009439964,mg m-3
+2017-10-01,Domain Arafura,chl_anom,-0.09534762,mg m-3
+2017-11-01,Domain Arafura,chl_anom,-0.14153114,mg m-3
+2017-12-01,Domain Arafura,chl_anom,-0.085078225,mg m-3
+2018-01-01,Domain Arafura,chl_anom,-0.05297872,mg m-3
+2018-02-01,Domain Arafura,chl_anom,-0.13053355,mg m-3
+2018-03-01,Domain Arafura,chl_anom,-0.03465958,mg m-3
+2018-04-01,Domain Arafura,chl_anom,-0.13905875,mg m-3
+2018-05-01,Domain Arafura,chl_anom,-0.062009536,mg m-3
+2018-06-01,Domain Arafura,chl_anom,-0.00789835,mg m-3
+2018-07-01,Domain Arafura,chl_anom,0.074028835,mg m-3
+2018-08-01,Domain Arafura,chl_anom,0.00036974796,mg m-3
+2018-09-01,Domain Arafura,chl_anom,-0.03691478,mg m-3
+2018-10-01,Domain Arafura,chl_anom,-0.17575873,mg m-3
+2018-11-01,Domain Arafura,chl_anom,-0.095119745,mg m-3
+2018-12-01,Domain Arafura,chl_anom,-0.17259486,mg m-3
+2019-01-01,Domain Arafura,chl_anom,-0.04179504,mg m-3
+2019-02-01,Domain Arafura,chl_anom,-0.05075136,mg m-3
+2019-03-01,Domain Arafura,chl_anom,-0.029181134,mg m-3
+2019-04-01,Domain Arafura,chl_anom,0.053868767,mg m-3
+2019-05-01,Domain Arafura,chl_anom,0.0070913346,mg m-3
+2019-06-01,Domain Arafura,chl_anom,0.13885838,mg m-3
+2019-07-01,Domain Arafura,chl_anom,0.034215167,mg m-3
+2019-08-01,Domain Arafura,chl_anom,0.03453029,mg m-3
+2019-09-01,Domain Arafura,chl_anom,0.06144449,mg m-3
+2019-10-01,Domain Arafura,chl_anom,0.1714163,mg m-3
+2019-11-01,Domain Arafura,chl_anom,0.20757209,mg m-3
+2019-12-01,Domain Arafura,chl_anom,-0.033405088,mg m-3
+2020-01-01,Domain Arafura,chl_anom,-0.1033942,mg m-3
+2020-02-01,Domain Arafura,chl_anom,-0.033816002,mg m-3
+2020-03-01,Domain Arafura,chl_anom,0.0070401635,mg m-3
+2020-04-01,Domain Arafura,chl_anom,0.08097485,mg m-3
+2020-05-01,Domain Arafura,chl_anom,0.06979725,mg m-3
+2020-06-01,Domain Arafura,chl_anom,0.067530684,mg m-3
+2020-07-01,Domain Arafura,chl_anom,0.015892709,mg m-3
+2020-08-01,Domain Arafura,chl_anom,0.18239154,mg m-3
+2020-09-01,Domain Arafura,chl_anom,0.012910757,mg m-3
+2020-10-01,Domain Arafura,chl_anom,0.05019292,mg m-3
+2020-11-01,Domain Arafura,chl_anom,0.0692011,mg m-3
+2020-12-01,Domain Arafura,chl_anom,0.076842554,mg m-3
+2021-01-01,Domain Arafura,chl_anom,0.14526686,mg m-3
+2021-02-01,Domain Arafura,chl_anom,0.19172531,mg m-3
+2021-03-01,Domain Arafura,chl_anom,0.14138176,mg m-3
+2021-04-01,Domain Arafura,chl_anom,0.055469587,mg m-3
+2021-05-01,Domain Arafura,chl_anom,0.13830182,mg m-3
+2021-06-01,Domain Arafura,chl_anom,-0.020378605,mg m-3
+2021-07-01,Domain Arafura,chl_anom,-0.04670274,mg m-3
+2021-08-01,Domain Arafura,chl_anom,-0.038449917,mg m-3
+2021-09-01,Domain Arafura,chl_anom,0.13702646,mg m-3
+2021-10-01,Domain Arafura,chl_anom,-0.14723803,mg m-3
+2021-11-01,Domain Arafura,chl_anom,0.031448375,mg m-3
+2021-12-01,Domain Arafura,chl_anom,0.13841435,mg m-3
+2022-01-01,Domain Arafura,chl_anom,0.112018995,mg m-3
+2022-02-01,Domain Arafura,chl_anom,0.008943272,mg m-3
+2022-03-01,Domain Arafura,chl_anom,-0.0021123365,mg m-3
+2022-04-01,Domain Arafura,chl_anom,-0.08372737,mg m-3
+2022-05-01,Domain Arafura,chl_anom,-0.12476324,mg m-3
+2022-06-01,Domain Arafura,chl_anom,-0.111951515,mg m-3
+2022-07-01,Domain Arafura,chl_anom,0.06259066,mg m-3
+2022-08-01,Domain Arafura,chl_anom,-0.16082817,mg m-3
+2022-09-01,Domain Arafura,chl_anom,-0.15099391,mg m-3
+2022-10-01,Domain Arafura,chl_anom,-0.08644034,mg m-3
+2022-11-01,Domain Arafura,chl_anom,-0.08369222,mg m-3
+2022-12-01,Domain Arafura,chl_anom,0.0363037,mg m-3
+2023-01-01,Domain Arafura,chl_anom,0.06107359,mg m-3
+2023-02-01,Domain Arafura,chl_anom,0.03565892,mg m-3
+2023-03-01,Domain Arafura,chl_anom,-0.043821156,mg m-3
+2023-04-01,Domain Arafura,chl_anom,-0.13919273,mg m-3
+2023-05-01,Domain Arafura,chl_anom,0.032681547,mg m-3
+2023-06-01,Domain Arafura,chl_anom,-0.09982491,mg m-3
+2023-07-01,Domain Arafura,chl_anom,-0.05689934,mg m-3
+2023-08-01,Domain Arafura,chl_anom,-0.14907919,mg m-3
+2023-09-01,Domain Arafura,chl_anom,-0.09851941,mg m-3
+2023-10-01,Domain Arafura,chl_anom,-0.0057893926,mg m-3
+2023-11-01,Domain Arafura,chl_anom,0.002650089,mg m-3
+2023-12-01,Domain Arafura,chl_anom,0.05297892,mg m-3
+2024-01-01,Domain Arafura,chl_anom,0.02878723,mg m-3
+2024-02-01,Domain Arafura,chl_anom,0.0040966994,mg m-3
+2024-03-01,Domain Arafura,chl_anom,0.15491204,mg m-3
+2024-04-01,Domain Arafura,chl_anom,0.18957478,mg m-3
+2024-05-01,Domain Arafura,chl_anom,0.20250466,mg m-3
+2024-06-01,Domain Arafura,chl_anom,-0.004451564,mg m-3
+2024-07-01,Domain Arafura,chl_anom,-0.055666115,mg m-3
+2024-08-01,Domain Arafura,chl_anom,-0.13100196,mg m-3
+2024-09-01,Domain Arafura,chl_anom,-0.072431974,mg m-3
+2024-10-01,Domain Arafura,chl_anom,0.04393732,mg m-3
+2024-11-01,Domain Arafura,chl_anom,0.13914138,mg m-3
+2024-12-01,Domain Arafura,chl_anom,0.10553225,mg m-3
+2015-01-01,Zona teraduk pasut,chl_anom,-0.11227366,mg m-3
+2015-02-01,Zona teraduk pasut,chl_anom,-0.0017150865,mg m-3
+2015-03-01,Zona teraduk pasut,chl_anom,-0.07402597,mg m-3
+2015-04-01,Zona teraduk pasut,chl_anom,-0.35638854,mg m-3
+2015-05-01,Zona teraduk pasut,chl_anom,-0.2607403,mg m-3
+2015-06-01,Zona teraduk pasut,chl_anom,-0.19437492,mg m-3
+2015-07-01,Zona teraduk pasut,chl_anom,-0.100470535,mg m-3
+2015-08-01,Zona teraduk pasut,chl_anom,-0.08243896,mg m-3
+2015-09-01,Zona teraduk pasut,chl_anom,0.03246671,mg m-3
+2015-10-01,Zona teraduk pasut,chl_anom,-0.28758815,mg m-3
+2015-11-01,Zona teraduk pasut,chl_anom,-0.30287537,mg m-3
+2015-12-01,Zona teraduk pasut,chl_anom,-0.11543467,mg m-3
+2016-01-01,Zona teraduk pasut,chl_anom,-0.23518571,mg m-3
+2016-02-01,Zona teraduk pasut,chl_anom,-0.0039734133,mg m-3
+2016-03-01,Zona teraduk pasut,chl_anom,-0.3118906,mg m-3
+2016-04-01,Zona teraduk pasut,chl_anom,0.049800057,mg m-3
+2016-05-01,Zona teraduk pasut,chl_anom,-0.032450028,mg m-3
+2016-06-01,Zona teraduk pasut,chl_anom,0.04798587,mg m-3
+2016-07-01,Zona teraduk pasut,chl_anom,0.0674721,mg m-3
+2016-08-01,Zona teraduk pasut,chl_anom,0.14120658,mg m-3
+2016-09-01,Zona teraduk pasut,chl_anom,0.21959473,mg m-3
+2016-10-01,Zona teraduk pasut,chl_anom,0.3600784,mg m-3
+2016-11-01,Zona teraduk pasut,chl_anom,-0.015318018,mg m-3
+2016-12-01,Zona teraduk pasut,chl_anom,-0.15035914,mg m-3
+2017-01-01,Zona teraduk pasut,chl_anom,0.09595445,mg m-3
+2017-02-01,Zona teraduk pasut,chl_anom,0.021417145,mg m-3
+2017-03-01,Zona teraduk pasut,chl_anom,0.0046455795,mg m-3
+2017-04-01,Zona teraduk pasut,chl_anom,0.1412752,mg m-3
+2017-05-01,Zona teraduk pasut,chl_anom,-0.028602544,mg m-3
+2017-06-01,Zona teraduk pasut,chl_anom,0.031089319,mg m-3
+2017-07-01,Zona teraduk pasut,chl_anom,-0.0861243,mg m-3
+2017-08-01,Zona teraduk pasut,chl_anom,0.18884191,mg m-3
+2017-09-01,Zona teraduk pasut,chl_anom,-0.04100849,mg m-3
+2017-10-01,Zona teraduk pasut,chl_anom,-0.047538694,mg m-3
+2017-11-01,Zona teraduk pasut,chl_anom,-0.28551432,mg m-3
+2017-12-01,Zona teraduk pasut,chl_anom,-0.14078832,mg m-3
+2018-01-01,Zona teraduk pasut,chl_anom,-0.078811936,mg m-3
+2018-02-01,Zona teraduk pasut,chl_anom,-0.17750022,mg m-3
+2018-03-01,Zona teraduk pasut,chl_anom,-0.08634531,mg m-3
+2018-04-01,Zona teraduk pasut,chl_anom,-0.15674725,mg m-3
+2018-05-01,Zona teraduk pasut,chl_anom,-0.09917956,mg m-3
+2018-06-01,Zona teraduk pasut,chl_anom,0.009605403,mg m-3
+2018-07-01,Zona teraduk pasut,chl_anom,0.08061814,mg m-3
+2018-08-01,Zona teraduk pasut,chl_anom,0.109012514,mg m-3
+2018-09-01,Zona teraduk pasut,chl_anom,0.0014088297,mg m-3
+2018-10-01,Zona teraduk pasut,chl_anom,-0.23870678,mg m-3
+2018-11-01,Zona teraduk pasut,chl_anom,-0.099290065,mg m-3
+2018-12-01,Zona teraduk pasut,chl_anom,-0.25687832,mg m-3
+2019-01-01,Zona teraduk pasut,chl_anom,-0.047805164,mg m-3
+2019-02-01,Zona teraduk pasut,chl_anom,-0.07052565,mg m-3
+2019-03-01,Zona teraduk pasut,chl_anom,-0.016068244,mg m-3
+2019-04-01,Zona teraduk pasut,chl_anom,0.057585176,mg m-3
+2019-05-01,Zona teraduk pasut,chl_anom,0.057972454,mg m-3
+2019-06-01,Zona teraduk pasut,chl_anom,0.11626349,mg m-3
+2019-07-01,Zona teraduk pasut,chl_anom,0.05271703,mg m-3
+2019-08-01,Zona teraduk pasut,chl_anom,0.021990843,mg m-3
+2019-09-01,Zona teraduk pasut,chl_anom,0.021514732,mg m-3
+2019-10-01,Zona teraduk pasut,chl_anom,0.26090688,mg m-3
+2019-11-01,Zona teraduk pasut,chl_anom,0.35821834,mg m-3
+2019-12-01,Zona teraduk pasut,chl_anom,0.008746166,mg m-3
+2020-01-01,Zona teraduk pasut,chl_anom,-0.10918057,mg m-3
+2020-02-01,Zona teraduk pasut,chl_anom,-0.07898338,mg m-3
+2020-03-01,Zona teraduk pasut,chl_anom,-0.0056317025,mg m-3
+2020-04-01,Zona teraduk pasut,chl_anom,0.047111176,mg m-3
+2020-05-01,Zona teraduk pasut,chl_anom,-0.027290534,mg m-3
+2020-06-01,Zona teraduk pasut,chl_anom,0.027399838,mg m-3
+2020-07-01,Zona teraduk pasut,chl_anom,0.054431938,mg m-3
+2020-08-01,Zona teraduk pasut,chl_anom,0.44109774,mg m-3
+2020-09-01,Zona teraduk pasut,chl_anom,0.076115936,mg m-3
+2020-10-01,Zona teraduk pasut,chl_anom,0.057005435,mg m-3
+2020-11-01,Zona teraduk pasut,chl_anom,0.11510513,mg m-3
+2020-12-01,Zona teraduk pasut,chl_anom,0.089241505,mg m-3
+2021-01-01,Zona teraduk pasut,chl_anom,0.24821535,mg m-3
+2021-02-01,Zona teraduk pasut,chl_anom,0.22130859,mg m-3
+2021-03-01,Zona teraduk pasut,chl_anom,0.35454607,mg m-3
+2021-04-01,Zona teraduk pasut,chl_anom,0.13691959,mg m-3
+2021-05-01,Zona teraduk pasut,chl_anom,0.19951515,mg m-3
+2021-06-01,Zona teraduk pasut,chl_anom,0.043274198,mg m-3
+2021-07-01,Zona teraduk pasut,chl_anom,-0.032957252,mg m-3
+2021-08-01,Zona teraduk pasut,chl_anom,-0.08892715,mg m-3
+2021-09-01,Zona teraduk pasut,chl_anom,-0.045700558,mg m-3
+2021-10-01,Zona teraduk pasut,chl_anom,-0.13365918,mg m-3
+2021-11-01,Zona teraduk pasut,chl_anom,0.06616222,mg m-3
+2021-12-01,Zona teraduk pasut,chl_anom,0.15821649,mg m-3
+2022-01-01,Zona teraduk pasut,chl_anom,0.18742645,mg m-3
+2022-02-01,Zona teraduk pasut,chl_anom,0.07024569,mg m-3
+2022-03-01,Zona teraduk pasut,chl_anom,-0.0035580967,mg m-3
+2022-04-01,Zona teraduk pasut,chl_anom,-0.05613223,mg m-3
+2022-05-01,Zona teraduk pasut,chl_anom,-0.07493579,mg m-3
+2022-06-01,Zona teraduk pasut,chl_anom,-0.053628422,mg m-3
+2022-07-01,Zona teraduk pasut,chl_anom,0.024655297,mg m-3
+2022-08-01,Zona teraduk pasut,chl_anom,-0.2372522,mg m-3
+2022-09-01,Zona teraduk pasut,chl_anom,-0.024949476,mg m-3
+2022-10-01,Zona teraduk pasut,chl_anom,0.00801833,mg m-3
+2022-11-01,Zona teraduk pasut,chl_anom,-0.12443125,mg m-3
+2022-12-01,Zona teraduk pasut,chl_anom,0.11719264,mg m-3
+2023-01-01,Zona teraduk pasut,chl_anom,0.062165726,mg m-3
+2023-02-01,Zona teraduk pasut,chl_anom,0.006402992,mg m-3
+2023-03-01,Zona teraduk pasut,chl_anom,-0.06727227,mg m-3
+2023-04-01,Zona teraduk pasut,chl_anom,-0.18756376,mg m-3
+2023-05-01,Zona teraduk pasut,chl_anom,0.08979863,mg m-3
+2023-06-01,Zona teraduk pasut,chl_anom,-0.024157379,mg m-3
+2023-07-01,Zona teraduk pasut,chl_anom,-0.021854198,mg m-3
+2023-08-01,Zona teraduk pasut,chl_anom,-0.2776539,mg m-3
+2023-09-01,Zona teraduk pasut,chl_anom,-0.20668426,mg m-3
+2023-10-01,Zona teraduk pasut,chl_anom,-0.019755775,mg m-3
+2023-11-01,Zona teraduk pasut,chl_anom,0.047947533,mg m-3
+2023-12-01,Zona teraduk pasut,chl_anom,0.090971656,mg m-3
+2024-01-01,Zona teraduk pasut,chl_anom,-0.010504942,mg m-3
+2024-02-01,Zona teraduk pasut,chl_anom,0.013323342,mg m-3
+2024-03-01,Zona teraduk pasut,chl_anom,0.20560049,mg m-3
+2024-04-01,Zona teraduk pasut,chl_anom,0.3241406,mg m-3
+2024-05-01,Zona teraduk pasut,chl_anom,0.17591256,mg m-3
+2024-06-01,Zona teraduk pasut,chl_anom,-0.0034573593,mg m-3
+2024-07-01,Zona teraduk pasut,chl_anom,-0.038488243,mg m-3
+2024-08-01,Zona teraduk pasut,chl_anom,-0.21587735,mg m-3
+2024-09-01,Zona teraduk pasut,chl_anom,-0.032758188,mg m-3
+2024-10-01,Zona teraduk pasut,chl_anom,0.041239563,mg m-3
+2024-11-01,Zona teraduk pasut,chl_anom,0.23999582,mg m-3
+2024-12-01,Zona teraduk pasut,chl_anom,0.199092,mg m-3
+2015-01-01,Zona front pasut,chl_anom,-0.043412816,mg m-3
+2015-02-01,Zona front pasut,chl_anom,-0.040777344,mg m-3
+2015-03-01,Zona front pasut,chl_anom,-0.00054241624,mg m-3
+2015-04-01,Zona front pasut,chl_anom,-0.14089684,mg m-3
+2015-05-01,Zona front pasut,chl_anom,-0.12125393,mg m-3
+2015-06-01,Zona front pasut,chl_anom,0.0043396493,mg m-3
+2015-07-01,Zona front pasut,chl_anom,-0.066652596,mg m-3
+2015-08-01,Zona front pasut,chl_anom,0.06991229,mg m-3
+2015-09-01,Zona front pasut,chl_anom,0.14965023,mg m-3
+2015-10-01,Zona front pasut,chl_anom,0.2927709,mg m-3
+2015-11-01,Zona front pasut,chl_anom,-0.13442726,mg m-3
+2015-12-01,Zona front pasut,chl_anom,-0.013876621,mg m-3
+2016-01-01,Zona front pasut,chl_anom,-0.15995331,mg m-3
+2016-02-01,Zona front pasut,chl_anom,-0.10866524,mg m-3
+2016-03-01,Zona front pasut,chl_anom,-0.11620378,mg m-3
+2016-04-01,Zona front pasut,chl_anom,0.143516,mg m-3
+2016-05-01,Zona front pasut,chl_anom,-0.016441653,mg m-3
+2016-06-01,Zona front pasut,chl_anom,0.12516098,mg m-3
+2016-07-01,Zona front pasut,chl_anom,0.1554094,mg m-3
+2016-08-01,Zona front pasut,chl_anom,0.19125989,mg m-3
+2016-09-01,Zona front pasut,chl_anom,-0.041459657,mg m-3
+2016-10-01,Zona front pasut,chl_anom,0.1618383,mg m-3
+2016-11-01,Zona front pasut,chl_anom,0.06917135,mg m-3
+2016-12-01,Zona front pasut,chl_anom,-0.040350515,mg m-3
+2017-01-01,Zona front pasut,chl_anom,0.07385943,mg m-3
+2017-02-01,Zona front pasut,chl_anom,0.075500324,mg m-3
+2017-03-01,Zona front pasut,chl_anom,0.01874295,mg m-3
+2017-04-01,Zona front pasut,chl_anom,0.12880947,mg m-3
+2017-05-01,Zona front pasut,chl_anom,-0.12942608,mg m-3
+2017-06-01,Zona front pasut,chl_anom,0.11405033,mg m-3
+2017-07-01,Zona front pasut,chl_anom,-0.15473878,mg m-3
+2017-08-01,Zona front pasut,chl_anom,0.036179844,mg m-3
+2017-09-01,Zona front pasut,chl_anom,0.025508167,mg m-3
+2017-10-01,Zona front pasut,chl_anom,-0.15702425,mg m-3
+2017-11-01,Zona front pasut,chl_anom,-0.06707694,mg m-3
+2017-12-01,Zona front pasut,chl_anom,-0.06304609,mg m-3
+2018-01-01,Zona front pasut,chl_anom,-0.039006304,mg m-3
+2018-02-01,Zona front pasut,chl_anom,-0.14217627,mg m-3
+2018-03-01,Zona front pasut,chl_anom,-0.013368148,mg m-3
+2018-04-01,Zona front pasut,chl_anom,-0.18706115,mg m-3
+2018-05-01,Zona front pasut,chl_anom,-0.015528393,mg m-3
+2018-06-01,Zona front pasut,chl_anom,0.0053640273,mg m-3
+2018-07-01,Zona front pasut,chl_anom,0.10559075,mg m-3
+2018-08-01,Zona front pasut,chl_anom,-0.07696358,mg m-3
+2018-09-01,Zona front pasut,chl_anom,-0.022867749,mg m-3
+2018-10-01,Zona front pasut,chl_anom,-0.19172546,mg m-3
+2018-11-01,Zona front pasut,chl_anom,-0.11187418,mg m-3
+2018-12-01,Zona front pasut,chl_anom,-0.16074659,mg m-3
+2019-01-01,Zona front pasut,chl_anom,-0.051416885,mg m-3
+2019-02-01,Zona front pasut,chl_anom,-0.0659972,mg m-3
+2019-03-01,Zona front pasut,chl_anom,-0.027856657,mg m-3
+2019-04-01,Zona front pasut,chl_anom,0.07983427,mg m-3
+2019-05-01,Zona front pasut,chl_anom,-0.010488035,mg m-3
+2019-06-01,Zona front pasut,chl_anom,0.1559098,mg m-3
+2019-07-01,Zona front pasut,chl_anom,0.070802726,mg m-3
+2019-08-01,Zona front pasut,chl_anom,0.0368347,mg m-3
+2019-09-01,Zona front pasut,chl_anom,0.15810539,mg m-3
+2019-10-01,Zona front pasut,chl_anom,0.21151873,mg m-3
+2019-11-01,Zona front pasut,chl_anom,0.17018984,mg m-3
+2019-12-01,Zona front pasut,chl_anom,-0.11349113,mg m-3
+2020-01-01,Zona front pasut,chl_anom,-0.17579824,mg m-3
+2020-02-01,Zona front pasut,chl_anom,0.014062615,mg m-3
+2020-03-01,Zona front pasut,chl_anom,0.027969092,mg m-3
+2020-04-01,Zona front pasut,chl_anom,0.16578516,mg m-3
+2020-05-01,Zona front pasut,chl_anom,0.15085278,mg m-3
+2020-06-01,Zona front pasut,chl_anom,0.080919586,mg m-3
+2020-07-01,Zona front pasut,chl_anom,-0.018650886,mg m-3
+2020-08-01,Zona front pasut,chl_anom,0.09604808,mg m-3
+2020-09-01,Zona front pasut,chl_anom,-0.04354468,mg m-3
+2020-10-01,Zona front pasut,chl_anom,0.037661273,mg m-3
+2020-11-01,Zona front pasut,chl_anom,0.05768613,mg m-3
+2020-12-01,Zona front pasut,chl_anom,0.10551573,mg m-3
+2021-01-01,Zona front pasut,chl_anom,0.13320562,mg m-3
+2021-02-01,Zona front pasut,chl_anom,0.24502973,mg m-3
+2021-03-01,Zona front pasut,chl_anom,0.015687564,mg m-3
+2021-04-01,Zona front pasut,chl_anom,-0.0008216802,mg m-3
+2021-05-01,Zona front pasut,chl_anom,0.123137005,mg m-3
+2021-06-01,Zona front pasut,chl_anom,-0.08883384,mg m-3
+2021-07-01,Zona front pasut,chl_anom,-0.046517137,mg m-3
+2021-08-01,Zona front pasut,chl_anom,0.03954185,mg m-3
+2021-09-01,Zona front pasut,chl_anom,0.2362225,mg m-3
+2021-10-01,Zona front pasut,chl_anom,-0.2507678,mg m-3
+2021-11-01,Zona front pasut,chl_anom,0.012212922,mg m-3
+2021-12-01,Zona front pasut,chl_anom,0.17595208,mg m-3
+2022-01-01,Zona front pasut,chl_anom,0.08132744,mg m-3
+2022-02-01,Zona front pasut,chl_anom,-0.056453504,mg m-3
+2022-03-01,Zona front pasut,chl_anom,-0.015824797,mg m-3
+2022-04-01,Zona front pasut,chl_anom,-0.1830588,mg m-3
+2022-05-01,Zona front pasut,chl_anom,-0.19298172,mg m-3
+2022-06-01,Zona front pasut,chl_anom,-0.20417465,mg m-3
+2022-07-01,Zona front pasut,chl_anom,0.048447207,mg m-3
+2022-08-01,Zona front pasut,chl_anom,-0.17563364,mg m-3
+2022-09-01,Zona front pasut,chl_anom,-0.2803721,mg m-3
+2022-10-01,Zona front pasut,chl_anom,-0.22541557,mg m-3
+2022-11-01,Zona front pasut,chl_anom,-0.08929744,mg m-3
+2022-12-01,Zona front pasut,chl_anom,-0.013428128,mg m-3
+2023-01-01,Zona front pasut,chl_anom,0.10365618,mg m-3
+2023-02-01,Zona front pasut,chl_anom,0.06394903,mg m-3
+2023-03-01,Zona front pasut,chl_anom,-0.06188594,mg m-3
+2023-04-01,Zona front pasut,chl_anom,-0.17639582,mg m-3
+2023-05-01,Zona front pasut,chl_anom,-0.055871755,mg m-3
+2023-06-01,Zona front pasut,chl_anom,-0.16220833,mg m-3
+2023-07-01,Zona front pasut,chl_anom,-0.063687064,mg m-3
+2023-08-01,Zona front pasut,chl_anom,-0.12158699,mg m-3
+2023-09-01,Zona front pasut,chl_anom,-0.04880688,mg m-3
+2023-10-01,Zona front pasut,chl_anom,0.06019213,mg m-3
+2023-11-01,Zona front pasut,chl_anom,-0.0012688525,mg m-3
+2023-12-01,Zona front pasut,chl_anom,0.059087027,mg m-3
+2024-01-01,Zona front pasut,chl_anom,0.07753889,mg m-3
+2024-02-01,Zona front pasut,chl_anom,0.015527834,mg m-3
+2024-03-01,Zona front pasut,chl_anom,0.17328213,mg m-3
+2024-04-01,Zona front pasut,chl_anom,0.1702894,mg m-3
+2024-05-01,Zona front pasut,chl_anom,0.26800177,mg m-3
+2024-06-01,Zona front pasut,chl_anom,-0.030527525,mg m-3
+2024-07-01,Zona front pasut,chl_anom,-0.0300036,mg m-3
+2024-08-01,Zona front pasut,chl_anom,-0.09559246,mg m-3
+2024-09-01,Zona front pasut,chl_anom,-0.13243519,mg m-3
+2024-10-01,Zona front pasut,chl_anom,0.060951713,mg m-3
+2024-11-01,Zona front pasut,chl_anom,0.09468442,mg m-3
+2024-12-01,Zona front pasut,chl_anom,0.06438424,mg m-3
+2015-01-01,Zona berlapis (paparan),chl_anom,-0.028089495,mg m-3
+2015-02-01,Zona berlapis (paparan),chl_anom,-0.035708234,mg m-3
+2015-03-01,Zona berlapis (paparan),chl_anom,-0.014976336,mg m-3
+2015-04-01,Zona berlapis (paparan),chl_anom,0.0077569345,mg m-3
+2015-05-01,Zona berlapis (paparan),chl_anom,-0.022981178,mg m-3
+2015-06-01,Zona berlapis (paparan),chl_anom,0.029482972,mg m-3
+2015-07-01,Zona berlapis (paparan),chl_anom,-0.15401717,mg m-3
+2015-08-01,Zona berlapis (paparan),chl_anom,0.03317406,mg m-3
+2015-09-01,Zona berlapis (paparan),chl_anom,0.10198025,mg m-3
+2015-10-01,Zona berlapis (paparan),chl_anom,0.21652605,mg m-3
+2015-11-01,Zona berlapis (paparan),chl_anom,-0.015589819,mg m-3
+2015-12-01,Zona berlapis (paparan),chl_anom,0.04114126,mg m-3
+2016-01-01,Zona berlapis (paparan),chl_anom,-0.033066925,mg m-3
+2016-02-01,Zona berlapis (paparan),chl_anom,-0.10564577,mg m-3
+2016-03-01,Zona berlapis (paparan),chl_anom,-0.064018436,mg m-3
+2016-04-01,Zona berlapis (paparan),chl_anom,0.03227636,mg m-3
+2016-05-01,Zona berlapis (paparan),chl_anom,-0.02906054,mg m-3
+2016-06-01,Zona berlapis (paparan),chl_anom,0.028983021,mg m-3
+2016-07-01,Zona berlapis (paparan),chl_anom,0.32003248,mg m-3
+2016-08-01,Zona berlapis (paparan),chl_anom,0.068826675,mg m-3
+2016-09-01,Zona berlapis (paparan),chl_anom,-0.06693261,mg m-3
+2016-10-01,Zona berlapis (paparan),chl_anom,0.107586615,mg m-3
+2016-11-01,Zona berlapis (paparan),chl_anom,0.07736322,mg m-3
+2016-12-01,Zona berlapis (paparan),chl_anom,0.010241457,mg m-3
+2017-01-01,Zona berlapis (paparan),chl_anom,0.022180123,mg m-3
+2017-02-01,Zona berlapis (paparan),chl_anom,0.06608185,mg m-3
+2017-03-01,Zona berlapis (paparan),chl_anom,0.027457744,mg m-3
+2017-04-01,Zona berlapis (paparan),chl_anom,0.017631289,mg m-3
+2017-05-01,Zona berlapis (paparan),chl_anom,-0.15028836,mg m-3
+2017-06-01,Zona berlapis (paparan),chl_anom,-0.017098067,mg m-3
+2017-07-01,Zona berlapis (paparan),chl_anom,-0.00034606218,mg m-3
+2017-08-01,Zona berlapis (paparan),chl_anom,0.18970202,mg m-3
+2017-09-01,Zona berlapis (paparan),chl_anom,-0.002984898,mg m-3
+2017-10-01,Zona berlapis (paparan),chl_anom,-0.10675411,mg m-3
+2017-11-01,Zona berlapis (paparan),chl_anom,-0.03054285,mg m-3
+2017-12-01,Zona berlapis (paparan),chl_anom,-0.046597183,mg m-3
+2018-01-01,Zona berlapis (paparan),chl_anom,-0.0433628,mg m-3
+2018-02-01,Zona berlapis (paparan),chl_anom,-0.08863216,mg m-3
+2018-03-01,Zona berlapis (paparan),chl_anom,-0.017887855,mg m-3
+2018-04-01,Zona berlapis (paparan),chl_anom,-0.06215858,mg m-3
+2018-05-01,Zona berlapis (paparan),chl_anom,-0.056908593,mg m-3
+2018-06-01,Zona berlapis (paparan),chl_anom,-0.049884956,mg m-3
+2018-07-01,Zona berlapis (paparan),chl_anom,0.03036418,mg m-3
+2018-08-01,Zona berlapis (paparan),chl_anom,-0.08696318,mg m-3
+2018-09-01,Zona berlapis (paparan),chl_anom,-0.109260514,mg m-3
+2018-10-01,Zona berlapis (paparan),chl_anom,-0.09323022,mg m-3
+2018-11-01,Zona berlapis (paparan),chl_anom,-0.06535873,mg m-3
+2018-12-01,Zona berlapis (paparan),chl_anom,-0.061173297,mg m-3
+2019-01-01,Zona berlapis (paparan),chl_anom,-0.010373145,mg m-3
+2019-02-01,Zona berlapis (paparan),chl_anom,0.0059810053,mg m-3
+2019-03-01,Zona berlapis (paparan),chl_anom,-0.03965858,mg m-3
+2019-04-01,Zona berlapis (paparan),chl_anom,0.032272033,mg m-3
+2019-05-01,Zona berlapis (paparan),chl_anom,-0.056724895,mg m-3
+2019-06-01,Zona berlapis (paparan),chl_anom,0.16895637,mg m-3
+2019-07-01,Zona berlapis (paparan),chl_anom,-0.08479848,mg m-3
+2019-08-01,Zona berlapis (paparan),chl_anom,0.025657736,mg m-3
+2019-09-01,Zona berlapis (paparan),chl_anom,-0.0127841635,mg m-3
+2019-10-01,Zona berlapis (paparan),chl_anom,-0.017017314,mg m-3
+2019-11-01,Zona berlapis (paparan),chl_anom,0.06519946,mg m-3
+2019-12-01,Zona berlapis (paparan),chl_anom,-0.024784753,mg m-3
+2020-01-01,Zona berlapis (paparan),chl_anom,-0.04414931,mg m-3
+2020-02-01,Zona berlapis (paparan),chl_anom,-0.018215246,mg m-3
+2020-03-01,Zona berlapis (paparan),chl_anom,0.00764173,mg m-3
+2020-04-01,Zona berlapis (paparan),chl_anom,0.021470157,mg m-3
+2020-05-01,Zona berlapis (paparan),chl_anom,0.12989646,mg m-3
+2020-06-01,Zona berlapis (paparan),chl_anom,0.10804809,mg m-3
+2020-07-01,Zona berlapis (paparan),chl_anom,-0.006344297,mg m-3
+2020-08-01,Zona berlapis (paparan),chl_anom,-0.08423684,mg m-3
+2020-09-01,Zona berlapis (paparan),chl_anom,-0.04462144,mg m-3
+2020-10-01,Zona berlapis (paparan),chl_anom,0.09875445,mg m-3
+2020-11-01,Zona berlapis (paparan),chl_anom,0.019276766,mg m-3
+2020-12-01,Zona berlapis (paparan),chl_anom,0.0098278,mg m-3
+2021-01-01,Zona berlapis (paparan),chl_anom,0.017101565,mg m-3
+2021-02-01,Zona berlapis (paparan),chl_anom,0.12631847,mg m-3
+2021-03-01,Zona berlapis (paparan),chl_anom,-0.016174601,mg m-3
+2021-04-01,Zona berlapis (paparan),chl_anom,0.0014847425,mg m-3
+2021-05-01,Zona berlapis (paparan),chl_anom,0.07943141,mg m-3
+2021-06-01,Zona berlapis (paparan),chl_anom,-0.031151159,mg m-3
+2021-07-01,Zona berlapis (paparan),chl_anom,-0.046696223,mg m-3
+2021-08-01,Zona berlapis (paparan),chl_anom,-0.020178778,mg m-3
+2021-09-01,Zona berlapis (paparan),chl_anom,0.3946687,mg m-3
+2021-10-01,Zona berlapis (paparan),chl_anom,-0.080606155,mg m-3
+2021-11-01,Zona berlapis (paparan),chl_anom,-0.010238941,mg m-3
+2021-12-01,Zona berlapis (paparan),chl_anom,0.059705652,mg m-3
+2022-01-01,Zona berlapis (paparan),chl_anom,0.04608661,mg m-3
+2022-02-01,Zona berlapis (paparan),chl_anom,-0.01806567,mg m-3
+2022-03-01,Zona berlapis (paparan),chl_anom,0.0011158196,mg m-3
+2022-04-01,Zona berlapis (paparan),chl_anom,-0.03751152,mg m-3
+2022-05-01,Zona berlapis (paparan),chl_anom,-0.15618916,mg m-3
+2022-06-01,Zona berlapis (paparan),chl_anom,-0.09841987,mg m-3
+2022-07-01,Zona berlapis (paparan),chl_anom,0.18196677,mg m-3
+2022-08-01,Zona berlapis (paparan),chl_anom,-0.053425208,mg m-3
+2022-09-01,Zona berlapis (paparan),chl_anom,-0.20385471,mg m-3
+2022-10-01,Zona berlapis (paparan),chl_anom,-0.111337304,mg m-3
+2022-11-01,Zona berlapis (paparan),chl_anom,-0.047490045,mg m-3
+2022-12-01,Zona berlapis (paparan),chl_anom,-0.019760564,mg m-3
+2023-01-01,Zona berlapis (paparan),chl_anom,0.022161359,mg m-3
+2023-02-01,Zona berlapis (paparan),chl_anom,0.070867635,mg m-3
+2023-03-01,Zona berlapis (paparan),chl_anom,0.027716111,mg m-3
+2023-04-01,Zona berlapis (paparan),chl_anom,-0.05360026,mg m-3
+2023-05-01,Zona berlapis (paparan),chl_anom,0.05469791,mg m-3
+2023-06-01,Zona berlapis (paparan),chl_anom,-0.14625378,mg m-3
+2023-07-01,Zona berlapis (paparan),chl_anom,-0.102931336,mg m-3
+2023-08-01,Zona berlapis (paparan),chl_anom,-0.0009079825,mg m-3
+2023-09-01,Zona berlapis (paparan),chl_anom,-0.016757503,mg m-3
+2023-10-01,Zona berlapis (paparan),chl_anom,-0.053345956,mg m-3
+2023-11-01,Zona berlapis (paparan),chl_anom,-0.04551297,mg m-3
+2023-12-01,Zona berlapis (paparan),chl_anom,0.016718887,mg m-3
+2024-01-01,Zona berlapis (paparan),chl_anom,0.051512014,mg m-3
+2024-02-01,Zona berlapis (paparan),chl_anom,-0.0029818967,mg m-3
+2024-03-01,Zona berlapis (paparan),chl_anom,0.0887844,mg m-3
+2024-04-01,Zona berlapis (paparan),chl_anom,0.04037884,mg m-3
+2024-05-01,Zona berlapis (paparan),chl_anom,0.20812695,mg m-3
+2024-06-01,Zona berlapis (paparan),chl_anom,0.0073373774,mg m-3
+2024-07-01,Zona berlapis (paparan),chl_anom,-0.13722984,mg m-3
+2024-08-01,Zona berlapis (paparan),chl_anom,-0.07164851,mg m-3
+2024-09-01,Zona berlapis (paparan),chl_anom,-0.039453056,mg m-3
+2024-10-01,Zona berlapis (paparan),chl_anom,0.03942392,mg m-3
+2024-11-01,Zona berlapis (paparan),chl_anom,0.052893925,mg m-3
+2024-12-01,Zona berlapis (paparan),chl_anom,0.014680728,mg m-3
+2015-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0032953727,mg m-3
+2015-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0045117713,mg m-3
+2015-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0068494678,mg m-3
+2015-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.015771901,mg m-3
+2015-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.011961749,mg m-3
+2015-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.09496489,mg m-3
+2015-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.124547586,mg m-3
+2015-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.12845409,mg m-3
+2015-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.20707907,mg m-3
+2015-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.28208616,mg m-3
+2015-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.09316922,mg m-3
+2015-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.05600111,mg m-3
+2016-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.0100644035,mg m-3
+2016-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013330425,mg m-3
+2016-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.019689448,mg m-3
+2016-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.00032842482,mg m-3
+2016-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.044442825,mg m-3
+2016-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.12584484,mg m-3
+2016-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013636821,mg m-3
+2016-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.009938422,mg m-3
+2016-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.020772675,mg m-3
+2016-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.07581894,mg m-3
+2016-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0035619016,mg m-3
+2016-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.00037356606,mg m-3
+2017-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.017151404,mg m-3
+2017-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.014182918,mg m-3
+2017-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.016698085,mg m-3
+2017-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.0306854,mg m-3
+2017-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.051026497,mg m-3
+2017-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.032123733,mg m-3
+2017-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.10076636,mg m-3
+2017-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.012724429,mg m-3
+2017-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.014785776,mg m-3
+2017-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.089673854,mg m-3
+2017-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.01754548,mg m-3
+2017-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.016677197,mg m-3
+2018-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013003347,mg m-3
+2018-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.011190852,mg m-3
+2018-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.011810178,mg m-3
+2018-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.00037087145,mg m-3
+2018-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.024255177,mg m-3
+2018-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.00825665,mg m-3
+2018-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.05526272,mg m-3
+2018-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.010377867,mg m-3
+2018-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.061483536,mg m-3
+2018-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.015975865,mg m-3
+2018-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013880476,mg m-3
+2018-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.003422258,mg m-3
+2019-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.019564364,mg m-3
+2019-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.009781966,mg m-3
+2019-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0019286218,mg m-3
+2019-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.004068556,mg m-3
+2019-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.010791322,mg m-3
+2019-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.10963414,mg m-3
+2019-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.12896697,mg m-3
+2019-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.17556763,mg m-3
+2019-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.11316271,mg m-3
+2019-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.16691026,mg m-3
+2019-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.01740971,mg m-3
+2019-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.000697355,mg m-3
+2020-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0041178023,mg m-3
+2020-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.021607334,mg m-3
+2020-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.00373566,mg m-3
+2020-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.00069224567,mg m-3
+2020-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.027397053,mg m-3
+2020-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.11066491,mg m-3
+2020-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.08252701,mg m-3
+2020-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.033869315,mg m-3
+2020-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.131928,mg m-3
+2020-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.053197935,mg m-3
+2020-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.010265674,mg m-3
+2020-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.005518032,mg m-3
+2021-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.01219818,mg m-3
+2021-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.011295347,mg m-3
+2021-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.016003976,mg m-3
+2021-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.011793965,mg m-3
+2021-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.090961315,mg m-3
+2021-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.043014817,mg m-3
+2021-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.15349816,mg m-3
+2021-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.2047807,mg m-3
+2021-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.09113324,mg m-3
+2021-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.07829835,mg m-3
+2021-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.02585079,mg m-3
+2021-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.01821698,mg m-3
+2022-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.009376368,mg m-3
+2022-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.023208244,mg m-3
+2022-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.009697546,mg m-3
+2022-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0041031935,mg m-3
+2022-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.05965613,mg m-3
+2022-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.15132563,mg m-3
+2022-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0498323,mg m-3
+2022-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.059701826,mg m-3
+2022-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.19023226,mg m-3
+2022-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.120188564,mg m-3
+2022-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.034858126,mg m-3
+2022-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.012480328,mg m-3
+2023-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.008740769,mg m-3
+2023-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.00882317,mg m-3
+2023-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.002626221,mg m-3
+2023-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.014770974,mg m-3
+2023-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.013457168,mg m-3
+2023-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.07530759,mg m-3
+2023-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.072130546,mg m-3
+2023-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.047962636,mg m-3
+2023-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.0034171878,mg m-3
+2023-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.053899743,mg m-3
+2023-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.029938512,mg m-3
+2023-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.013783318,mg m-3
+2024-01-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.003951669,mg m-3
+2024-02-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0134494435,mg m-3
+2024-03-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.024551362,mg m-3
+2024-04-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.011679024,mg m-3
+2024-05-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.046394665,mg m-3
+2024-06-01,Tepi paparan/laut dalam (>200 m),chl_anom,0.10409602,mg m-3
+2024-07-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.0014400911,mg m-3
+2024-08-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013160873,mg m-3
+2024-09-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.106751055,mg m-3
+2024-10-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.06974262,mg m-3
+2024-11-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.034554996,mg m-3
+2024-12-01,Tepi paparan/laut dalam (>200 m),chl_anom,-0.013793424,mg m-3

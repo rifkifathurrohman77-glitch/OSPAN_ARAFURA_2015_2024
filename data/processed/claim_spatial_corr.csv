@@ -1,0 +1,11 @@
+prediktor,target,spearman_rho,n_sel
+log10(h/U^3) U_eq,log10 klorofil Jun-Agu,-0.4135157834592311,16739
+log10(h/U^3) U_eq,log10 rasio klorofil Jun-Agu/Des-Feb,0.5129104317917138,16739
+w_E Jun-Agu,log10 klorofil Jun-Agu,0.5120634905146696,17040
+w_E Jun-Agu,log10 rasio klorofil Jun-Agu/Des-Feb,0.028820616861628078,17040
+SST Jun-Agu,log10 klorofil Jun-Agu,-0.3670699327147389,17025
+SST Jun-Agu,log10 rasio klorofil Jun-Agu/Des-Feb,-0.34202994129206665,17025
+phi Jun-Agu,log10 klorofil Jun-Agu,-0.2922245425450772,16912
+phi Jun-Agu,log10 rasio klorofil Jun-Agu/Des-Feb,0.6113829713533276,16912
+|M_Ekman| Jun-Agu,log10 klorofil Jun-Agu,-0.29803543386068465,17040
+|M_Ekman| Jun-Agu,log10 rasio klorofil Jun-Agu/Des-Feb,0.30361719648247765,17040
