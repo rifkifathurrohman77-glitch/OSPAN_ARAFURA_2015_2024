@@ -191,6 +191,7 @@ def make_map(layer, opt, overlays, height=560, key="map"):
         folium.Marker([-7.9815, 131.2906], tooltip="Stasiun pasut Saumlaki (UHSLC/PSMSL) — di luar domain, stasiun terdekat yang tersedia",
                       icon=folium.Icon(color="red", icon="info-sign")).add_to(m)
     folium.Rectangle([[-10, 133], [-5, 141]], color="#0b84a5", weight=1, fill=False, tooltip="Domain 133–141° BT, 5–10° LS").add_to(m)
+    m.fit_bounds([[-10.2, 132.8], [-4.8, 141.2]])
     folium.LayerControl(collapsed=True).add_to(m)
     return st_folium(m, height=height, use_container_width=True, key=key, returned_objects=["last_clicked"])
 
