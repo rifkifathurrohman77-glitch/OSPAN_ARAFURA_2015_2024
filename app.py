@@ -141,7 +141,10 @@ DIFF_LIM = {"H8 klorofil (log₁₀)": 0.3, "H8 SST": 1.5, "H8 |τ|": 0.03, "H8 
 def make_map(layer, opt, overlays, height=560, key="map"):
     L = LAYERS[layer]
     path = PROC / L["opts"][opt]
-    m = folium.Map(location=[-7.5, 137.0], zoom_start=6, tiles="CartoDB positron", control_scale=True)
+    m = folium.Map(location=[-7.5, 137.0], zoom_start=6, tiles=None, control_scale=True)
+    folium.TileLayer("OpenStreetMap", name="Peta dasar OpenStreetMap").add_to(m)
+    folium.TileLayer(tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}",
+                     attr="Esri, GEBCO, NOAA, Garmin", name="Peta dasar laut (Esri Ocean)").add_to(m)
     cmap, vmin, vmax = L["cmap"], L["vmin"], L["vmax"]
     if "selisih" in str(path).lower() or "Selisih" in opt:
         cmap, vmax = L.get("diff_cmap", "RdBu_r"), DIFF_LIM.get(layer, vmax)
